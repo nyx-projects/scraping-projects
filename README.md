@@ -1,0 +1,26 @@
+# scraping-projects
+
+Kumpulan proyek web scraping — satu folder per situs/proyek. Setiap proyek berisi
+kode scraper (Python, resumable), README berisi peta endpoint/API dan status, serta
+data hasil dalam ukuran kecil. Data besar (JSONL ratusan MB) tidak masuk git;
+data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
+
+## Proyek
+
+| Folder | Situs | Status |
+|---|---|---|
+| `komiku/` | komiku.org | Berjalan — fase detail series |
+| `shinigami/` | s1.shinigami.mx (api.shinigami.io) | Selesai 2026-12-03 |
+| `westmanga/` | v1.westmanga.my / v1.westmanga.top | Berjalan — fase detail series + komentar |
+
+## Konvensi
+
+- Setiap scraper bersifat resumable: progres dicatat di file `.done`, aman dihentikan dan dilanjutkan.
+- Kredensial (token sesi, cookie, kata sandi proxy) tidak pernah ditulis ke repo —
+  selalu dibaca dari stdin atau environment variable.
+- Data member (bookmark, notifikasi, riwayat akun) adalah data pemilik akun sendiri.
+
+## Rilis data
+
+Arsip data lengkap per proyek ada di tab Releases:
+`komiku-data`, `shinigami-data`, `westmanga-data` (menyusul setelah scraping selesai).
