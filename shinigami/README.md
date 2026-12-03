@@ -62,6 +62,38 @@ Semua fase tuntas terverifikasi:
 | `manga_top.json` | 1.629 |
 | Member: bookmark 113, riwayat baca 169 (`data/member/`) | lengkap |
 
+## Tambahan setelah full run (semua 3 Des 2026)
+
+| Data | Jumlah |
+|---|---|
+| Series "tersembunyi" (ada di `manga/top`, tidak di katalog; detail endpoint masih melayani) — `data/hidden/` | 629 series, 60.281 chapter, 60.281 daftar gambar, komentar dari 16.103 page |
+| Payload lengkap detail chapter (`chapter_details_full.jsonl`, utama + hidden; termasuk `dims`, `base_url_low`, `view_count`, thumbnail, prev/next) | 155.403 |
+| Komentar level series (`comments/series_comments.jsonl`) | 13.966 dari 981 series |
+| Varian top: `manga_top_daily.json` 1.407, `manga_top_weekly.json` 1.623, `manga_top_trending.json` 1.626 | lengkap |
+| Komunitas (`data/community/`): 1.159 post forum + komentarnya, kategori, rooms, stickers, leaderboard user & season, achievements, definisi 41 badge | lengkap |
+| Similar per series (`similar.jsonl`, di arsip rilis) | 1.629 series |
+| Reviews (`reviews.jsonl`, di arsip rilis) | 8.364 dari 974 series |
+| Komentator teratas per series (`top_posters.jsonl`, di arsip rilis) | 1.629 series |
+| Hitungan reaksi per page (`reactions.jsonl`, di arsip rilis) | 158.191 page |
+| Daftar rekomendasi terkurasi (`recommendation_lists.json`) | 2 list |
+
+Script tambahannya: `fetch_hidden.py`, `fetch_community.py`, `fetch_extras.py`,
+`dump_series_comments.py`, `enrich_chapters.py`, `fetch_interactions.py`.
+
+## Audit kedua (3 Des 2026) — temuan lain
+
+- Kunci `scope` untuk `/comment/api/v2/stats/top_posters` akhirnya pecah: `scope=manga:{manga_id}`.
+- `/comment/api/v2/pages/reactions?page_key=` memberi hitungan 6 tipe reaksi per chapter/series/post.
+- `/comment/api/v2/badge-definitions` — katalog 41 badge (`data/community/badge_definitions.json`).
+- **Perbaikan data:** `config_base.json` & `config_overrides.json` yang tersimpan pada run
+  pertama ternyata halaman error Cloudflare; sudah diganti config asli dari
+  `config.shinigami.gg` (base: 3 feature flag; overrides: info revisi).
+- Config staging hanya stub dan `api-dev.shinigami.io` mirror basi — tidak diambil.
+- Masih terkunci auth (butuh login segar, belum diambil): pesan chat
+  `/comment/api/v2/rooms/{id}/messages`, `/v1/notifications/komik`, `/v1/payments`,
+  `/v1/payments/options`, `/v1/user/borders`, `/v1/user/me`, `/v1/posts/me`, inbox,
+  `/comment/api/v2/users/suggest`, `/comment/api/v2/chat/tickets`.
+
 ## Data member
 
 Login lewat WorkOS AuthKit (`portal.shinigami.io`); sesi = JWT di localStorage
@@ -73,6 +105,7 @@ riwayat baca Shinigami tersimpan di server.
 
 ## Arsip data besar
 
-File besar (`chapters.jsonl`, `chapter_pages.jsonl`, `comments/comments.jsonl`,
-total ±1 GB) tidak masuk git — tersedia sebagai aset rilis **shinigami-data**
-di repository ini (`shinigami-data.zip`).
+File besar (total ±1,7 GB) tidak masuk git — tersedia sebagai aset rilis
+**shinigami-data** di repository ini (`shinigami-data.zip`, 14 file: chapters,
+chapter_pages, chapter_details_full, comments chapter + series, similar, reviews,
+reactions, top_posters, dan seluruh set data/hidden/).
