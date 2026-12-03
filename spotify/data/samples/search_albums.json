@@ -1,0 +1,53 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "release_date": "2023-07-19",
+     "spotify_uri": "spotify:album:7B6O898MNj77H9ShHbrpCK",
+     "spotify_url": "https://open.spotify.com/album/7B6O898MNj77H9ShHbrpCK?si=lsHIyEEGSv6v6Cjl8EuIoA",
+     "subtitle": "JMSN",
+     "title": "Love Me",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "release_date": "2006-11-17",
+     "spotify_uri": "spotify:album:1Ye7yrA7vAlQnoooj8yDXb",
+     "spotify_url": "https://open.spotify.com/album/1Ye7yrA7vAlQnoooj8yDXb?si=CMxW21-gQlSpWPsVPvnSCw",
+     "subtitle": "The Beatles",
+     "title": "Love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "release_date": "2013-10-17",
+     "spotify_uri": "spotify:album:48aNxerOupoy4EbC0el0l8",
+     "spotify_url": "https://open.spotify.com/album/48aNxerOupoy4EbC0el0l8?si=RYCnCuEORBaRmUDYdI8Wqw",
+     "subtitle": "BESTie",
+     "title": "Love Options",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Albums",
+   "total_items": 1
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

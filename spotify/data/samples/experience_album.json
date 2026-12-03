@@ -1,0 +1,52 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "entity",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 164631,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:2VRNkdYbYUAOAcw71IqPBx",
+     "spotify_url": "https://open.spotify.com/track/2VRNkdYbYUAOAcw71IqPBx?si=73XsYPlNTGWSpG9tqcGxmA",
+     "subtitle": "The Beatles",
+     "title": "Because",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 125340,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:7vubCYwMND42wTDf2ULHeZ",
+     "spotify_url": "https://open.spotify.com/track/7vubCYwMND42wTDf2ULHeZ?si=1CrQLqrGQZe9g2295StyTg",
+     "subtitle": "The Beatles",
+     "title": "Get Back",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 80618,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5Zlm8F6P7spQVplh2EERqP",
+     "spotify_url": "https://open.spotify.com/track/5Zlm8F6P7spQVplh2EERqP?si=6gIWVqmlRUeouiJpwi7qlA",
+     "subtitle": "The Beatles",
+     "title": "Glass Onion",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "",
+   "total_items": null
+  }
+ ],
+ "status": 200,
+ "title": "Love"
+}

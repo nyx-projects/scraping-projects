@@ -1,0 +1,44 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:33tFkBLsl6f8TjKkV0uF0C",
+     "spotify_url": "https://open.spotify.com/artist/33tFkBLsl6f8TjKkV0uF0C?si=DQayUbYJSXKkoZCJoZWy3A",
+     "subtitle": "562,615 monthly listeners",
+     "title": "Lovejoy",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:2qNrJcE9LjzPdiXbrjkqFa",
+     "spotify_url": "https://open.spotify.com/artist/2qNrJcE9LjzPdiXbrjkqFa?si=dLlprKNXSd26-sLjYJc3IQ",
+     "subtitle": "2,033,789 monthly listeners",
+     "title": "Music Travel Love",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:artist:4KJ6jujcNPzOyhdNoiNftp",
+     "spotify_url": "https://open.spotify.com/artist/4KJ6jujcNPzOyhdNoiNftp?si=6clDZEmLSyacVDPHtJ2a5g",
+     "subtitle": "1,807,444 monthly listeners",
+     "title": "lovelytheband",
+     "traits": []
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Artists",
+   "total_items": null
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

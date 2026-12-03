@@ -1,0 +1,121 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "entity",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 144374,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:58U47mHjyLwUwJZ7voUt15",
+     "spotify_url": "https://open.spotify.com/track/58U47mHjyLwUwJZ7voUt15?si=6DJFzk0UQ3iFVU98jZqlAg",
+     "subtitle": "156,419,796",
+     "title": "One Day",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 229666,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0dHrsj0QV3lFvBRh6QqcPM",
+     "spotify_url": "https://open.spotify.com/track/0dHrsj0QV3lFvBRh6QqcPM?si=ucD_-JckTFqxTPW9rbn6Pw",
+     "subtitle": "7,207,253",
+     "title": "Pay & Display",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 246124,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:5hNLVoNAD4OTWKeGFUDXwc",
+     "spotify_url": "https://open.spotify.com/track/5hNLVoNAD4OTWKeGFUDXwc?si=hHLtBiEER5-6YTYOqnu2JA",
+     "subtitle": "117,066,511",
+     "title": "Sex Sells",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Top Tracks",
+   "total_items": null
+  },
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:album:3mK0jqmMbU0qXx0bnkirpU",
+     "spotify_url": "https://open.spotify.com/album/3mK0jqmMbU0qXx0bnkirpU?si=vMw8KLiRTqWvDZ2jTXviZQ",
+     "subtitle": "2025 • ALBUM",
+     "title": "One Simple Trick",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Albums",
+   "total_items": 11
+  },
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Wilbur Soot",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "James Marriott",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "Los Campesinos!",
+     "traits": []
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Fans also like",
+   "total_items": null
+  },
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": null,
+     "spotify_url": null,
+     "subtitle": null,
+     "title": "From Studio 4",
+     "traits": []
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Appears On",
+   "total_items": null
+  }
+ ],
+ "status": 200,
+ "title": "Lovejoy"
+}

@@ -1,0 +1,55 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "entity",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 1125802,
+     "is_explicit": false,
+     "release_date": "2026-12-02",
+     "spotify_uri": "spotify:episode:3nt6U8If4XRSze8gGhpF2P",
+     "spotify_url": "https://open.spotify.com/episode/3nt6U8If4XRSze8gGhpF2P?si=9zZAVS2xRE6VURYpP-Qosw",
+     "subtitle": "Sedikit-sedikit red flag, sedikit-sedikit harus pergi. Tapi, apa semua konflik dan kekurangan pasangan memang tanda bahwa hubungan ini gak layak dilanjutkan? Kali ini kita ngobrolin perbedaan antara hubungan yang sedang sama-sama diperjuangkan dan hubungan yang terus-menerus menyakiti. Mulai dari konsistensi, karakter, sampai perubahan nyata yang perlu kita lihat sebelum memutuskan untuk membawa hubungan ke jenjang pernikahan. Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/",
+     "title": "048 - Don't Stop the Wedding: Real People, Real Problems, Real Love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 1067456,
+     "is_explicit": false,
+     "release_date": "2026-11-19",
+     "spotify_uri": "spotify:episode:4GCZnyWbJeCWoFBxp9O0yf",
+     "spotify_url": "https://open.spotify.com/episode/4GCZnyWbJeCWoFBxp9O0yf?si=G-DpHuVXRBOtcu5A4a_6eA",
+     "subtitle": "Menikah itu memang keputusan besar. Tapi, apa kita harus menunggu sampai semua rasa takut hilang dulu sebelum berani melangkah? Di episode ini, kita ngobrolin berbagai ketakutan soal pernikahan, mulai dari komitmen, tanggung jawab, luka masa lalu, sampai ekspektasi yang terbentuk dari media sosial. Karena mungkin, yang kita butuhkan bukan hidup tanpa rasa takut, tapi keberanian untuk memahami dan mempersiapkannya. Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/",
+     "title": "047 - Aku Mau Nikah... Tapi Aku Takut",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 1026965,
+     "is_explicit": false,
+     "release_date": "2026-10-27",
+     "spotify_uri": "spotify:episode:2v0c039IKRxAOWAyX87hPz",
+     "spotify_url": "https://open.spotify.com/episode/2v0c039IKRxAOWAyX87hPz?si=9Or-AkVMR7S_jPzCEodBrA",
+     "subtitle": "Lagi ramai tren “Stop the Wedding”, tapi apa setiap keraguan dalam hubungan berarti kita harus batal menikah? Di episode ini, kita ngobrolin cara membedakan red flag yang gak bisa ditoleransi dengan perbedaan yang masih bisa diusahakan bersama. Mulai dari konflik, kompromi, sampai tekanan media sosial yang bisa memengaruhi cara kita menilai pasangan. Karena menikah bukan tentang menemukan orang yang sempurna, tapi memastikan kita merasa aman bersama seseorang yang mau terus berjuang dan bertumbuh. Jadi, kapan keraguan perlu dibicarakan, dan kapan kita benar-benar perlu berhenti? Check Out Our Book: Love Talk 1.0 https://linktr.ee/lovetalkwithtc/",
+     "title": "046 - Stop the Wedding: Batal Sekarang atau Menyesal Seumur Hidup?",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": "https://partner.spotify.dev/v2/experiences/spotify:show:26DYQBOVR0qSUQAAPLq2MJ/sections/episodes/items?offset=10",
+   "next_offset": 10,
+   "title": "",
+   "total_items": null
+  }
+ ],
+ "status": 200,
+ "title": "Love Talk"
+}

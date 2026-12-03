@@ -1,0 +1,50 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:44dTPHiE4nqcocLpdY1NKd",
+     "spotify_url": "https://open.spotify.com/show/44dTPHiE4nqcocLpdY1NKd?si=-_hcHNJNQlCdPUs1Kcj9Qg",
+     "subtitle": "Author(s): Ali Hazelwood\nNarrator(s): Callie Dalton, Teddy Hamilton\n\nThe Instant New York Times Bestseller and TikTok Sensation!When a fake relationship between scientists meets the irresistible force of attraction, it throws one woman's carefully calculated theories on love into chaos.As a third-year Ph.D. candidate, Olive Smith doesn't believe in lasting romantic relationships--but her best friend does, and that's what got her into this situation. Convincing Anh that Olive is dating and well on her way to a happily ever after was always going to take more than hand-wavy Jedi mind tricks: Scientists require proof. So, like any self-respecting biologist, Olive panics and kisses the first man she sees.That man is none other than Adam Carlsen, a young hotshot professor--and well-known ass. Which is why Olive is positively floored when Stanford's reigning lab tyrant agrees to keep her charade a secret and be her fake boyfriend. But when a big science conference goes haywire, putting Olive's career on the Bunsen burner, Adam surprises her again with his unyielding support and even more unyielding...six-pack abs.Suddenly their little experiment feels dangerously close to combustion. And Olive discovers that the only thing more complicated than a hypothesis on love is putting her own heart under the microscope.",
+     "title": "The Love Hypothesis",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:696p9c2eYR4wbW9UJFsjVy",
+     "spotify_url": "https://open.spotify.com/show/696p9c2eYR4wbW9UJFsjVy?si=IS-sNrreSc6GR7d_SJU4oQ",
+     "subtitle": "Author(s): Bibliothek des Schreckens, David Nathan, H. P. Lovecraft, Andy Matern\nNarrator(s): David Nathan\n\nUnheimliches Grauen vom Großmeister der Angst – H. P. LovecraftEin junger Liebhaber der Genealogie und der Geschichte dringt in die Annalen seiner eigenen Vergangenheit ein und stößt dabei auf einen höchst unguten Vorfahren, der sich mit vormenschlichen bösen Mächten eingelassen hat. Seine mit wissenschaftlicher Akribie betriebenen Nachforschungen wecken das Ur-Böse, das längst noch nicht tot ist. Das Ungute nimmt seinen Lauf und gipfelt in einem wahren Pandämonium der Angst. Wirklich nichts für schwache Nerven!Der Fall Charles Dexter Ward ist ein wirklich großartiger Gruselroman, dessen wissenschaftliche Zusammenhänge eine bemerkenswert finstere Atmosphäre erschaffen. Diese Geschichte ist das Meisterwerk des Horror-Meisters H. P. Lovecraft.  Translated By: Andreas Diesel, Felix F. Frey",
+     "title": "Lovecraft: Der Fall Charles Dexter Ward",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:0IaBPURlhEIRQCffQlVASq",
+     "spotify_url": "https://open.spotify.com/show/0IaBPURlhEIRQCffQlVASq?si=cJaNwQQvRJSkSLp1FTUzSg",
+     "subtitle": "Author(s): Ana Huang\nNarrator(s): Aiden Snow, Cindy Kay\n\nHe has a heart of ice . . . but for her, he'd burn the world.Alex Volkov is a devil blessed with the face of an angel and cursed with a past he can't escape. Driven by a tragedy that has haunted him for most of his life, his ruthless pursuits for success and vengeance leave little room for matters of the heart.But when he's forced to look after his best friend's sister, he starts to feel something in his chest: A crack. A melt. A fire that could end his world as he knew it.Ava Chen is a free spirit trapped by nightmares of a childhood she can't remember. But despite her broken past, she's never stopped seeing the beauty in the world . . . including the heart beneath the icy exterior of a man she shouldn't want.Her brother's best friend. Her neighbor. Her savior and her downfall.Theirs is a love that was never supposed to happen—but when it does, it unleashes secrets that could destroy them both . . . and everything they hold dear.Contains mature themes.",
+     "title": "Twisted Love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Audiobooks",
+   "total_items": 57
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

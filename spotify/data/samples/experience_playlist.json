@@ -1,0 +1,52 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "entity",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 178822,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1o9mAOmNm3wT2NdyGV1Ard",
+     "spotify_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard?si=PSdzRIrQQX2NyUz5EVoRRA",
+     "subtitle": "Jamie Miller",
+     "title": "Babydoll",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 225834,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3h5T5JypYU7huFiVYhv1dr",
+     "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr?si=iXuAtRBgQEG_KbLjlFZagQ",
+     "subtitle": "KAROL G, Judeline, rusowsky",
+     "title": "BbY WOW",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 224877,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:4HCOHRCSQelz2GPX8iTamO",
+     "spotify_url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO?si=L2wjxf-WRFu6B7uS9dRmUQ",
+     "subtitle": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+     "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": "https://partner.spotify.dev/v2/experiences/spotify:playlist:37i9dQZF1DXcBWIGoYBM5M/sections/contents/items?offset=10",
+   "next_offset": 10,
+   "title": "",
+   "total_items": null
+  }
+ ],
+ "status": 200,
+ "title": "Today’s Top Hits"
+}

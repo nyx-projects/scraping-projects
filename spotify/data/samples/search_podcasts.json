@@ -1,0 +1,50 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:26DYQBOVR0qSUQAAPLq2MJ",
+     "spotify_url": "https://open.spotify.com/show/26DYQBOVR0qSUQAAPLq2MJ?si=ZS60C1s9RdymKuPpKMXbFg",
+     "subtitle": "Tim and Chels",
+     "title": "Love Talk",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:2ohboL51Q8qJUliXyKwXfo",
+     "spotify_url": "https://open.spotify.com/show/2ohboL51Q8qJUliXyKwXfo?si=wUylX05WRoOY2ZfOgVaGUw",
+     "subtitle": "Zeke Wilson",
+     "title": "We Love ASMR",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:show:6jpbkFJUJbhp7Es6BPBJio",
+     "spotify_url": "https://open.spotify.com/show/6jpbkFJUJbhp7Es6BPBJio?si=TMYFz1p1Sh2N-omyyYrXLA",
+     "subtitle": "Lovely English Stories",
+     "title": "Lovely English Stories",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Shows",
+   "total_items": 48
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

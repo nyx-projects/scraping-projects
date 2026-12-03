@@ -1,0 +1,44 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:7vixQCmfTSzpKfBLJfEPWW",
+     "spotify_url": "https://open.spotify.com/playlist/7vixQCmfTSzpKfBLJfEPWW?si=ill0oPGJTr-eV_S8plvqGg",
+     "subtitle": "",
+     "title": "butterfly era english mode💢",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:3C7riAhjnwljwBNe8MSGrI",
+     "spotify_url": "https://open.spotify.com/playlist/3C7riAhjnwljwBNe8MSGrI?si=Snl9unhpTS2_jA70TnifPg",
+     "subtitle": "lagu inggris tiktok 2026 - sad & love songs - lagi viral - best tiktok sad songs - lagu galau inggris viral - viral hits 🎵",
+     "title": "lagu inggris tiktok viral 2026",
+     "traits": []
+    },
+    {
+     "is_explicit": false,
+     "spotify_uri": "spotify:playlist:37i9dQZF1EIeSQj5uvW1La",
+     "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1EIeSQj5uvW1La?si=ILJ5VQs8RFW8bRhJRnA_Pg",
+     "subtitle": "Hopeless Romantic Love music for you. Also try hindi pop, bollywood, singer-songwriter, indonesian indie, alternative",
+     "title": "Hopeless Romantic Love Mix",
+     "traits": []
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Playlists",
+   "total_items": 60
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

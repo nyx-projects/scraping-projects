@@ -1,0 +1,53 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 1519746,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:2JthPa0KCZfuvKCBlxfCJs",
+     "spotify_url": "https://open.spotify.com/episode/2JthPa0KCZfuvKCBlxfCJs?si=-vyaWs0kSB-ufOJwduQQEA",
+     "subtitle": "Kicau Mania",
+     "title": "LOVE BIRD JUARA",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 461287,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:0OUQ2hMrkrxY04KDCvd5Yy",
+     "spotify_url": "https://open.spotify.com/episode/0OUQ2hMrkrxY04KDCvd5Yy?si=iY6KhYZ3THaEFv6CM0n_3Q",
+     "subtitle": "Zeke Wilson",
+     "title": "ASMR",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 664787,
+     "is_explicit": false,
+     "spotify_uri": "spotify:episode:4pSQgun0z7gSsesxgNfi3D",
+     "spotify_url": "https://open.spotify.com/episode/4pSQgun0z7gSsesxgNfi3D?si=NBOx7MuWTPeSsHLSrC1vnA",
+     "subtitle": "Dhot Design Network",
+     "title": "GARA-GARA VIDEO 13 DETIK, ALDO MAU CERAI DARI DINDA ?! - BABAKO",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Episodes",
+   "total_items": null
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}

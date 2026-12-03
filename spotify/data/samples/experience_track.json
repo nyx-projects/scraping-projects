@@ -1,0 +1,52 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "entity",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 226073,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:53iuhJlwXhSER5J2IYYv1W",
+     "spotify_url": "https://open.spotify.com/track/53iuhJlwXhSER5J2IYYv1W?si=Tdn4eRkVRwinrQxlCZHlKw",
+     "subtitle": null,
+     "title": "The Fate of Ophelia",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 225868,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:11hcBLPtbMp4aQI6zGQLub",
+     "spotify_url": "https://open.spotify.com/track/11hcBLPtbMp4aQI6zGQLub?si=YthYl6vXSNWhuaWs6jBcTg",
+     "subtitle": null,
+     "title": "Patient Zero",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 231826,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1u8c2t2Cy7UBoG4ArRcF5g",
+     "spotify_url": "https://open.spotify.com/track/1u8c2t2Cy7UBoG4ArRcF5g?si=aEhek-lmRtCQDLOqZglJAA",
+     "subtitle": null,
+     "title": "Blank Space",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Popular tracks by Taylor Swift",
+   "total_items": null
+  }
+ ],
+ "status": 200,
+ "title": "Love Story (Taylor’s Version)"
+}

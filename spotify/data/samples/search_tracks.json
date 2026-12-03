@@ -1,0 +1,53 @@
+{
+ "attribution": "Content provided by Spotify",
+ "id": null,
+ "ok": true,
+ "rendering_style": "search",
+ "sections": [
+  {
+   "id": null,
+   "items": [
+    {
+     "duration_ms": 235766,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:3CeCwYWvdfXbZLXFhBrbnf",
+     "spotify_url": "https://open.spotify.com/track/3CeCwYWvdfXbZLXFhBrbnf?si=QEKlxsjSTXGvRX8fX9TZFw",
+     "subtitle": "Taylor Swift",
+     "title": "Love Story (Taylor’s Version)",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 213466,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:1UNEuG9DYOWiikf00ayr52",
+     "spotify_url": "https://open.spotify.com/track/1UNEuG9DYOWiikf00ayr52?si=vgWHT2R_TCCQetbE0ihD4A",
+     "subtitle": "Ravyn Lenae",
+     "title": "Love Me Not",
+     "traits": [
+      "PLAYABLE"
+     ]
+    },
+    {
+     "duration_ms": 255333,
+     "is_explicit": false,
+     "spotify_uri": "spotify:track:0W4NhJhcqKCqEP2GIpDCDq",
+     "spotify_url": "https://open.spotify.com/track/0W4NhJhcqKCqEP2GIpDCDq?si=tLc-WsTJReOjH12J-M1Nfw",
+     "subtitle": "Keyshia Cole",
+     "title": "Love",
+     "traits": [
+      "PLAYABLE"
+     ]
+    }
+   ],
+   "next": null,
+   "next_offset": null,
+   "title": "Tracks",
+   "total_items": null
+  }
+ ],
+ "spotify_search_url": "https://open.spotify.com/search/love",
+ "status": 200,
+ "title": null
+}
