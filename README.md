@@ -12,6 +12,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `komiku/` | komiku.org | Selesai 2026-12-03 |
 | `shinigami/` | s1.shinigami.mx (api.shinigami.io) | Selesai 2026-12-03 |
 | `westmanga/` | v1.westmanga.my / v1.westmanga.top | Berjalan — fase detail series + komentar |
+| `elevenlabs/` | api.elevenlabs.io | Selesai 2026-12-04 — audit API (583 operasi) + TTS via API key |
 
 ## Konvensi
 
