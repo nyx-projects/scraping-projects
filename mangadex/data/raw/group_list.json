@@ -1,0 +1,99 @@
+{
+ "result": "ok",
+ "response": "collection",
+ "data": [
+  {
+   "id": "6f066753-22c8-4e55-83fa-72fd39819dfd",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Kasansa",
+    "altNames": [],
+    "locked": false,
+    "website": "https://instagram.com/inkasuke1?igshid=MTNiYzNiMzkwZA==",
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "Selamat datang bro saya suka TL komik / manga kalau lagi ada waktu senggang ",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-11-23T23:01:33+00:00",
+    "updatedAt": "2023-11-30T21:15:24+00:00",
+    "version": 2
+   },
+   "relationships": [
+    {
+     "id": "7a6363b4-00af-453f-a203-98ece4df54a4",
+     "type": "leader"
+    },
+    {
+     "id": "7a6363b4-00af-453f-a203-98ece4df54a4",
+     "type": "member"
+    }
+   ]
+  },
+  {
+   "id": "6f07005e-b477-41f7-811b-d65d645c9bff",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "ryowalker",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "A Tales of Sunshine | #أترجم لأاسعد ثلّة من العالم",
+    "twitter": "https://twitter.com/re7_walker",
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2023-11-02T23:45:42+00:00",
+    "updatedAt": "2023-11-02T23:45:42+00:00",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "6f0bfb33-9679-4a40-8d22-aa1959caef23",
+   "type": "scanlation_group",
+   "attributes": {
+    "name": "Area 52",
+    "altNames": [],
+    "locked": false,
+    "website": null,
+    "ircServer": null,
+    "ircChannel": null,
+    "discord": null,
+    "contactEmail": null,
+    "description": "",
+    "twitter": null,
+    "mangaUpdates": null,
+    "focusedLanguages": [],
+    "official": false,
+    "verified": false,
+    "inactive": false,
+    "publishDelay": null,
+    "exLicensed": false,
+    "createdAt": "2025-03-20T22:11:21+00:00",
+    "updatedAt": "2025-03-20T22:11:21+00:00",
+    "version": 1
+   },
+   "relationships": []
+  }
+ ],
+ "limit": 3,
+ "offset": 0,
+ "total": 51654
+}

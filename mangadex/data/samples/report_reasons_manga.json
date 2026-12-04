@@ -1,0 +1,49 @@
+{
+ "result": "ok",
+ "response": "collection",
+ "data": [
+  {
+   "id": "1a0b6e60-cacd-453f-ba16-b0aafee3ddad",
+   "type": "report_reason",
+   "attributes": {
+    "reason": {
+     "en": "Incorrect or missing volume numbers"
+    },
+    "detailsRequired": true,
+    "category": "manga",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "8a44e534-d2b1-11eb-a84d-0242ac110002",
+   "type": "report_reason",
+   "attributes": {
+    "reason": {
+     "en": "Troll entry"
+    },
+    "detailsRequired": false,
+    "category": "manga",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "8a44e584-d2b1-11eb-a84d-0242ac110002",
+   "type": "report_reason",
+   "attributes": {
+    "reason": {
+     "en": "Duplicate entry"
+    },
+    "detailsRequired": true,
+    "category": "manga",
+    "version": 1
+   },
+   "relationships": []
+  }
+ ],
+ "_trimmed_note": "data list cut: 7 -> 3 items",
+ "limit": 7,
+ "offset": 0,
+ "total": 7
+}
