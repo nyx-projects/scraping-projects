@@ -1,0 +1,313 @@
+{
+ "playerAvatarTypes": [
+  "R6",
+  "R15"
+ ],
+ "scales": {
+  "height": {
+   "min": 0.9,
+   "max": 1.05,
+   "increment": 0.01
+  },
+  "width": {
+   "min": 0.7,
+   "max": 1.0,
+   "increment": 0.01
+  },
+  "head": {
+   "min": 0.95,
+   "max": 1.0,
+   "increment": 0.01
+  },
+  "proportion": {
+   "min": 0.0,
+   "max": 1.0,
+   "increment": 0.01
+  },
+  "bodyType": {
+   "min": 0.0,
+   "max": 1.0,
+   "increment": 0.01
+  }
+ },
+ "wearableAssetTypes": [
+  {
+   "maxNumber": 1,
+   "id": 2,
+   "name": "T-Shirt"
+  },
+  {
+   "maxNumber": 3,
+   "id": 8,
+   "name": "Hat"
+  },
+  {
+   "maxNumber": 1,
+   "id": 11,
+   "name": "Shirt"
+  }
+ ],
+ "accessoryRefinementTypes": [
+  8,
+  42,
+  43
+ ],
+ "accessoryRefinementLowerBounds": {
+  "Hat": {
+   "position": {
+    "xPosition": -0.25,
+    "yPosition": -0.25,
+    "zPosition": -0.25
+   },
+   "rotation": {
+    "xRotation": -30.0,
+    "yRotation": -30.0,
+    "zRotation": -30.0
+   },
+   "scale": {
+    "xScale": 0.8,
+    "yScale": 0.8,
+    "zScale": 0.8
+   }
+  },
+  "FaceAccessory": {
+   "position": {
+    "xPosition": -0.25,
+    "yPosition": -0.25,
+    "zPosition": -0.25
+   },
+   "rotation": {
+    "xRotation": -30.0,
+    "yRotation": -30.0,
+    "zRotation": -30.0
+   },
+   "scale": {
+    "xScale": 0.8,
+    "yScale": 0.8,
+    "zScale": 0.8
+   }
+  },
+  "NeckAccessory": {
+   "position": {
+    "xPosition": -0.25,
+    "yPosition": -0.25,
+    "zPosition": -0.25
+   },
+   "rotation": {
+    "xRotation": -30.0,
+    "yRotation": -30.0,
+    "zRotation": -30.0
+   },
+   "scale": {
+    "xScale": 0.8,
+    "yScale": 0.8,
+    "zScale": 0.8
+   }
+  },
+  "ShoulderAccessory": {
+   "position": {
+    "xPosition": -0.25,
+    "yPosition": -0.25,
+    "zPosition": -0.25
+   },
+   "rotation": {
+    "xRotation": -30.0,
+    "yRotation": -30.0,
+    "zRotation": -30.0
+   },
+   "scale": {
+    "xScale": 0.8,
+    "yScale": 0.8,
+    "zScale": 0.8
+   }
+  },
+  "FrontAccessory": {
+   "position": {
+    "xPosition": -0.25,
+    "yPosition": -0.25,
+    "zPosition": -0.25
+   },
+   "rotation": {
+    "xRotation": -15.0,
+    "yRotation": -30.0,
+    "zRotation": -30.0
+   },
+   "scale": {
+    "xScale": 0.8,
+    "yScale": 0.8,
+    "zScale": 0.8
+   }
+  },
+  "BackAccessory": {
+   "position": {
+    "xPosition": -0.25,
+    "yPosition": -0.25,
+    "zPosition": -0.25
+   },
+   "rotation": {
+    "xRotation": -15.0,
+    "yRotation": -30.0,
+    "zRotation": -30.0
+   },
+   "scale": {
+    "xScale": 0.8,
+    "yScale": 0.8,
+    "zScale": 0.8
+   }
+  }
+ },
+ "accessoryRefinementUpperBounds": {
+  "Hat": {
+   "position": {
+    "xPosition": 0.25,
+    "yPosition": 0.25,
+    "zPosition": 0.25
+   },
+   "rotation": {
+    "xRotation": 30.0,
+    "yRotation": 30.0,
+    "zRotation": 30.0
+   },
+   "scale": {
+    "xScale": 1.2,
+    "yScale": 1.2,
+    "zScale": 1.2
+   }
+  },
+  "FaceAccessory": {
+   "position": {
+    "xPosition": 0.25,
+    "yPosition": 0.25,
+    "zPosition": 0.25
+   },
+   "rotation": {
+    "xRotation": 30.0,
+    "yRotation": 30.0,
+    "zRotation": 30.0
+   },
+   "scale": {
+    "xScale": 1.2,
+    "yScale": 1.2,
+    "zScale": 1.2
+   }
+  },
+  "NeckAccessory": {
+   "position": {
+    "xPosition": 0.25,
+    "yPosition": 0.25,
+    "zPosition": 0.25
+   },
+   "rotation": {
+    "xRotation": 30.0,
+    "yRotation": 30.0,
+    "zRotation": 30.0
+   },
+   "scale": {
+    "xScale": 1.2,
+    "yScale": 1.2,
+    "zScale": 1.2
+   }
+  },
+  "ShoulderAccessory": {
+   "position": {
+    "xPosition": 0.25,
+    "yPosition": 0.25,
+    "zPosition": 0.25
+   },
+   "rotation": {
+    "xRotation": 30.0,
+    "yRotation": 30.0,
+    "zRotation": 30.0
+   },
+   "scale": {
+    "xScale": 1.2,
+    "yScale": 1.2,
+    "zScale": 1.2
+   }
+  },
+  "FrontAccessory": {
+   "position": {
+    "xPosition": 0.25,
+    "yPosition": 0.25,
+    "zPosition": 0.25
+   },
+   "rotation": {
+    "xRotation": 15.0,
+    "yRotation": 30.0,
+    "zRotation": 30.0
+   },
+   "scale": {
+    "xScale": 1.2,
+    "yScale": 1.2,
+    "zScale": 1.2
+   }
+  },
+  "BackAccessory": {
+   "position": {
+    "xPosition": 0.25,
+    "yPosition": 0.25,
+    "zPosition": 0.25
+   },
+   "rotation": {
+    "xRotation": 15.0,
+    "yRotation": 30.0,
+    "zRotation": 30.0
+   },
+   "scale": {
+    "xScale": 1.2,
+    "yScale": 1.2,
+    "zScale": 1.2
+   }
+  }
+ },
+ "bodyColorsPalette": [
+  {
+   "brickColorId": 361,
+   "hexColor": "#564236",
+   "name": "Dirt brown"
+  },
+  {
+   "brickColorId": 192,
+   "hexColor": "#694028",
+   "name": "Reddish brown"
+  },
+  {
+   "brickColorId": 217,
+   "hexColor": "#7C5C46",
+   "name": "Brown"
+  }
+ ],
+ "basicBodyColorsPalette": [
+  {
+   "brickColorId": 364,
+   "hexColor": "#5A4C42",
+   "name": "Dark taupe"
+  },
+  {
+   "brickColorId": 217,
+   "hexColor": "#7C5C46",
+   "name": "Brown"
+  },
+  {
+   "brickColorId": 359,
+   "hexColor": "#AF9483",
+   "name": "Linen"
+  }
+ ],
+ "minimumDeltaEBodyColorDifference": 11.4,
+ "proportionsAndBodyTypeEnabledForUser": true,
+ "defaultClothingAssetLists": {
+  "defaultShirtAssetIds": [
+   855776103,
+   855760101,
+   855766176
+  ],
+  "defaultPantAssetIds": [
+   855783877,
+   855780360,
+   855781078
+  ]
+ },
+ "bundlesEnabledForUser": true,
+ "emotesEnabledForUser": true
+}

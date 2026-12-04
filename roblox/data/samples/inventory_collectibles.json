@@ -1,0 +1,39 @@
+{
+ "previousPageCursor": null,
+ "nextPageCursor": "59598_1_093cda8ad1e4afc04a8019d86bd46a75",
+ "data": [
+  {
+   "userAssetId": 28605,
+   "serialNumber": 0,
+   "assetId": 1028606,
+   "name": "Red Baseball Cap",
+   "recentAveragePrice": 1563,
+   "originalPrice": 7,
+   "assetStock": 118959,
+   "buildersClubMembershipType": "None",
+   "isOnHold": false
+  },
+  {
+   "userAssetId": 28994,
+   "serialNumber": 0,
+   "assetId": 1028720,
+   "name": "Classic ROBLOX Viking Helm",
+   "recentAveragePrice": 6317,
+   "originalPrice": 125,
+   "assetStock": 5473,
+   "buildersClubMembershipType": "None",
+   "isOnHold": false
+  },
+  {
+   "userAssetId": 30169,
+   "serialNumber": 0,
+   "assetId": 1029025,
+   "name": "The Classic ROBLOX Fedora",
+   "recentAveragePrice": 466484,
+   "originalPrice": 900,
+   "assetStock": 10647,
+   "buildersClubMembershipType": "None",
+   "isOnHold": false
+  }
+ ]
+}

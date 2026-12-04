@@ -1,0 +1,48 @@
+{
+ "previousPageCursor": "eyJrZXkiOiIwIiwic29ydE9yZGVyIjoiRGVzYyIsInBhZ2luZ0RpcmVjdGlvbiI6IkJhY2t3YXJkIiwicGFnZU51bWJlciI6MSwiZGlzY3JpbWluYXRvciI6Imdyb3VwSWQ6MSIsImNvdW50IjoxMH0KNmRjMmI0ZjhiNjNiMTllODAzOWFkNmJmNDlhN2VkNWVhYzY0YjYzMWQ2MDYxNTg1N2YwMmZkODBhNjUzNjVkZQ==",
+ "nextPageCursor": "eyJrZXkiOiJpZF8yendBQUFTZHlNa2NyeEJDSWVlMmh5elpHT3I1d184N01uTnBBIiwic29ydE9yZGVyIjoiQXNjIiwicGFnaW5nRGlyZWN0aW9uIjoiRm9yd2FyZCIsInBhZ2VOdW1iZXIiOjEsImRpc2NyaW1pbmF0b3IiOiJncm91cElkOjEiLCJjb3VudCI6MTB9CmNlMWNkZjUyOWJkMDVjZjJlYjYzYTNjOThjYmMyOGQyNTZiYTRhMzJjMWZiMDhhZmE5MzIwNWI1ZDEyMzBiYWU=",
+ "data": [
+  {
+   "user": {
+    "hasVerifiedBadge": false,
+    "userId": 1885556,
+    "username": "LegendScript992",
+    "displayName": "LegendScript992"
+   },
+   "role": {
+    "id": 169,
+    "name": "--",
+    "rank": 1,
+    "color": 0
+   }
+  },
+  {
+   "user": {
+    "hasVerifiedBadge": false,
+    "userId": 1084006,
+    "username": "jersub1",
+    "displayName": "jersub1"
+   },
+   "role": {
+    "id": 169,
+    "name": "--",
+    "rank": 1,
+    "color": 0
+   }
+  },
+  {
+   "user": {
+    "hasVerifiedBadge": false,
+    "userId": 1937667,
+    "username": "sodabottle1998",
+    "displayName": "sodabottle1998"
+   },
+   "role": {
+    "id": 169,
+    "name": "--",
+    "rank": 1,
+    "color": 0
+   }
+  }
+ ]
+}

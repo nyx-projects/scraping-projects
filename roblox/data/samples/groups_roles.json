@@ -1,0 +1,27 @@
+{
+ "groupId": 1,
+ "roles": [
+  {
+   "id": 231,
+   "name": "Guest",
+   "rank": 0,
+   "memberCount": 0,
+   "color": 0
+  },
+  {
+   "id": 12884901889,
+   "name": "Member",
+   "rank": 1,
+   "memberCount": 301650,
+   "isBase": true,
+   "color": 0
+  },
+  {
+   "id": 169,
+   "name": "--",
+   "rank": 1,
+   "memberCount": 301937,
+   "color": 0
+  }
+ ]
+}

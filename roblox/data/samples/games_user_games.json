@@ -1,0 +1,54 @@
+{
+ "previousPageCursor": null,
+ "nextPageCursor": null,
+ "data": [
+  {
+   "id": 295594,
+   "name": "Chaos Canyon",
+   "description": "Experience Chaos Canyon - Escape from Desolation Valley, explore the ruins on the cliffs, walk on the Sky Bridge and hold the Battle Cube from invaders! This map features models created by the community, including: PilotLuke, tingc222, and Yahoo.\n\nChaos Canyon is a classic Brick Battle game, and was…",
+   "creator": {
+    "id": 1,
+    "type": "User"
+   },
+   "rootPlace": {
+    "id": 14403,
+    "type": "Place"
+   },
+   "created": "2013-10-31T22:09:58.407Z",
+   "updated": "2026-09-21T19:26:08.627Z",
+   "placeVisits": 12186007
+  },
+  {
+   "id": 246424,
+   "name": "Rocket Arena",
+   "description": "This map goes back to the basics: Rockets, jetboots, and blowing up bridges. Out-maneuver your foes using your jetboots, cut off their escape by nuking the bridges, and rain doom down upon them using a rapid-fire rocket launcher. But don't fall in the lava - ouch!\n\nRocket Arena is a unique Brick Bat…",
+   "creator": {
+    "id": 1,
+    "type": "User"
+   },
+   "rootPlace": {
+    "id": 25415,
+    "type": "Place"
+   },
+   "created": "2013-10-31T22:08:58.91Z",
+   "updated": "2026-09-19T17:39:06.813Z",
+   "placeVisits": 16692145
+  },
+  {
+   "id": 13058,
+   "name": "Crossroads",
+   "description": "The classic Roblox level is back! Crossroads is Roblox's very first multiplayer game. It is a classic brick battle game with a destructible environment. All great warriors find themselves here.\n\n\"I joined the Roblox team just as they were rolling out the first multiplayer Roblox level - a very early…",
+   "creator": {
+    "id": 1,
+    "type": "User"
+   },
+   "rootPlace": {
+    "id": 1818,
+    "type": "Place"
+   },
+   "created": "2013-10-31T22:02:54.103Z",
+   "updated": "2026-09-17T19:58:32.32Z",
+   "placeVisits": 40105103
+  }
+ ]
+}

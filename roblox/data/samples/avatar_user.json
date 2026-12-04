@@ -1,0 +1,51 @@
+{
+ "scales": {
+  "height": 1.0,
+  "width": 1.0,
+  "head": 1.0,
+  "depth": 1.0,
+  "proportion": 0.0,
+  "bodyType": 0.0
+ },
+ "playerAvatarType": "R15",
+ "bodyColors": {
+  "headColorId": 194,
+  "torsoColorId": 23,
+  "rightArmColorId": 194,
+  "leftArmColorId": 194,
+  "rightLegColorId": 102,
+  "leftLegColorId": 102
+ },
+ "assets": [
+  {
+   "id": 301811432,
+   "name": "Oakley Pants",
+   "assetType": {
+    "id": 12,
+    "name": "Pants"
+   },
+   "currentVersionId": 10151325111
+  },
+  {
+   "id": 607702162,
+   "name": "Roblox Baseball Cap",
+   "assetType": {
+    "id": 8,
+    "name": "Hat"
+   },
+   "currentVersionId": 1171146069
+  },
+  {
+   "id": 607785314,
+   "name": "ROBLOX Jacket",
+   "assetType": {
+    "id": 11,
+    "name": "Shirt"
+   },
+   "currentVersionId": 955993454
+  }
+ ],
+ "defaultShirtApplied": false,
+ "defaultPantsApplied": false,
+ "emotes": []
+}

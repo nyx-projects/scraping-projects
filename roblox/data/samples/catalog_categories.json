@@ -1,0 +1,115 @@
+[
+ {
+  "category": "All",
+  "assetTypeIds": [
+   11,
+   2,
+   12
+  ],
+  "bundleTypeIds": [
+   1,
+   2,
+   3
+  ],
+  "categoryId": 1,
+  "name": "All Items",
+  "orderIndex": 1,
+  "subcategories": [],
+  "isSearchable": true
+ },
+ {
+  "category": "Body",
+  "assetTypeIds": [
+   41,
+   17,
+   18
+  ],
+  "bundleTypeIds": [
+   4,
+   1
+  ],
+  "categoryId": 18,
+  "name": "Body",
+  "orderIndex": 2,
+  "subcategories": [
+   {
+    "subcategory": "BodyPartsBundles",
+    "assetTypeIds": [],
+    "bundleTypeIds": [
+     1
+    ],
+    "subcategoryId": 37,
+    "name": "Full Bodies",
+    "shortName": null
+   },
+   {
+    "subcategory": "HairAccessories",
+    "assetTypeIds": [
+     41
+    ],
+    "bundleTypeIds": [],
+    "subcategoryId": 20,
+    "name": "Hair",
+    "shortName": null
+   },
+   {
+    "subcategory": "DynamicHeads",
+    "assetTypeIds": [],
+    "bundleTypeIds": [
+     4
+    ],
+    "subcategoryId": 66,
+    "name": "Heads",
+    "shortName": null
+   }
+  ],
+  "isSearchable": true
+ },
+ {
+  "category": "Clothing",
+  "assetTypeIds": [
+   11,
+   2,
+   12
+  ],
+  "bundleTypeIds": [
+   3
+  ],
+  "categoryId": 3,
+  "name": "Clothing",
+  "orderIndex": 3,
+  "subcategories": [
+   {
+    "subcategory": "TShirtAccessories",
+    "assetTypeIds": [
+     64
+    ],
+    "bundleTypeIds": [],
+    "subcategoryId": 58,
+    "name": "T-Shirts",
+    "shortName": null
+   },
+   {
+    "subcategory": "ShirtAccessories",
+    "assetTypeIds": [
+     65
+    ],
+    "bundleTypeIds": [],
+    "subcategoryId": 59,
+    "name": "Shirts",
+    "shortName": null
+   },
+   {
+    "subcategory": "SweaterAccessories",
+    "assetTypeIds": [
+     68
+    ],
+    "bundleTypeIds": [],
+    "subcategoryId": 62,
+    "name": "Sweaters",
+    "shortName": null
+   }
+  ],
+  "isSearchable": true
+ }
+]
