@@ -9,7 +9,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 
 | Folder | Situs | Status |
 |---|---|---|
-| `komiku/` | komiku.org | Berjalan — fase detail series |
+| `komiku/` | komiku.org | Selesai 2026-12-03 |
 | `shinigami/` | s1.shinigami.mx (api.shinigami.io) | Selesai 2026-12-03 |
 | `westmanga/` | v1.westmanga.my / v1.westmanga.top | Berjalan — fase detail series + komentar |
 
