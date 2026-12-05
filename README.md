@@ -16,6 +16,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `doujindesu/` | doujin.desu.xxx | Selesai 2026-12-04 — 10.770 judul, 55.600 chapter, komentar + reaksi tuntas |
 | `reddit/` | arctic-shift.photon-reddit.com (+ API resmi) | Pemetaan selesai 2026-12-05 — 209 rute resmi, 20 endpoint Arctic Shift, permukaan sesi; panen dihentikan atas keputusan user (parsial 23.804 post tersimpan lokal) |
 | `nhentai/` | nhentai.net/api/v2 | Selesai 2026-12-05 — audit API v2 (143 operasi, katalog 666.323 gallery, semua baca terbuka tanpa auth) + panduan pakai; tanpa panen massal |
+| `hitomi/` | ltn.gold-usergeneratedcontent.net | Selesai 2026-12-05 — audit permukaan data (nozomi int32 BE, gallery .js, algoritma gambar gg.js terbukti); katalog 1.253.270 gallery; host data lama *.hitomi.la mati |
 
 ## Konvensi
 
