@@ -109,6 +109,9 @@ Tiga fase:
   nama disaring keluar** dengan alasan per nama di
   `data/excluded_subreddits.json`, menyisakan **723 subreddit Indonesia
   asli** yang dipanen (terbesar r/indonesia, 993.364 subscriber).
+  (Di repo GitHub berkas excluded itu tersimpan terpecah 4 bagian —
+  `excluded_subreddits_part1..4.json` — karena batas ukuran per push;
+  gabungan keempatnya identik dengan berkas lokal ini.)
 - **Fase B — estimasi.** Untuk tiap subreddit: total post & komentar per tahun
   via `posts|comments/search/aggregate` (`aggregate=created_utc`,
   `frequency=year`; endpoint ini **wajib** diberi `after`/`before`).
