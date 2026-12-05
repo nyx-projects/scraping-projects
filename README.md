@@ -13,6 +13,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `shinigami/` | s1.shinigami.mx (api.shinigami.io) | Selesai 2026-12-03 |
 | `westmanga/` | v1.westmanga.my / v1.westmanga.top | Ditutup 2026-12-04 — apa adanya (proxy habis): detail 6.995/6.995, halaman 78.527/329.882 |
 | `elevenlabs/` | api.elevenlabs.io | Selesai 2026-12-04 — audit API (583 operasi) + TTS via API key |
+| `doujindesu/` | doujin.desu.xxx | Selesai 2026-12-04 — 10.770 judul, 55.600 chapter, komentar + reaksi tuntas |
 
 ## Konvensi
 
