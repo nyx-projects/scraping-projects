@@ -14,6 +14,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `westmanga/` | v1.westmanga.my / v1.westmanga.top | Ditutup 2026-12-04 — apa adanya (proxy habis): detail 6.995/6.995, halaman 78.527/329.882 |
 | `elevenlabs/` | api.elevenlabs.io | Selesai 2026-12-04 — audit API (583 operasi) + TTS via API key |
 | `doujindesu/` | doujin.desu.xxx | Selesai 2026-12-04 — 10.770 judul, 55.600 chapter, komentar + reaksi tuntas |
+| `reddit/` | arctic-shift.photon-reddit.com (+ API resmi) | Pemetaan selesai 2026-12-05 — 209 rute resmi, 20 endpoint Arctic Shift, permukaan sesi; panen 723 subreddit Indonesia + 44 langganan user berjalan |
 
 ## Konvensi
 
