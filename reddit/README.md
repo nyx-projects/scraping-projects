@@ -1,7 +1,12 @@
 # Reddit Scraper — Audit Akses & Pemetaan Menyeluruh
 
 Audit permukaan data Reddit untuk proyek scraping, 2026-12-05.
-**Status: pemetaan menyeluruh SELESAI (2026-12-05); panen data BERJALAN.**
+**Status: pemetaan menyeluruh SELESAI (2026-12-05); panen data
+DIHENTIKAN atas keputusan user (2026-12-05) — rutenya sudah terpetakan
+lengkap, jadi data bisa dipanen ulang kapan pun per kebutuhan. Hasil
+parsial yang sudah terpanen (23.804 post, 42 MB, 295 jendela selesai)
+tersimpan lokal dan panen bisa dilanjutkan persis dari titik itu
+(marker `.done` utuh).**
 Dokumen pendamping: `ENDPOINTS.md` (peta API resmi Reddit),
 `ARCTIC_SHIFT.md` (peta lengkap Arctic Shift API), dan `SESSION_API.md`
 (permukaan `.json` berbasis sesi login — terbukti lewat browser user sendiri).
@@ -92,7 +97,7 @@ Skrip: `probe_cffi.py` (bukti blokir jalur resmi), `fetch_samples.py`
 Catatan lapangan: agregasi posts r/indonesia per bulan kena timeout 422 dua
 kali (subreddit besar) — agregasi per author berjalan normal.
 
-## Panen data — Reddit Indonesia menyeluruh (mulai 2026-12-05)
+## Panen data — Reddit Indonesia menyeluruh (2026-12-05, dihentikan)
 
 Target: semua subreddit bertema Indonesia, dipanen lewat Arctic Shift oleh
 `harvest.py` (stdlib murni, **resumable** — aman dihentikan & dijalankan ulang;
