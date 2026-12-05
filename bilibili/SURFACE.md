@@ -121,3 +121,18 @@ rank list di atas.
 - **Kurang syarat risk-control:** space arc/info (-352; butuh
   parameter sidik-perangkat JS di luar WBI).
 - **Tidak ditemukan:** `archive/stat` (404 pada dua varian param).
+
+## Addendum 2026-12-05 — Streaming (playurl) TERBUKTI
+
+Ditanya user setelah audit utama; dibuktikan `probe_playurl.py`:
+
+- `GET /x/player/playurl?bvid=&cid=&fnval=80&qn=80` **tanpa tanda tangan**
+  → code=0. DASH: 4 trek video + 3 trek audio (sample:
+  `data/samples/playurl_dash.json`, parameter bertanda tangan CDN dibuang).
+- Byte media **benar-benar mengalir** dari CDN bilivideo: Range request ke
+  baseUrl video & audio → HTTP 206, `video/mp4`, header `ftypiso5` valid.
+- Varian `fnval=0` (durl, MP4 satu berkas) juga code=0 dan byte-nya
+  mengalir (uji: video 2.054 dtk, total 210.827.732 byte).
+- Batas anon: meminta qn=80 (1080p) tetap diberi trek 480p (852×480,
+  quality id 32) — resolusi di atas plafon anon butuh login. playurl
+  TIDAK ikut terkena 412 yang memblokir `view`.

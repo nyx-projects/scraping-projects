@@ -58,6 +58,15 @@ kunci/related. Jangan menyebut angka 1000 sebagai "total video".
   bila suatu hari dibutuhkan. Info UP tetap bisa lewat `card?mid=`.
 - `archive/stat`: 404 non-JSON (tampak dipindah/dipensiunkan).
 
+## Streaming — terbukti bisa
+
+`GET /x/player/playurl` (tanpa tanda tangan) mengembalikan stream DASH
+(video + audio terpisah) dan varian durl (MP4 satu berkas); byte medianya
+terbukti mengalir dari CDN bilivideo (HTTP 206, header MP4 valid —
+`probe_playurl.py`). Plafon anon berlaku: meminta 1080p tetap diberi
+480p; resolusi penuh butuh login. Menariknya, playurl **tidak** ikut
+terkena 412 yang memblokir `view`.
+
 ## Panduan Pakai Cepat (untuk proyek berikutnya)
 
 Base: `https://api.bilibili.com`. Header `User-Agent` peramban +
@@ -79,8 +88,12 @@ Base: `https://api.bilibili.com`. Header `User-Agent` peramban +
    search type media_bangumi).
 7. **Etika** — jeda ±1 detik; 412 adalah sinyal berhenti, bukan untuk
    diakali dengan membanjiri ulang.
+8. **Putar/unduh video** — cid dari `player/pagelist`, lalu
+   `/x/player/playurl?bvid=&cid=&fnval=80` (DASH) atau `fnval=0`
+   (MP4 utuh); tanpa tanda tangan; kualitas anon mentok 480p.
 
 ## Sample
 
-21 berkas di `data/samples/`: JSON tiap endpoint terbukti + XML danmaku
-asli + respons batas (412 view, -352 space, -400 card) sebagai bukti.
+22 berkas di `data/samples/`: JSON tiap endpoint terbukti (termasuk
+playurl DASH) + XML danmaku asli + respons batas (412 view, -352 space,
+-400 card) sebagai bukti.
