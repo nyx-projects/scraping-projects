@@ -18,6 +18,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `nhentai/` | nhentai.net/api/v2 | Selesai 2026-12-05 — audit API v2 (143 operasi, katalog 666.323 gallery, semua baca terbuka tanpa auth) + panduan pakai; tanpa panen massal |
 | `hitomi/` | ltn.gold-usergeneratedcontent.net | Selesai 2026-12-05 — audit permukaan data (nozomi int32 BE, gallery .js, algoritma gambar gg.js terbukti); katalog 1.253.270 gallery; host data lama *.hitomi.la mati |
 | `bilibili/` | api.bilibili.com | Selesai 2026-12-05 — audit API web: WBI terbukti (wbi.py), search/popular/ranking/komentar/danmaku/bangumi terbuka; view 412 risk-control per-IP, space -352 |
+| `nekopoi/` | nekopoi.care/wp-json | Selesai 2026-12-05 — audit WP REST + API kustom plugin (9.558 post, seri via /series, stream playmogo, unduh 5 host × 4 resolusi) + panduan pakai |
 
 ## Konvensi
 
