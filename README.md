@@ -19,6 +19,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `hitomi/` | ltn.gold-usergeneratedcontent.net | Selesai 2026-12-05 — audit permukaan data (nozomi int32 BE, gallery .js, algoritma gambar gg.js terbukti); katalog 1.253.270 gallery; host data lama *.hitomi.la mati |
 | `bilibili/` | api.bilibili.com | Selesai 2026-12-05 — audit API web: WBI terbukti (wbi.py), search/popular/ranking/komentar/danmaku/bangumi terbuka; view 412 risk-control per-IP, space -352 |
 | `nekopoi/` | nekopoi.care/wp-json | Selesai 2026-12-05 — audit WP REST + API kustom plugin (9.558 post, seri via /series, stream playmogo, unduh 5 host × 4 resolusi) + panduan pakai |
+| `javsubid/` | javsubid.asia/wp-json/themevideo/v1 | Selesai 2026-12-05 — audit API tema (6.077 video = kode JAV, aktris 1.943, studio 275; stream mycloudz/streamtape/lulustream) + panduan pakai |
 
 ## Konvensi
 
