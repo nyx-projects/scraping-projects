@@ -110,6 +110,9 @@ def fetch_page(api_url: str, media_type: str, page: int, per_page: int,
                 "Content-Type": "application/json",
                 "Accept": "application/json",
                 "User-Agent": USER_AGENT,
+                # AniList menolak (403) request tanpa Referer; header ini
+                # menamai proyek ini sendiri, bukan menyamar jadi situsnya.
+                "Referer": "https://github.com/nyx-projects/scraping-projects",
             },
             method="POST",
         )
@@ -129,7 +132,9 @@ def fetch_page(api_url: str, media_type: str, page: int, per_page: int,
                       file=sys.stderr)
                 time.sleep(wait)
                 continue
-            raise
+            raise RuntimeError(
+                f"AniList menolak request (HTTP {error.code}): "
+                f"{_error_body_message(error)}") from error
         except (urllib.error.URLError, TimeoutError) as error:
             if attempt < max_retries:
                 wait = min(60, 2 ** attempt * 5)
@@ -146,6 +151,21 @@ def fetch_page(api_url: str, media_type: str, page: int, per_page: int,
         return body["data"]["Page"]
 
     raise RuntimeError("Melebihi batas percobaan ulang.")
+
+
+def _error_body_message(error: urllib.error.HTTPError) -> str:
+    try:
+        raw = error.read().decode("utf-8", errors="replace")
+    except Exception:
+        return error.reason or "tanpa keterangan"
+    try:
+        body = json.loads(raw)
+        messages = [str(e.get("message", e)) for e in body.get("errors", [])]
+        if messages:
+            return "; ".join(messages)
+    except json.JSONDecodeError:
+        pass
+    return raw.strip()[:300] or (error.reason or "tanpa keterangan")
 
 
 def _retry_after_seconds(error: urllib.error.HTTPError) -> float:

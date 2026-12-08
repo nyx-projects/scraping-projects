@@ -10,7 +10,10 @@ bisa dibaca tanpa auth; token hanya perlu untuk mutasi dan data privat user.
 | POST | `https://graphql.anilist.co` | Satu-satunya endpoint GraphQL; body JSON `{query, variables}` |
 
 Header: `Content-Type: application/json`, `Accept: application/json`,
-User-Agent deskriptif.
+User-Agent deskriptif, dan `Referer` yang menamai proyek ini
+(`https://github.com/nyx-projects/scraping-projects`). Tanpa `Referer`,
+AniList menjawab `403` dengan pesan API "temporarily disabled" meski API
+sebenarnya jalan untuk browser.
 
 ## Query yang dipakai scraper
 

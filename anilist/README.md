@@ -61,6 +61,9 @@ sendiri. Kredensial tidak pernah ditulis ke repo.
 ## Status (9 Des 2026)
 
 Scraper siap dan lulus uji lokal melawan server GraphQL tiruan
-(pagination, dedupe, resume, penanda `.done`). Belum full run terhadap API
-AniList langsung; status di tabel README root diperbarui setelah panen
+(pagination, dedupe, resume, penanda `.done`). Percobaan panen full
+9 Des 2026 dari server Muse ditolak AniList dengan `403` ("Your request
+was blocked") sebelum satu halaman pun tersimpan, jadi belum ada data
+hasil panen. Jalankan dari jaringan/IP lain, atau coba lagi setelah
+blokirnya reda; status di tabel README root diperbarui setelah panen
 pertama selesai.
