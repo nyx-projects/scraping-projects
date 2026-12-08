@@ -89,6 +89,31 @@ Scraper tidak memakai mutasi apa pun; dicatat untuk kelengkapan peta.
 `ToggleThreadSubscription`, `SaveThreadComment`, `DeleteThreadComment`,
 `UpdateAniChartSettings`, `UpdateAniChartHighlights`.
 
+## Endpoint private/internal
+
+Ada. Dokumentasi resmi menyebut API publik ini versi yang sedikit
+dipangkas (*trimmed down*) dari API yang dipakai situs AniList sendiri,
+jadi permukaan internal situs lebih luas dari yang tercatat di atas.
+Yang bisa dipastikan dari referensi skema resmi:
+
+- Tipe `InternalPage` — seperti `Page`, plus 7 field khusus internal/mod:
+  `mediaSubmissions`, `characterSubmissions`, `staffSubmissions`,
+  `revisionHistory`, `reports`, `modActions`, `userBlockSearch`.
+  Field root untuk mengaksesnya tidak ada di daftar Root Query publik,
+  jadi ini permukaan internal, bukan untuk klien publik.
+- Argumen khusus mod di skema publik, mis. `status` pada
+  `MediaTagCollection` dan `locked`/`asMod` pada beberapa mutasi
+  aktivitas/thread.
+- Field yang butuh auth (data privat user sendiri): `Viewer`,
+  `Notification`, `Markdown`, `mediaListEntry` pada `Media`, dan semua
+  mutasi. Ini private dalam arti data user, bukan endpoint tersembunyi.
+- Tidak ditemukan REST internal terpisah yang masih hidup: situs dan
+  AniChart berjalan di GraphQL yang sama. Jejak `anilist.co/api/...`
+  di kode lama adalah API v1 REST yang sudah digantikan GraphQL v2,
+  selain jalur OAuth di atas.
+
+Scraper proyek ini tidak memakai permukaan internal/mod tersebut.
+
 ## Query yang dipakai scraper
 
 ```graphql
