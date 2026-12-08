@@ -5,7 +5,9 @@ Pola mengikuti konvensi repo scraping-projects:
 - satu folder per situs/proyek, kode + dokumentasi di repo;
 - resumable: progres disimpan di data/state.json, entri yang sudah
   tertulis tidak ditulis ulang (dedupe berdasarkan id);
-- penanda selesai: data/<type>.done dibuat saat halaman terakhir tercapai;
+- penanda selesai: data/<type>.done dibuat saat batch id terakhir tercapai;
+- Page AniList dibatasi kedalaman 5.000 entri (page x perPage), jadi panen
+  berjalan per batch rentang id (id_in) sampai id maksimum tipe tersebut;
 - kredensial tidak pernah ditulis ke repo (API publik AniList tidak
   membutuhkan token untuk data media);
 - data besar (data/*.jsonl) diarsipkan sebagai release, bukan di-commit.
@@ -34,15 +36,16 @@ USER_AGENT = "nyx-projects/scraping-projects anilist scraper (personal archive)"
 # Jeda bawaan 2,1 detik menjaga laju di bawah 30 req/menit.
 DEFAULT_DELAY = 2.1
 MAX_PER_PAGE = 50
+MAX_PAGE_DEPTH = 5000  # batas page * perPage pada query Page AniList
 
 MEDIA_QUERY = """
-query ($page: Int, $perPage: Int, $type: MediaType) {
+query ($page: Int, $perPage: Int, $type: MediaType, $idIn: [Int]) {
   Page(page: $page, perPage: $perPage) {
     pageInfo {
       currentPage
       hasNextPage
     }
-    media(type: $type, sort: ID) {
+    media(type: $type, id_in: $idIn, sort: ID) {
       id
       idMal
       title { romaji english native }
@@ -94,13 +97,19 @@ query ($page: Int, $perPage: Int, $type: MediaType) {
 """
 
 
-def fetch_page(api_url: str, media_type: str, page: int, per_page: int,
-               max_retries: int = 5) -> dict:
-    """Ambil satu halaman media; tangani 429 dan galat sementara."""
-    payload = json.dumps({
-        "query": MEDIA_QUERY,
-        "variables": {"page": page, "perPage": per_page, "type": media_type},
-    }).encode("utf-8")
+MAX_ID_QUERY = """
+query ($type: MediaType) {
+  Page(page: 1, perPage: 1) {
+    media(type: $type, sort: ID_DESC) { id }
+  }
+}
+"""
+
+
+def graphql_request(api_url: str, query: str, variables: dict,
+                    max_retries: int = 5) -> dict:
+    """Kirim satu request GraphQL; tangani 429 dan galat sementara."""
+    payload = json.dumps({"query": query, "variables": variables}).encode()
 
     for attempt in range(max_retries + 1):
         request = urllib.request.Request(
@@ -148,9 +157,26 @@ def fetch_page(api_url: str, media_type: str, page: int, per_page: int,
             messages = "; ".join(
                 str(e.get("message", e)) for e in body["errors"])
             raise RuntimeError(f"AniList GraphQL error: {messages}")
-        return body["data"]["Page"]
+        return body["data"]
 
     raise RuntimeError("Melebihi batas percobaan ulang.")
+
+
+def fetch_page(api_url: str, media_type: str, page: int, per_page: int,
+               id_in: list[int]) -> dict:
+    """Ambil satu halaman media dalam satu batch rentang id."""
+    data = graphql_request(api_url, MEDIA_QUERY, {
+        "page": page, "perPage": per_page, "type": media_type,
+        "idIn": id_in,
+    })
+    return data["Page"]
+
+
+def fetch_max_id(api_url: str, media_type: str) -> int:
+    """Id media terbesar untuk tipe ini (batas atas batch panen)."""
+    data = graphql_request(api_url, MAX_ID_QUERY, {"type": media_type})
+    media = data["Page"].get("media") or []
+    return int(media[0]["id"]) if media else 0
 
 
 def _error_body_message(error: urllib.error.HTTPError) -> str:
@@ -215,33 +241,52 @@ def load_seen_ids(jsonl_path: Path) -> set[int]:
 
 def scrape_type(media_type: str, data_dir: Path, api_url: str,
                 per_page: int, delay: float, max_pages: int | None,
-                start_page: int | None) -> dict:
-    """Scrape satu tipe media (ANIME/MANGA) secara resumable."""
+                start_id: int | None) -> dict:
+    """Scrape satu tipe media (ANIME/MANGA) per batch id, resumable.
+
+    Page AniList dibatasi kedalaman 5.000 entri, jadi katalog tidak bisa
+    di-page lurus sampai habis. Panen berjalan per batch rentang id
+    (id_in) sebesar batas kedalaman itu, dari id 1 sampai id maksimum.
+    """
     slug = media_type.lower()
     jsonl_path = data_dir / f"{slug}.jsonl"
     done_path = data_dir / f"{slug}.done"
     state_path = data_dir / "state.json"
+    batch_size = max(per_page, (MAX_PAGE_DEPTH // per_page) * per_page)
 
     state = load_state(state_path)
     type_state = state.setdefault(slug, {})
 
-    if done_path.exists() and start_page is None:
+    if done_path.exists() and start_id is None:
         print(f"{slug}: sudah selesai ({done_path.name} ada), dilewati. "
               f"Hapus file itu untuk scrape ulang.")
         return {"type": slug, "written": 0, "pages": 0, "done": True}
 
-    page = start_page if start_page is not None else int(
-        type_state.get("next_page", 1))
+    max_id = int(type_state.get("max_id") or 0)
+    if not max_id:
+        max_id = fetch_max_id(api_url, media_type)
+        type_state["max_id"] = max_id
+        save_state(state_path, state)
+        if delay > 0:
+            time.sleep(delay)
+    print(f"{slug}: id maksimum {max_id}, batch {batch_size} id")
+
+    batch_start = start_id if start_id is not None else int(
+        type_state.get("next_batch_start", 1))
+    page = 1 if start_id is not None else int(type_state.get("next_page", 1))
     seen_ids = load_seen_ids(jsonl_path)
     written = 0
     pages_done = 0
 
     with jsonl_path.open("a", encoding="utf-8") as out:
-        while True:
+        while batch_start <= max_id:
             if max_pages is not None and pages_done >= max_pages:
                 break
-            print(f"{slug}: halaman {page}...")
-            result = fetch_page(api_url, media_type, page, per_page)
+            batch_end = min(batch_start + batch_size - 1, max_id)
+            id_in = list(range(batch_start, batch_end + 1))
+            print(f"{slug}: batch id {batch_start}-{batch_end}, "
+                  f"halaman {page}...")
+            result = fetch_page(api_url, media_type, page, per_page, id_in)
             media = result.get("media") or []
             has_next = bool((result.get("pageInfo") or {}).get("hasNextPage"))
 
@@ -253,21 +298,25 @@ def scrape_type(media_type: str, data_dir: Path, api_url: str,
                 written += 1
             out.flush()
             os.fsync(out.fileno())
-
             pages_done += 1
-            type_state["next_page"] = page + 1
-            type_state["total_written"] = len(seen_ids)
-            save_state(state_path, state)
             print(f"  {len(media)} entri, total tersimpan {len(seen_ids)}")
 
-            if not has_next or not media:
+            if has_next and media:
+                page += 1
+            else:
+                batch_start = batch_end + 1
+                page = 1
+            type_state["next_batch_start"] = batch_start
+            type_state["next_page"] = page
+            type_state["total_written"] = len(seen_ids)
+            save_state(state_path, state)
+
+            if batch_start > max_id:
                 done_path.write_text(
                     f"selesai: {len(seen_ids)} entri\n", encoding="utf-8")
                 print(f"{slug}: selesai, {len(seen_ids)} entri.")
                 return {"type": slug, "written": written,
                         "pages": pages_done, "done": True}
-
-            page += 1
             if delay > 0:
                 time.sleep(delay)
 
@@ -287,8 +336,8 @@ def main(argv: list[str] | None = None) -> int:
                              f"(bawaan: {DEFAULT_DELAY})")
     parser.add_argument("--max-pages", type=int, default=None,
                         help="batasi jumlah halaman per tipe (untuk uji coba)")
-    parser.add_argument("--start-page", type=int, default=None,
-                        help="mulai dari halaman ini, abaikan progres")
+    parser.add_argument("--start-id", type=int, default=None,
+                        help="mulai dari batch id ini, abaikan progres")
     parser.add_argument("--data-dir", type=Path,
                         default=Path(__file__).parent / "data",
                         help="folder output (bawaan: ./data)")
@@ -305,7 +354,7 @@ def main(argv: list[str] | None = None) -> int:
     for media_type in types:
         summary = scrape_type(
             media_type, args.data_dir, args.api_url, args.per_page,
-            args.delay, args.max_pages, args.start_page)
+            args.delay, args.max_pages, args.start_id)
         print(f"{summary['type']}: +{summary['written']} entri baru, "
               f"{summary['pages']} halaman, "
               f"{'selesai' if summary['done'] else 'belum selesai'}")

@@ -8,9 +8,11 @@ Peta endpoint/query ada di [ENDPOINTS.md](ENDPOINTS.md).
 
 - Satu endpoint GraphQL: `POST https://graphql.anilist.co`
   (body JSON `{query, variables}`).
-- Query yang dipakai: `Page(page, perPage) { media(type, sort: ID) }`,
+- Query yang dipakai: `Page(page, perPage) { media(type, id_in, sort: ID) }`,
   terpisah untuk `ANIME` dan `MANGA`, maks 50 entri per halaman.
-- Pagination mengandalkan `pageInfo.hasNextPage`.
+- Page dibatasi kedalaman 5.000 entri, jadi panen berjalan per batch
+  rentang id dari 1 sampai id maksimum per tipe; pagination di dalam
+  batch mengandalkan `pageInfo.hasNextPage`.
 - Field per entri antara lain: `id`, `idMal` (ID MyAnimeList), `title`
   (romaji/english/native), `format`, `status`, `description`, tanggal rilis,
   `season`/`seasonYear`, `episodes`/`chapters`/`volumes`, `genres`, `tags`,
@@ -30,7 +32,7 @@ python3 -m unittest test_anilist_scraper -v # uji lokal (server tiruan)
 ```
 
 Opsi lain: `--per-page` (maks 50), `--delay` (jeda antar-request, detik),
-`--start-page` (mulai dari halaman tertentu), `--data-dir` (folder output).
+`--start-id` (mulai dari batch id tertentu), `--data-dir` (folder output).
 
 ## Output (`data/`)
 
@@ -38,14 +40,14 @@ Opsi lain: `--per-page` (maks 50), `--delay` (jeda antar-request, detik),
 |---|---|
 | `anime.jsonl` | Satu baris JSON per entri anime |
 | `manga.jsonl` | Satu baris JSON per entri manga |
-| `state.json` | Progres: halaman berikutnya & total entri per tipe |
+| `state.json` | Progres: batch id & halaman berikutnya, id maksimum, total entri per tipe |
 | `anime.done` / `manga.done` | Penanda tipe tersebut sudah tuntas di-scrape |
 
 Resumable: aman dihentikan kapan saja. Jalankan lagi perintah yang sama, ia
-melanjutkan dari halaman terakhir di `state.json`, dan entri yang sudah ada
+melanjutkan dari batch/halaman terakhir di `state.json`, dan entri yang sudah ada
 di file `.jsonl` tidak ditulis ulang (dedupe per `id`). Untuk scrape ulang
 dari awal, hapus `data/<type>.done` dan `data/<type>.jsonl` (serta entri
-tipe itu di `state.json`), atau pakai `--start-page 1`.
+tipe itu di `state.json`), atau pakai `--start-id 1`.
 
 Data besar (`data/*.jsonl`) tidak masuk git; diterbitkan sebagai arsip di
 GitHub Releases, mengikuti konvensi repo.
