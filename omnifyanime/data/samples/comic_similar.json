@@ -1,0 +1,137 @@
+{
+ "request": "GET /comic/similar?id=c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "65",
+  "x-ratelimit-reset": "1796808817"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": [
+   {
+    "id": "c2-4751525f-359c-423a-9fdb-44d40ac8105d",
+    "title": "The Return Of the Crazy Demon",
+    "alt_titles": [
+     "광마회귀",
+     "Return of The Mad Demon",
+     "狂魔重生",
+     "狂魔重生記",
+     "狂魔回帰"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.5,
+    "follows_total": 72995,
+    "rank": 62,
+    "poster": "[url disamarkan]",
+    "synopsis": "Yi Zaha Crazy Demon yang tergilagila pada seni bela diri Saat dia melarikan diri setelah mencuri Heavenly Pearl dari Lord Kultus Demonic dia jatuh dari tebing Setelah berpikir bahwa semuanya sudah berakhir dia membuka matanya untuk melihat bahwa dia telah kembali ke saat dia menjadi Servant Dan dia dipukuli karena sesuatu yang tidak dia lakukan Crazy Demon yang kembali ke awal hariharinya sebagai Servant",
+    "latest_chapter": 223,
+    "chapter_updated_at": "4d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-6b7ef493-48f9-4f53-976c-a01e4659ae03",
+    "title": "Rebuild Of Icy Mount Hua Sect",
+    "alt_titles": [
+     "Ice Plum Blossom",
+     "Apricot Flower on Ice Sheet",
+     "빙상매화",
+     "Plum Flowers Over the Ice",
+     "Reconstrucción de la helada Secta del Monte Hua"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 172,
+    "rank": 1526,
+    "poster": "[url disamarkan]",
+    "synopsis": "Di atas es aku akan membuat mekar bunga plum biru Sekte Gunung Hua yang runtuh dalam semalam akibat aliansi antara sekte ortodoks dan nonortodoks Lee Seon mengeluarkan perintah militer untuk mengejar Cheon Bi yang melarikan diri Cheon Bi lolos dari pengejaran dan melarikan diri ke Laut Utara tapi menderita luka serius Cheon Bi kehilangan semua energi internalnya yang merupakan dasar dari seni bela diri karena cedera parah dan lingkungan Laut Utara Dalam keputusasaannya pemilik Laut Utara Baek Soyu muncul di hadapannya Setelah mengenali potensi tak terbatas yang dimiliki Cheonbi dalam satu pandangan Baek Soyu memutuskan untuk menjadikan Cheonbi sebagai mentornya untuk mewarisi keterampilan dan pengetahuannya Cheon Bi memutuskan untuk membangun kembali Sekte Gunung Hua setelah mempelajari cara menggunakan Yin Qi dan menggunakan Pedang Salju Es dari Baek Soyu",
+    "latest_chapter": 24,
+    "chapter_updated_at": "736d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-84d1ef45-21d3-4f1d-9eb6-feee89a72e0f",
+    "title": "Records of the Demonic Path’s Return",
+    "alt_titles": [
+     "Record of the Devil Path's Return",
+     "The Demon Faction's Return",
+     "마도귀환록",
+     "Chronicles of the Demon Faction's Return",
+     "Record of the Demonic Cultivation's Return"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 5874,
+    "rank": 776,
+    "poster": "[url disamarkan]",
+    "synopsis": "Myeong Woon melarikan diri ke desa terpencil untuk menghindari perebutan kepimpinan kultus divine heavenly demon Namun meskipun dia tidak tertarik dengan kursi kepimpinan dia tetap tidak bisa menghindari pertarungan melawan saudarasaudaranya Sampai pada suatu ketika dia didatangi oleh salah satu pasukan dari kultus divine heavenly demon dan berakhir mati di tangan kakaknya sendiri seharusnya begitu tapi takdir berkata lain dengan memberinya kesempatan kedua",
+    "latest_chapter": 75,
+    "chapter_updated_at": "361d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-7276358b-caf5-47bb-a186-f1a008897949",
+    "title": "The Heavenly Path Is Not Stupid",
+    "alt_titles": [
+     "这个天道不昏庸",
+     "Zhege Tiandao Bu Hunyong",
+     "Zhège Tiāndào Bù Hūnyōng",
+     "This Heavenly Law Is No Muddlehead",
+     "O Dao Celestial Não É Estupido"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 14207,
+    "rank": 623,
+    "poster": "[url disamarkan]",
+    "synopsis": "Heaven and earth are benevolent towards everything… Bullshit, I don’t agree with this! The former heavenly Dao was the villain, and the same heavenly Dao is full of slaughter and death! Watch me and how I straighten the yin and yang, reshape the cycle of reincarnation, and create a perfect world of cultivation. One in which all the rebels will….cough cough! In a nutshell, just watch and learn!",
+    "latest_chapter": 193,
+    "chapter_updated_at": "172d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-f3d40191-a9f5-4dfc-b12e-c7a60d7a0a15",
+    "title": "Keep A Low Profile, Sect Leader",
+    "alt_titles": [
+     "Updating",
+     "Zhǎng Mén Dī Diào Diǎn",
+     "掌门低调点",
+     "Tetaplah Merendah",
+     "Pemimpin Sekte"
+    ],
+    "type": "manga",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.4,
+    "follows_total": 17030,
+    "rank": 260,
+    "poster": "[url disamarkan]",
+    "synopsis": "Bepergian ke dunia Tian Xuan aku tidak percaya telah menjadi pemimpin sekte yang tidak berguna Membayar uang di kota untuk dilahirkan kembali di dunia game Menjadikan para pemain sebagai pekerjaku mengumpulkan karakter utama dari dunia sebagai bawahanku Jika kita berbicara tentang menjadi seorang yang ambisius maka aku hanya akan mengambil tempat nomor satu",
+    "latest_chapter": 594,
+    "chapter_updated_at": "180d ago",
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

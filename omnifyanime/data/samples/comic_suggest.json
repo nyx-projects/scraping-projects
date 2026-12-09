@@ -1,0 +1,79 @@
+{
+ "request": "GET /comic/suggest?q=solo+leveling&limit=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "65",
+  "x-ratelimit-reset": "1796808804"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": [
+   {
+    "id": "c2-5c612573-fe38-42df-8618-dc3de1c9d04a",
+    "title": "Solo Leveling",
+    "poster": "[url disamarkan]",
+    "type": "manhwa",
+    "status": "releasing",
+    "rating": 9.9,
+    "latest_chapter": 180,
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-935b0a6e-1fcb-4ea4-b9ae-dcf6540a9f10",
+    "title": "Solo Leveling : Ragnarok",
+    "poster": "[url disamarkan]",
+    "type": "manhwa",
+    "status": "on_hiatus",
+    "rating": 8.5,
+    "latest_chapter": 75,
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-c997bb12-9d0a-4112-968e-55787fefb413",
+    "title": "Solo Leveling Side Story",
+    "poster": "[url disamarkan]",
+    "type": "manhwa",
+    "status": "finished",
+    "rating": 8.5,
+    "latest_chapter": 21,
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-f436aae8-c2b2-4108-85c3-4f82e80179b6",
+    "title": "Solo Leveling ARISE: Hunter Origin",
+    "poster": "[url disamarkan]",
+    "type": "manhwa",
+    "status": "releasing",
+    "rating": 7.5,
+    "latest_chapter": 17,
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-b5f07831-f952-4919-af7c-aae4cadeb607",
+    "title": "The Regressed Son Of A Duke Is An Assassin",
+    "poster": "[url disamarkan]",
+    "type": "manhwa",
+    "status": "releasing",
+    "rating": 9,
+    "latest_chapter": 156,
+    "languages": [
+     "id"
+    ]
+   }
+  ]
+ }
+}

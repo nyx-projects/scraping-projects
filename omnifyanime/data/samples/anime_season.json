@@ -1,0 +1,149 @@
+{
+ "request": "GET /anime/season?season=fall&year=2026&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796808759"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 5000,
+   "total_pages": 1000,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "cyberpunk-edgerunners",
+    "title": "Cyberpunk: Edgerunners 2",
+    "alt_titles": [
+     "サイバーパンク: エッジランナーズ2",
+     "サイバーパンク: エッジランナーズ II",
+     "Cyberpunk: Edgerunners II",
+     "CYBERPUNK: อาชญากรแดนเถื่อน 2",
+     "Cyberpunk: Mercenários 2"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "8.3",
+    "type": "ONA",
+    "origin": "JP",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Drama",
+     "Sci-Fi"
+    ],
+    "views": 134010,
+    "favorites": 5015,
+    "current_episode": 10
+   },
+   {
+    "id": "kusuriya-no-hitorigoto-3rd-season",
+    "title": "Kusuriya no Hitorigoto 3rd Season",
+    "alt_titles": [
+     "The Apothecary Diaries Season 3",
+     "薬屋のひとりごと 第3期",
+     "Les Carnets de l'Apothicaire Saison 3",
+     "Die Tagebücher der Apothekerin Season 3",
+     "Diários de uma Apotecária 3ª Temporada"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "8.5",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Ongoing",
+    "genres": [
+     "Drama",
+     "Mystery"
+    ],
+    "views": 121892,
+    "favorites": 3405,
+    "current_episode": 10
+   },
+   {
+    "id": "black-clover-2nd-season",
+    "title": "Black Clover 2nd Season",
+    "alt_titles": [
+     "Black Clover Season 2",
+     "ブラッククローバー 第2期"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "8.8",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "views": 118692,
+    "favorites": 4260,
+    "current_episode": 10
+   },
+   {
+    "id": "overgeared",
+    "title": "Tempal: Item no Chikara",
+    "alt_titles": [
+     "Overgeared",
+     "テムパル～アイテムの力～",
+     "템빨",
+     "Temppal",
+     "Tempal - Item no Chikara"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "7.9",
+    "type": "ONA",
+    "origin": "JP",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "views": 84671,
+    "favorites": 1881,
+    "current_episode": 11
+   },
+   {
+    "id": "firefly-wedding",
+    "title": "Hotaru no Yomeiri",
+    "alt_titles": [
+     "Firefly Wedding",
+     "ホタルの嫁入り",
+     "Les Noces des Lucioles",
+     "วิวาห์แห่งหิ่งห้อย"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "7.6",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Ongoing",
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "views": 66053,
+    "favorites": 1497,
+    "current_episode": 9
+   }
+  ]
+ }
+}

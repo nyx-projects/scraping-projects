@@ -1,0 +1,144 @@
+{
+ "request": "GET /anime/random?limit=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": [
+   {
+    "id": "god-of-war-alliance",
+    "title": "God of War Alliance",
+    "alt_titles": [],
+    "poster": "[url disamarkan]",
+    "rating": "7.0",
+    "type": "TV",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Sci-Fi"
+    ],
+    "available_qualities": []
+   },
+   {
+    "id": "martial-universe-2",
+    "title": "Wu Dong Qiankun 2",
+    "alt_titles": [
+     "武动乾坤 第二季",
+     "Martial Universe 2",
+     "Martial Movement Upheaval 2",
+     "Earth-Shattering Martial Arts 2",
+     "Wu Dong Qian Kun 2"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "7.7",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "views": 1636,
+    "favorites": 59,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "oriental-martial-academy",
+    "title": "Dongda Gao Wu Xueyuan",
+    "alt_titles": [
+     "Oriental Martial Academy",
+     "东大高武学院"
+    ],
+    "poster": "[url disamarkan]",
+    "type": "Donghua",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "views": 373,
+    "favorites": 11,
+    "updated_at": "2026-12-04T11:33:36.000Z",
+    "uploaded_ago": "4 hari lalu",
+    "current_episode": 21,
+    "available_qualities": []
+   },
+   {
+    "id": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-sub-indo",
+    "title": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+    "alt_titles": [
+     "Hello",
+     "I am a Witch and my Crush Wants me to Make a Love Potion!",
+     "どうも、好きな人に惚れ薬を依頼された魔女です。",
+     "Hi",
+     "I'm a Witch, and My Crush Wants Me to Make a Love Potion"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Fantasy",
+     "Romance"
+    ],
+    "views": 37366,
+    "favorites": 623,
+    "updated_at": "2026-12-07T14:11:36.876Z",
+    "uploaded_ago": "1 hari lalu",
+    "current_episode": 10,
+    "available_qualities": [
+     "720p",
+     "480p"
+    ]
+   },
+   {
+    "id": "tsue-to-tsurugi-no-wistoria-season-2",
+    "title": "Tsue to Tsurugi no Wistoria Season 2",
+    "alt_titles": [
+     "Wistoria: Wand and Sword Season 2",
+     "杖と剣のウィストリア Season2",
+     "ตำนานดาบและคทาแห่งวิสตอเรีย ซีซั่น 2",
+     "Tongkat Sihir dan Pedang Wistoria Season 2"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "8.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "School"
+    ],
+    "views": 127300,
+    "favorites": 4247,
+    "available_qualities": []
+   }
+  ]
+ }
+}

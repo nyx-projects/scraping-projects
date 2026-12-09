@@ -1,0 +1,169 @@
+{
+ "request": "GET /anime/genre/action?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "snk-s1-sub-indo",
+    "title": "Shingeki no Kyojin",
+    "alt_titles": [
+     "Attack on Titan",
+     "進撃の巨人",
+     "SnK",
+     "AoT",
+     "Ataque a los Titanes"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.9",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Drama",
+     "Fantasy",
+     "Mystery"
+    ],
+    "views": 1084738,
+    "favorites": 81171,
+    "current_episode": 25,
+    "available_qualities": []
+   },
+   {
+    "id": "kimetsu-no-yaiba-sub-indo-1",
+    "title": "Kimetsu no Yaiba",
+    "alt_titles": [
+     "Demon Slayer: Kimetsu no Yaiba",
+     "鬼滅の刃",
+     "KnY",
+     "Kimetsu no Yaiba: Kyoudai no Kizuna",
+     "Demon Slayer: Kimetsu no Yaiba: Bonds of Siblings"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ],
+    "views": 1019818,
+    "favorites": 55179,
+    "current_episode": 26,
+    "available_qualities": []
+   },
+   {
+    "id": "opm-sub-indo",
+    "title": "One Punch Man",
+    "alt_titles": [
+     "One-Punch Man",
+     "ワンパンマン",
+     "OPM",
+     "Wanpanman",
+     "איש האגרוף הבודד"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.4",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Sci-Fi",
+     "Supernatural"
+    ],
+    "views": 783840,
+    "favorites": 31005,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "shingeki-no-kyojin-season-2-sub-indo",
+    "title": "Shingeki no Kyojin Season 2",
+    "alt_titles": [
+     "Attack on Titan Season 2",
+     "進撃の巨人 Season２",
+     "SnK 2",
+     "AoT 2",
+     "+מתקפת הטיטאנים עונה 2"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "8.8",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Drama",
+     "Fantasy",
+     "Mystery"
+    ],
+    "views": 752845,
+    "favorites": 20367,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "sword-art-online-sub-indo",
+    "title": "Sword Art Online",
+    "alt_titles": [
+     "ソードアート・オンライン",
+     "S.A.O",
+     "SAO",
+     "אומנות החרב אונליין",
+     "刀剑神域"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Romance"
+    ],
+    "views": 737354,
+    "favorites": 24717,
+    "current_episode": 25,
+    "available_qualities": []
+   }
+  ]
+ }
+}

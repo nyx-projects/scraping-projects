@@ -1,0 +1,29 @@
+{
+ "request": "GET /comic/read?id=c2-adb322f2-8cb8-41b1-afe1-2b4f049ce409",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "62",
+  "x-ratelimit-reset": "1796808817"
+ },
+ "note": "struktur saja; nilai tautan stream/download/gambar chapter tidak disimpan",
+ "body_keys": [
+  "data",
+  "developer",
+  "name",
+  "success",
+  "version"
+ ],
+ "data_keys": [
+  "chapter_id",
+  "chapter_number",
+  "language",
+  "next_chapter",
+  "pages",
+  "prev_chapter",
+  "title",
+  "total_pages"
+ ]
+}

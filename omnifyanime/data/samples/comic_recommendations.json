@@ -1,0 +1,141 @@
+{
+ "request": "GET /comic/recommendations?slug=home",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796808793"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": {
+   "list": {
+    "slug": "home",
+    "name": "Home Recommendations",
+    "description": "Legacy is_recommended migration",
+    "item_count": 11
+   },
+   "items": [
+    {
+     "id": "c2-8b92ac83-0002-4b61-841b-b2c037c70cc4",
+     "title": "The Northern Grand Duke’s Crazy Son-In-Law",
+     "alt_titles": [
+      "북부 대공의 미친 데릴사위"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 18074,
+     "rank": 19,
+     "poster": "[url disamarkan]",
+     "synopsis": "Dari studio yang mengerjakan Ode Of The Brave, Pick Me Up, The World After The Fall dan masih banyak lagi.\n\nGalahad, seorang penyihir sekaligus agen elite dari badan intelijen, mendapati dirinya \"dijual\" untuk menjadi menantu dari sang Grand Duke wilayah Utara demi kepentingan politik.\n\nSang Grand Duchess wanita yang dikenal dingin dan tak berperasaan itu, kenyataannya, merupakan \"kunci untuk mengalahkan Raja Iblis dan menyelamatkan dunia.\"\n\nDemi memenangkan hatinya, Galahad mendekatinya dengan gaya khasnya yang gila, melampaui logika, dan penuh kegigihan tanpa henti.\n\nNamun, ada satu kendala: wanita itu adalah seorang \\*Sword Master\\* dengan kemampuan \"membakar mana\". Yang berarti bagi seorang penyihir, tindakan sederhana seperti menggenggam tangannya saja akan menimbulkan rasa sakit yang luar biasa, seolah-olah tubuhnya sedang ditusuk-tusuk...\n\n\"Aku ingin menyentuhnya lagi. Kali ini, untuk waktu yang sedikit lebih lama—.\"",
+     "latest_chapter": 15,
+     "chapter_updated_at": "2d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-4f4db2f2-4e93-4c96-a992-86565da2cf0c",
+     "title": "I Became The Youngest Martial God",
+     "alt_titles": [
+      "무신급 막내가 되었다",
+      "Aku Menjadi Dewa Bela Diri Termuda",
+      "I Became the Martial God's Youngest Disciple",
+      "I Became the Youngest Martial God-Class Disciple",
+      "I Became the Youngest Member of the God-Ranking Class"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 17991,
+     "rank": 60,
+     "poster": "[url disamarkan]",
+     "synopsis": "1. Apa yang akan dilakukan oleh kedua masterku? 2. “Jangan banyak tanya. Jangan pedulikan alasannya. Hancurkan saja kepala mereka.” 3. 4. “Ksatria sejati terletak pada pemberian belas kasih, walau hanya sedikit.” 5. 6. Cheon Woo-jin, murid bersama yang dibesarkan oleh dua sosok eksentrik tiada tara—masing-masing mewakili Faksi Hitam dan Putih mengambil senjata Wol-a-bong dan Hak-u-seon, lalu melangkah untuk menaklukkan dunia persilatan Dataran Tengah dengan kekuatan yang luar biasa dahsyat. 7. 8. Inilah kisah tentang sang naga tersembunyi, Cheon Woo-jin, saat ia menjelajahi dunia persilatan demi mencegah bangkitnya kembali kejahatan besar yang dikenal sebagai Dark Heavenly Lord.&#x20; 9.",
+     "latest_chapter": 18,
+     "chapter_updated_at": "2d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-17ae038f-8876-4d1e-a679-0235fc4ae80b",
+     "title": "Sword Of The Undying",
+     "alt_titles": [
+      "검술명가의 네크로맨서",
+      "Necromancer of a Prestigious Swordsmanship Family",
+      "The Necromancer of a Renowned Sword Family",
+      "The Necromancer of a Swordsmanship Family",
+      "Tử Linh Sư Của Danh Môn Kiếm Thuật"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 38441,
+     "rank": 85,
+     "poster": "[url disamarkan]",
+     "synopsis": "**Dari Artist yang mengerjakan *Noblesse!*** Archimond, Sang Necromancer Terkuat yang Pernah Menebar Teror di Seluruh Benua. Nyawanya melayang di ujung pedang sang pahlawan, Berkel Reinland. Dan 200 tahun kemudian... ia terlahir kembali sebagai bayi dari sebuah keluarga bangsawan. Kata-kata pertama yang terucap dari bibirnya: **\"Wahai para penjaga kegelapan, para kaki tangan, dan seluruh pasukanku... taatilah perintahku!\"**",
+     "latest_chapter": 37,
+     "chapter_updated_at": "5d ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-0cfb4c3d-c7fc-4c9d-82ab-31222ecea6ba",
+     "title": "Talent Swallowing Magician",
+     "alt_titles": [
+      "The Mage Who Absorbs Abilities",
+      "Demon Devourer",
+      "재능 삼킨 마법사",
+      "Mago Traga-Talentos",
+      "Talent-Swallowing Magician"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 75925,
+     "rank": 36,
+     "poster": "[url disamarkan]",
+     "synopsis": "Elric Melvinger Pewaris kekuasan dari keluarga sihir terkemuka Dia tidak memiliki Talent dari lahir sebagai akibatnya dia tidak bisa mempelajari ilmu sihir namun dia mendapatkan Blessing dari leluhurnya. Makan Demon Telan Demon Akan aku Kumpulkan Sebanyakbanyaknya demon dalam diriku dan dapatkan Sihir baru. Aku akan bertambah kuat. Sangat kuat sampai tidak ada yang mampu mengalahkanku.",
+     "latest_chapter": 154,
+     "chapter_updated_at": "16h ago",
+     "languages": [
+      "id"
+     ]
+    },
+    {
+     "id": "c2-bbccfb30-f05c-4b7d-ab20-1046e81ff1fd",
+     "title": "The Academy’s Weapon Replicator",
+     "alt_titles": [
+      "아카데미의 무기복제자",
+      "O Imitador de Armas da Academia",
+      "The Academy’s Weapon Copycat"
+     ],
+     "type": "manga",
+     "status": "releasing",
+     "content_rating": "safe",
+     "rating": 8.5,
+     "follows_total": 33376,
+     "rank": 109,
+     "poster": "[url disamarkan]",
+     "synopsis": "Dari studio yang mengerjakan The Novel’s Extra dan A Villain's Will to Survive. Sebuah game yang tak seorang pun pernah berhasil menaklukkannya: Etius. \\[GAME OVER] Saat segala strategi yang mungkin dilakukan telah gagal... “Siswa Frondier?” Aku menjadi Frondier, sekadar karakter figuran dalam gim tersebut! \\[Fabrikasi] Menyimpan dan mereplikasi wujud suatu objek. Namun, replika itu hanyalah ilusi. Satu-satunya kemampuanku hanyalah mereplikasi objek menjadi ilusi! \\[Misi Utama: Mengubah Takdir] Kau tahu nasib yang menanti umat manusia... hari di mana kehancuran akan tiba. Selamatkan umat manusia dan ubahlah takdirnya. “Aku harus mengubah takdir dengan kemampuan ini?!” Replikasi segalanya. Ciptakan takdir yang baru!",
+     "latest_chapter": 29,
+     "chapter_updated_at": "6d ago",
+     "languages": [
+      "id"
+     ]
+    }
+   ]
+  }
+ }
+}

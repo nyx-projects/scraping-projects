@@ -1,0 +1,166 @@
+{
+ "request": "GET /anime/adult?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "70",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "a-kite-sub-indo",
+    "title": "A KITE",
+    "alt_titles": [
+     "Kite",
+     "Kite Remastered",
+     "Kite Remastered: Special Edition",
+     "A Kite Special Edition",
+     "A Kite: International Version"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "OVA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Drama",
+     "Hentai"
+    ],
+    "is_adult": true,
+    "views": 22581,
+    "favorites": 403,
+    "current_episode": 1,
+    "available_qualities": []
+   },
+   {
+    "id": "araiya-san-ore-to-aitsu-ga-onnayu-de-sub-indo",
+    "title": "Araiya-san!: Ore to Aitsu ga Onnayu de!?",
+    "alt_titles": [
+     "Backwasher! -Her and I, in the Women's Bath!?-",
+     "洗い屋さん! ~俺とアイツが女湯で!?~",
+     "Miss Washer!: Her and I in Female Bath!?",
+     "Ella y Yo en el Baño de Mujeres",
+     "Backwasher! -Her and I"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "7.7",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Comedy",
+     "Hentai",
+     "Romance"
+    ],
+    "is_adult": true,
+    "views": 12500,
+    "favorites": 254,
+    "current_episode": 8,
+    "available_qualities": []
+   },
+   {
+    "id": "skirt-no-naka-wa-kedamono-deshita-sub-indo",
+    "title": "Skirt no Naka wa Kedamono Deshita.",
+    "alt_titles": [
+     "A Predator in a Skirt",
+     "スカートの中はケダモノでした。",
+     "There Was a Beast Inside the Skirt.",
+     "A Wolf in Women's Clothing",
+     "Um Lobo de Saias"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "8.0",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Ecchi",
+     "Hentai",
+     "Romance",
+     "Crossdressing"
+    ],
+    "is_adult": true,
+    "views": 11182,
+    "favorites": 97,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "souryo-to-majiwaru-shikiyoku-no-yoru-ni-sub-indo",
+    "title": "Souryo to Majiwaru Shikiyoku no Yoru ni...",
+    "alt_titles": [
+     "On a Lustful Night Mingling with a Priest",
+     "僧侶と交わる色欲の夜に...",
+     "Perdóname que he Pecado",
+     "Uma Noite Pecaminosa"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Ecchi",
+     "Hentai",
+     "Romance",
+     "Adult Cast"
+    ],
+    "is_adult": true,
+    "views": 8686,
+    "favorites": 43,
+    "current_episode": 12,
+    "available_qualities": []
+   },
+   {
+    "id": "triangle-heart-sazanami-joshi-ryo-sub-indo",
+    "title": "Triangle Heart: Sazanami Joshi Ryo",
+    "alt_titles": [
+     "Triangle Heart",
+     "とらいあんぐるハート ～さざなみ女子寮～",
+     "Triangle Heart: Sazanami Joshiryou"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "OVA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Hentai",
+     "Adult Cast"
+    ],
+    "is_adult": true,
+    "views": 1044,
+    "favorites": 5,
+    "current_episode": 5,
+    "available_qualities": []
+   }
+  ]
+ }
+}

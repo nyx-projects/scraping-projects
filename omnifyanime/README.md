@@ -15,12 +15,15 @@ live 2026-12-09).
   konektor `custom.omnifyanime`, header `X-API-Key`; nilai key tidak
   ditulis ke repo). 9 endpoint representatif anime+komik menjawab 200
   dengan key, termasuk `/anime/list` dengan total katalog 4.865 judul
-  dan `/anime/genres` 98 genre. Header rate limit: limit 80 request per
+  dan `/anime/genres` 98 genre. Sisa 32 entri kemudian disampel satu
+  per satu pada hari yang sama, semuanya 200, sehingga 41 dari 41
+  entri root kini punya sampel data tersanitasi. Header rate limit: limit 80 request per
   jendela (durasi jendela tidak dinyatakan).
 - Sampel root, health, 404, galat autentikasi, dan sampel data
   tersanitasi (URL disamarkan, struktur episode saja) ada di
   `data/samples/`.
-- Belum ada panen penuh; cakupan panen menunggu keputusan Akwila.
+- Belum ada panen penuh; Akwila memilih dokumentasi dan sampel saja
+  pada 2026-12-09.
   Estimasi panen metadata katalog: 98 halaman pada per_page=50, jeda
   1,3 detik, ±2–3 menit bila limit 80/jendela tidak menghalangi.
 

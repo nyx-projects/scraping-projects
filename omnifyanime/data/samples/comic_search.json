@@ -1,0 +1,150 @@
+{
+ "request": "GET /comic/search?q=solo&types=manhwa&genre=action&status=ongoing&lang=all&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796808804"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 14,
+   "total_pages": 3,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "c2-ad6fa0a8-43b5-4dd1-aa89-1a1bbde66f65",
+    "title": "Solo Max-Level Newbie",
+    "alt_titles": [
+     "I Am the Top Ranker Newbie",
+     "I'm the Only Max-Leveled Newbie",
+     "I'm the Max-Leveled Newbie",
+     "나 혼자 만렙 뉴비",
+     "Na Honja Manlep Newbie"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 8.8,
+    "follows_total": 118755,
+    "rank": 12,
+    "poster": "[url disamarkan]",
+    "synopsis": "Jinhyuk, satu-satunya pemain game \\[MENARA UJIAN] yang menyelesaikan sampai akhir meski popularitas game telah menurun. Hingga suatu hari \\[MENARA UJIAN] menjadi kenyataan, Jinhyuk harus menyelesaikannya dengan segala elemen yang ia ketahui tentang game ini!!",
+    "latest_chapter": 288,
+    "chapter_updated_at": "5d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-5c612573-fe38-42df-8618-dc3de1c9d04a",
+    "title": "Solo Leveling",
+    "alt_titles": [
+     "Na Honjaman Level-Up",
+     "Only I Level Up",
+     "Ore Dake Level Up na Ken",
+     "Тільки я візьму новий рівень",
+     "تکرو"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 9.9,
+    "follows_total": 27637,
+    "rank": 129,
+    "poster": "[url disamarkan]",
+    "synopsis": "Manhwa Solo Leveling yang dibuat oleh komikus bernama Chugong ini bercerita tentang 10 tahun yang lalu setelah Gerbang yang menghubungkan dunia nyata dengan dunia monster terbuka beberapa orang biasa setiap hari menerima kekuatan untuk berburu monster di dalam Gerbang Mereka dikenal sebagai Pemburu Namun tidak semua Pemburu kuat Nama saya Sung JinWoo seorang Pemburu peringkatE Saya seseorang yang harus mempertaruhkan nyawanya di ruang bawah tanah paling rendah Terlemah di Dunia Tidak memiliki keterampilan apa pun untuk ditampilkan saya hampir tidak mendapatkan uang yang dibutuhkan dengan bertarung di ruang bawah tanah berlevel rendah Setidaknya sampai saya menemukan ruang bawah tanah tersembunyi dengan kesulitan tersulit dalam ruang bawah tanah peringkatD Pada akhirnya saat aku menerima kematian tibatiba aku menerima kekuatan aneh log pencarian yang hanya bisa kulihat rahasia untuk naik level yang hanya aku yang tahu Jika saya berlatih sesuai dengan pencarian saya dan monster yang dibu…[dipotong]",
+    "latest_chapter": 179,
+    "chapter_updated_at": "743d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-977f5c96-a759-454f-9859-ebf63067a100",
+    "title": "Solo Farming In The Tower",
+    "alt_titles": [
+     "Only I Farm in the Dungeon",
+     "Dungeon Farming on My Own",
+     "The Top Dungeon Farmer",
+     "Coltivo nella Torre",
+     "Farming in the Tower Alone"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 28346,
+    "rank": 131,
+    "poster": "[url disamarkan]",
+    "synopsis": "Suatu hari sebuah menara misterius tibatiba muncul di kota Orangorang memutuskan untuk menyebutnya penjara bawah tanah dan meskipun penuh dengan medan terjal dan monster berbahaya itu juga merupakan tanah peluang tempat harta karun yang tak terhitung jumlahnya menunggu Ketika Sejun seorang pemuda yang menjalani kehidupan biasa diundang ke ruang bawah tanah secara kebetulan dia sangat senang dengan kemungkinan menjadi kaya tetapi dia terdampar di area tersembunyi di menara misterius Yang dia miliki hanyalah beberapa biji dan tubuhnya Sekarang Sejun harus bertani mengumpulkan sumber daya dan memikirkan strategi bertahan hidupnya sendiri",
+    "latest_chapter": 156,
+    "chapter_updated_at": "5d ago",
+    "languages": [
+     "id"
+    ],
+    "rating": 7
+   },
+   {
+    "id": "c2-17c63b94-fbdc-499a-a779-156bba18b39e",
+    "title": "Solo Necromancy",
+    "alt_titles": [
+     "The Only Necromancer",
+     "Alone Necromancer",
+     "The Lone Necromancer",
+     "나 혼자 네크로맨서",
+     "Jedyny Nekromanta"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "rating": 7.5,
+    "follows_total": 11390,
+    "rank": 497,
+    "poster": "[url disamarkan]",
+    "synopsis": "Dunia ini berakhir Monster dari legenda muncul di manamana Mereka memakan manusia mengambil alih dunia dan mulai membuat dungeon di gedunggedung dan kereta bawah tanah Kalau dapat memilih satu job di dunia yang akan berakhir ini apa yang akan kau pilih pilih Untuk kepunahan necromancer adalah tempat bermainku dan kematian adalah uangku",
+    "latest_chapter": 214,
+    "chapter_updated_at": "288d ago",
+    "languages": [
+     "id"
+    ]
+   },
+   {
+    "id": "c2-d96283e4-aa36-448a-8177-98df15937dc8",
+    "title": "Solo Resurrection",
+    "alt_titles": [
+     "나 혼자 부활한다",
+     "I Alone Resurrect",
+     "Na Honja Buhwalhanda",
+     "Só Eu Revivo",
+     "I Am Resurrected Alone"
+    ],
+    "type": "manhwa",
+    "status": "releasing",
+    "content_rating": "safe",
+    "follows_total": 21453,
+    "rank": 413,
+    "poster": "[url disamarkan]",
+    "synopsis": "Apa Ada apa dengan skill cheat yang super OP ini Namun Kang Hyun tidak tahu Apa artinya mati ingin mati dan tidak bisa mati Pria yang menjadi pemburu paling terkenal di Bumi dengan tubuh abadi Sebagai bencana bagi manusiaTidak sebagai seseorang yang melawan bencana yang dihadapi umat manusia Aku akan bangkit sendirian hari ini juga",
+    "latest_chapter": 100,
+    "chapter_updated_at": "101d ago",
+    "languages": [
+     "id"
+    ],
+    "rating": 7
+   }
+  ]
+ }
+}

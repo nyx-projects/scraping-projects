@@ -1,0 +1,58 @@
+{
+ "request": "GET /anime/suggest?q=naruto",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796808768"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": [
+   {
+    "id": "naruto-sub-indo",
+    "title": "NARUTO",
+    "poster": "[url disamarkan]",
+    "type": "TV",
+    "rating": "7.9",
+    "status": "Completed"
+   },
+   {
+    "id": "naruto-shippuuden-sunny-side-battle-sub-indo",
+    "title": "NARUTO: Shippuuden - Sunny Side Battle!!!",
+    "poster": "[url disamarkan]",
+    "type": "Special",
+    "rating": "7.4",
+    "status": "Completed"
+   },
+   {
+    "id": "naruto-sd-rock-lee-no-seishun-full-power-ninden-indo",
+    "title": "NARUTO SD Rock Lee no Seishun Full-Power Ninden",
+    "poster": "[url disamarkan]",
+    "type": "TV",
+    "rating": "7.2",
+    "status": "Completed"
+   },
+   {
+    "id": "naruto-alredy-fixed",
+    "title": "Naruto Bocil",
+    "poster": "[url disamarkan]",
+    "rating": "8.0",
+    "status": "Completed"
+   },
+   {
+    "id": "naruto-shippuuden-movie-6-road-to-ninja-subtitle-indonesia",
+    "title": "Naruto: Shippuuden Movie 6 – Road to Ninja",
+    "poster": "[url disamarkan]",
+    "type": "Movie",
+    "rating": "7.7",
+    "status": "Completed"
+   }
+  ]
+ }
+}

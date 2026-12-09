@@ -1,0 +1,156 @@
+{
+ "request": "GET /anime/movies?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "71",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "kimi-no-na-wa-sub-indo",
+    "title": "Suntory Minami Alps no Tennen Mizu",
+    "alt_titles": [
+     "サントリー 南アルプスの天然水",
+     "Kimi no Na wa.",
+     "Your Name.",
+     "SUNTORY × Kimi no Na wa."
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama"
+    ],
+    "views": 7467,
+    "favorites": 59,
+    "available_qualities": []
+   },
+   {
+    "id": "kimetsu-no-yaiba-mugen-ressha-hen-sub-indo",
+    "title": "Kimetsu no Yaiba: Mugen Ressha-hen",
+    "alt_titles": [
+     "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+     "鬼滅の刃 無限列車編",
+     "KnY Movie",
+     "Els Guardians de la Nit: El Tren Infinit",
+     "Guardianes de la Noche: Tren Infinito"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Mystery"
+    ],
+    "views": 521150,
+    "favorites": 13670,
+    "current_episode": 1,
+    "available_qualities": []
+   },
+   {
+    "id": "kimi-no-suizou-sub-indo",
+    "title": "Kimi no Suizou wo Tabetai",
+    "alt_titles": [
+     "I Want to Eat Your Pancreas",
+     "君の膵臓をたべたい",
+     "Quiero Comerme tu Páncreas",
+     "Voglio mangiare il tuo pancreas",
+     "Je veux manger ton pancréas"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "views": 386533,
+    "favorites": 19867,
+    "available_qualities": []
+   },
+   {
+    "id": "tenkinoko-sub-indo-8",
+    "title": "Tenki no Ko",
+    "alt_titles": [
+     "Weathering With You",
+     "天気の子",
+     "El Tiempo Contigo",
+     "Weathering With You - Das Mädchen, das die Sonne berührte",
+     "Les enfants du temps"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life",
+     "Supernatural"
+    ],
+    "views": 365234,
+    "favorites": 13234,
+    "available_qualities": []
+   },
+   {
+    "id": "perfect-blue-movie-sub-indo",
+    "title": "PERFECT BLUE",
+    "alt_titles": [
+     "パーフェクト・ブルー"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "10.0",
+    "type": "Movie",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Horror",
+     "Psychological",
+     "Thriller"
+    ],
+    "views": 252197,
+    "favorites": 17071,
+    "available_qualities": []
+   }
+  ]
+ }
+}

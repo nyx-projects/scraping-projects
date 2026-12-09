@@ -1,0 +1,135 @@
+{
+ "request": "GET /anime/completed?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "79",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "fool-night",
+    "title": "Fool Night",
+    "alt_titles": [
+     "フールナイト",
+     "Ночь дурака"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "7.8",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Sci-Fi",
+     "Thriller"
+    ],
+    "views": 38746,
+    "favorites": 597,
+    "available_qualities": []
+   },
+   {
+    "id": "km-5139-li-xiongmao",
+    "title": "Li Xiongmao",
+    "alt_titles": [
+     "Raised by Demons: Panda Li",
+     "李熊猫"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "6.7",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Adventure"
+    ],
+    "views": 2351,
+    "favorites": 31,
+    "available_qualities": []
+   },
+   {
+    "id": "km-5209-mouse-cursor-de-genjitsu-wo-sousa-dekiru-you-ni-natta-node-onna-no-ko-wo-ippai-click-shimaasu",
+    "title": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onna no Ko wo Ippai Click Shimaasu",
+    "alt_titles": [
+     "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node",
+     "Onna no Ko wo Ippai Click Shimaasu"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "5.7",
+    "type": "ONA",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "available_qualities": []
+   },
+   {
+    "id": "km-3366-ao-no-exorcist-yosuga-hen",
+    "title": "Ao no Exorcist: Yosuga-hen",
+    "alt_titles": [
+     "Blue Exorcist -The Blue Night Saga-",
+     "青の祓魔師 終夜篇",
+     "Blue Exorcist Season 5"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "8.0",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Supernatural"
+    ],
+    "views": 30213,
+    "favorites": 553,
+    "available_qualities": []
+   },
+   {
+    "id": "km-3146-ao-no-exorcist-yuki-no-hate-hen",
+    "title": "Ao no Exorcist: Yuki no Hate-hen",
+    "alt_titles": [
+     "Blue Exorcist -Beyond the Snow Saga-",
+     "青の祓魔師 雪ノ果篇",
+     "Blue Exorcist Season 4"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "7.4",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Supernatural"
+    ],
+    "views": 39125,
+    "favorites": 497,
+    "available_qualities": []
+   }
+  ]
+ }
+}

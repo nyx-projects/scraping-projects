@@ -1,0 +1,156 @@
+{
+ "request": "GET /anime/popular?period=today&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "76",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "one-slash-to-the-heavens",
+    "title": "Yi Zhan Cangqiong",
+    "alt_titles": [
+     "GuAn",
+     "一斩苍穹",
+     "Gu An",
+     "One Slash to the Heavens"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "6.6",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "views": 427,
+    "favorites": 10,
+    "updated_at": "2026-12-07T03:31:19.000Z",
+    "uploaded_ago": "2 hari lalu",
+    "current_episode": 21,
+    "available_qualities": []
+   },
+   {
+    "id": "the-guardian-of-daxia",
+    "title": "Da Xia Shou Mu Ren",
+    "alt_titles": [
+     "The Guardian of Daxia",
+     "大夏守墓人",
+     "Daxia Shou Mu Ren"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "views": 260,
+    "favorites": 3,
+    "updated_at": "2026-12-09T02:55:44.000Z",
+    "uploaded_ago": "6 jam lalu",
+    "current_episode": 23,
+    "available_qualities": []
+   },
+   {
+    "id": "a-will-eternal-final-season",
+    "title": "Yi Nian Yongheng 4",
+    "alt_titles": [
+     "一念永恒 第四季",
+     "A Will Eternal 4",
+     "一念永恒 第4季",
+     "一念永恒 完结季",
+     "Yi Nian Yong Heng: Wanjie Ji"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "7.0",
+    "type": "ONA",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Fantasy",
+     "Adventure"
+    ],
+    "views": 824,
+    "favorites": 30,
+    "updated_at": "2026-12-09T05:04:24.000Z",
+    "uploaded_ago": "4 jam lalu",
+    "current_episode": 23,
+    "available_qualities": []
+   },
+   {
+    "id": "km-5264-dark-machine-the-animation",
+    "title": "DARK MACHINE: The Animation",
+    "alt_titles": [
+     "DARK MACHINE THE ANIMATION",
+     "DARK MACHINE -The Animation-"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "5.2",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Mecha",
+     "Sci-Fi"
+    ],
+    "views": 3670,
+    "favorites": 35,
+    "current_episode": 9,
+    "available_qualities": []
+   },
+   {
+    "id": "km-5063-sora-wa-akai-kawa-no-hotori",
+    "title": "Sora wa Akai Kawa no Hotori",
+    "alt_titles": [
+     "Red River",
+     "天は赤い河のほとり",
+     "Anatolia Story"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "6.1",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "status": "Completed",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "views": 12395,
+    "favorites": 140,
+    "current_episode": 23,
+    "available_qualities": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "request": "GET /anime/upcoming?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796808762"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "total_items": 5000,
+   "total_pages": 1000,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "dandadan-3rd-season",
+    "title": "Dandadan 3rd Season",
+    "alt_titles": [
+     "ダンダダン 第3期",
+     "DAN DA DAN Season 3"
+    ],
+    "poster": "[url disamarkan]",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Sci-Fi"
+    ],
+    "views": 57932,
+    "favorites": 726
+   },
+   {
+    "id": "kage-no-jitsuryokusha-ni-naritakute-zankyou-hen",
+    "title": "Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen",
+    "alt_titles": [
+     "The Eminence in Shadow: Lost Echoes",
+     "劇場版 陰の実力者になりたくて！ 残響編"
+    ],
+    "poster": "[url disamarkan]",
+    "type": "Movie",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Fantasy"
+    ],
+    "views": 53795,
+    "favorites": 867,
+    "current_episode": 1
+   },
+   {
+    "id": "tokidoki-bosotto-rossiya-go-de-dereru-tonari-no-alya-san-season-2",
+    "title": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
+    "alt_titles": [
+     "時々ボソッとロシア語でデレる隣のアーリャさん Season 2",
+     "Alya Sometimes Hides Her Feelings in Russian Season 2",
+     "時々ボソッとロシア語でデレる隣のアーリャさん 第2期",
+     "ロシデレ 2",
+     "Roshidere 2"
+    ],
+    "poster": "[url disamarkan]",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "views": 53766,
+    "favorites": 838
+   },
+   {
+    "id": "sousou-no-frieren-3rd-season",
+    "title": "Sousou no Frieren 3rd Season",
+    "alt_titles": [
+     "葬送のフリーレン 第3期",
+     "Frieren: Beyond Journey’s End Season 3 Golden Land Arc",
+     "葬送のフリーレン 第3期【黄金郷編】",
+     "Sousou no Frieren 3rd Season [Ougonkyou-hen]"
+    ],
+    "poster": "[url disamarkan]",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "views": 51266,
+    "favorites": 577
+   },
+   {
+    "id": "dungeon-meshi-2nd-season",
+    "title": "Dungeon Meshi 2nd Season",
+    "alt_titles": [
+     "Delicious in Dungeon Season 2",
+     "ダンジョン飯 第２期",
+     "Dungeon Meshi Season 2"
+    ],
+    "poster": "[url disamarkan]",
+    "type": "ONA",
+    "origin": "JP",
+    "status": "Upcoming",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "views": 48947,
+    "favorites": 426
+   }
+  ]
+ }
+}

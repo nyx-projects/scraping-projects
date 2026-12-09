@@ -1,0 +1,94 @@
+{
+ "request": "GET /anime/similar?id=gintama-movie-3-yoshiwara-daienjou-sub-indo&limit=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "67",
+  "x-ratelimit-reset": "1796808776"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": [
+   {
+    "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Kyoto Douran",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Completed",
+    "rating": "7.7",
+    "poster": "[url disamarkan]",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Romance"
+    ]
+   },
+   {
+    "id": "kimetsu-no-yaiba-yuukaku-hen",
+    "title": "Kimetsu no Yaiba: Yuukaku-hen",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Completed",
+    "rating": "8.5",
+    "poster": "[url disamarkan]",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Supernatural"
+    ]
+   },
+   {
+    "id": "gintama-movie-1-shinyaku-benizakura-hen",
+    "title": "Gintama: Shinyaku Benizakura-hen",
+    "type": "Movie",
+    "origin": "JP",
+    "status": "Completed",
+    "rating": "8.3",
+    "poster": "[url disamarkan]",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Sci-Fi"
+    ]
+   },
+   {
+    "id": "dragon-ball",
+    "title": "Dragon Ball Z",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Completed",
+    "rating": "8.1",
+    "poster": "[url disamarkan]",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Supernatural"
+    ]
+   },
+   {
+    "id": "one-piece",
+    "title": "ONE PIECE",
+    "type": "TV",
+    "origin": "JP",
+    "status": "Ongoing",
+    "rating": "8.7",
+    "poster": "[url disamarkan]",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  ]
+ }
+}

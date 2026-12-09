@@ -1,0 +1,23 @@
+{
+ "request": "GET /anime/trailer?id=gintama-movie-3-yoshiwara-daienjou-sub-indo",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "66",
+  "x-ratelimit-reset": "1796808776"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": {
+   "anime_id": "gintama-movie-3-yoshiwara-daienjou-sub-indo",
+   "title": "Shin Gintama Movie: Yoshiwara Daienjou",
+   "youtube_id": "cO2AX29b7Tw",
+   "trailer_url": "[url disamarkan]"
+  }
+ }
+}

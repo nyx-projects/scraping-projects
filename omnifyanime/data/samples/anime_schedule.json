@@ -1,0 +1,65 @@
+{
+ "request": "GET /anime/schedule?day=senin",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "69",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "data": [
+   {
+    "day": "Senin",
+    "items": [
+     {
+      "id": "km-3187-the-idolm-at-ster-shiny-colors-2nd-season",
+      "title": "The iDOLM@STER Shiny Colors 2nd Season",
+      "air_time": "Jam 04:39 WIB",
+      "genres": [
+       "Music"
+      ],
+      "views": 2590,
+      "favorites": 34,
+      "poster": "[url disamarkan]"
+     },
+     {
+      "id": "km-5267-mahou-no-shimai-lulutto-lilly-part-2",
+      "title": "Mahou no Shimai Lulutto Lilly Part 2",
+      "air_time": "Jam 11:57 WIB",
+      "poster": "[url disamarkan]"
+     },
+     {
+      "id": "km-5152-jie-men-zhi-xia",
+      "title": "Jie Men Zhi Xia",
+      "air_time": "Jam 12:46 WIB",
+      "poster": "[url disamarkan]"
+     },
+     {
+      "id": "km-5018-fanren-xiu-xian-zhuan-mulan-zhi-zhan",
+      "title": "Fanren Xiu Xian Zhuan: Mulan Zhi Zhan",
+      "air_time": "Jam 14:32 WIB",
+      "poster": "[url disamarkan]"
+     },
+     {
+      "id": "km-1639-cardfight-vanguard-willdress-season-2",
+      "title": "Cardfight!! Vanguard: will+Dress Season 2",
+      "air_time": "Jam 19:36 WIB",
+      "genres": [
+       "Action",
+       "Adventure"
+      ],
+      "views": 2261,
+      "favorites": 31,
+      "poster": "[url disamarkan]"
+     }
+    ]
+   }
+  ]
+ }
+}

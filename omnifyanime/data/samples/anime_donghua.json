@@ -1,0 +1,147 @@
+{
+ "request": "GET /anime/donghua?page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "72",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "starting-with-a-king-account",
+    "title": "Starting With a King Account",
+    "alt_titles": [],
+    "poster": "[url disamarkan]",
+    "type": "TV",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Ongoing",
+    "available_qualities": [
+     "1080p",
+     "720p",
+     "480p",
+     "360p"
+    ]
+   },
+   {
+    "id": "the-supreme-body-refining-master",
+    "title": "Shishang Zui Qiang Lian Ti Lao Zu",
+    "alt_titles": [
+     "The Supreme Body Refining Master",
+     "史上最强炼体老祖",
+     "The Grandmaster of Body Cultivation",
+     "The Strongest Body Refiner in History",
+     "ปรมาจารย์ร่างกายแกร่งสุด"
+    ],
+    "poster": "[url disamarkan]",
+    "type": "TV",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "views": 232,
+    "favorites": 3,
+    "available_qualities": [
+     "1080p",
+     "720p",
+     "480p",
+     "360p"
+    ]
+   },
+   {
+    "id": "the-other-side-of-deep-space",
+    "title": "Shen Kong Bian",
+    "alt_titles": [
+     "深空彼岸",
+     "The Other Side of Deep Space",
+     "เหนือห้วงอวกาศ"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "6.4",
+    "type": "TV",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "views": 535,
+    "favorites": 20,
+    "available_qualities": [
+     "1080p",
+     "720p",
+     "480p",
+     "360p"
+    ]
+   },
+   {
+    "id": "yu-ling-shi-b-king",
+    "title": "Yu Ling Shi",
+    "alt_titles": [
+     "B.King",
+     "驭灵师",
+     "Tamers",
+     "Spirit Master",
+     "Yu Ling Shi (B.King)"
+    ],
+    "poster": "[url disamarkan]",
+    "rating": "6.6",
+    "type": "TV",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Ongoing",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "views": 1645,
+    "favorites": 21,
+    "available_qualities": [
+     "1080p",
+     "720p",
+     "480p",
+     "360p"
+    ]
+   },
+   {
+    "id": "cultivators-vs-superheroes",
+    "title": "Cultivators vs Superheroes",
+    "alt_titles": [],
+    "poster": "[url disamarkan]",
+    "type": "TV",
+    "origin": "CN",
+    "category": "anime",
+    "status": "Ongoing",
+    "available_qualities": [
+     "1080p",
+     "720p",
+     "480p",
+     "360p"
+    ]
+   }
+  ]
+ }
+}

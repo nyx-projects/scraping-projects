@@ -1,0 +1,115 @@
+{
+ "request": "GET /anime/popular?period=all&page=1&per_page=5",
+ "status": 200,
+ "headers": {
+  "Content-Type": "application/json",
+  "x-content-type-options": "nosniff",
+  "x-ratelimit-limit": "80",
+  "x-ratelimit-remaining": "77",
+  "x-ratelimit-reset": "1796808757"
+ },
+ "body": {
+  "name": "OmnifyAnime",
+  "developer": "OmnifyLabs",
+  "version": "1.5.0",
+  "success": true,
+  "pagination": {
+   "page": 1,
+   "per_page": 5,
+   "items_count": 5,
+   "has_next_page": true,
+   "has_prev_page": false,
+   "next_page": 2,
+   "prev_page": null
+  },
+  "data": [
+   {
+    "id": "km-4921-avatar-the-last-airbender",
+    "title": "Avatar: The Last Airbender",
+    "alt_titles": [],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "available_qualities": []
+   },
+   {
+    "id": "km-4922-avatar-the-last-airbender-book-2",
+    "title": "Avatar: The Last Airbender - Book 2",
+    "alt_titles": [],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "available_qualities": []
+   },
+   {
+    "id": "km-4923-avatar-the-last-airbender-book-3",
+    "title": "Avatar: The Last Airbender - Book 3",
+    "alt_titles": [],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "available_qualities": []
+   },
+   {
+    "id": "km-2213-sousou-no-frieren-zQFI1c5G",
+    "title": "Sousou no Frieren",
+    "alt_titles": [
+     "Frieren: Beyond Journey’s End",
+     "葬送のフリーレン",
+     "Frieren at the Funeral",
+     "장송의 프리렌",
+     "Frieren - Oltre la Fine del Viaggio"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.3",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "views": 503970,
+    "favorites": 57423,
+    "available_qualities": []
+   },
+   {
+    "id": "km-4807-rezero-kara-hajimeru-isekai-seikatsu-4th-season",
+    "title": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+    "alt_titles": [
+     "Re:ZERO -Starting Life in Another World- Season 4",
+     "Re:ゼロから始める異世界生活 4th season",
+     "Re:ZERO รีเซทชีวิต ฝ่าวิกฤตต่างโลก ซีซั่น 4",
+     "Re:ZERO – Жизнь с нуля в альтернативном мире 4"
+    ],
+    "poster": "[url disamarkan]",
+    "banner": "[url disamarkan]",
+    "rating": "9.2",
+    "type": "TV",
+    "origin": "JP",
+    "category": "anime",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Psychological"
+    ],
+    "views": 160441,
+    "favorites": 10179,
+    "available_qualities": []
+   }
+  ]
+ }
+}

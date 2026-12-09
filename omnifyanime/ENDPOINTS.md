@@ -39,7 +39,7 @@ Tidak ditemukan dokumentasi/OpenAPI publik di jalur lazim tersebut; peta endpoin
 - `GET /comic/genres` → 401
 - `GET /comic/detail?id=l9vj2-the-demon-king-overrun-by-heroes` → 401
 
-Sampel galatnya ada di `data/samples/*_unauthorized.json`. Endpoint data lain di bawah diasumsikan terkunci sama berdasarkan keterangan auth di root, tetapi belum diuji satu per satu.
+Sampel galatnya ada di `data/samples/*_unauthorized.json`. Endpoint data lain diasumsikan terkunci sama berdasarkan keterangan auth di root; uji tanpa key tidak diulang satu per satu.
 
 ## Terverifikasi live dengan key milik Akwila ✅
 
@@ -57,57 +57,61 @@ Uji 2026-12-09, jeda 1,4 detik, header `X-API-Key`. Header rate limit pada respo
 | `GET /comic/genres` | 200, `data.genres` + `data.demographics` | `data/samples/comic_genres.json` (dipotong) |
 | `GET /comic/detail?id=<id dari popular>` | 200, metadata + authors/artists/genres/tags/recommendations | `data/samples/comic_detail.json` |
 
-Total katalog anime menurut `/anime/list`: **4.865 judul**. Dengan `per_page=50` (contoh root) itu 98 halaman; pada jeda 1,3 detik estimasi panen metadata katalog ±2–3 menit, dengan catatan header limit 80 request per jendela (durasi jendela belum diketahui) bisa memaksa jeda reset. Belum dipanen; cakupan panen keputusan Akwila.
+Total katalog anime menurut `/anime/list`: **4.865 judul**. Dengan `per_page=50` (contoh root) itu 98 halaman; pada jeda 1,3 detik estimasi panen metadata katalog ±2–3 menit, dengan catatan header limit 80 request per jendela (durasi jendela belum diketahui) bisa memaksa jeda reset. Belum dipanen; Akwila memilih dokumentasi dan sampel saja pada 2026-12-09.
+
+## Sampel lengkap 41 entri ✅
+
+Pada 2026-12-09 sisa 32 entri yang belum tersampel dipanggil sekali dengan key (parameter contoh root, `per_page`/`limit` diperkecil jadi 5, jeda 1,4 detik): semuanya HTTP 200. Dengan 9 sampel data sebelumnya, kini **41 dari 41 entri** root punya sampel data tersanitasi di `data/samples/` (array dipotong ≤5 item, URL disamarkan; `comic_read` struktur saja tanpa nilai tautan gambar chapter, id chapter diambil dari respons `comic_chapters`). Tidak ada yang gagal dan tidak kena 429; `x-ratelimit-remaining` terakhir 62.
 
 ## Endpoint anime
 
 | Nama di root | Contoh path persis dari root | Auth | Status |
 |---|---|---|---|
-| `completed` | `GET /anime/completed?page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `ongoing` | `GET /anime/ongoing?page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `latest` | `GET /anime/latest?page=1&per_page=20` | API key | ✅ 200 dengan key (tanpa key 401) |
-| `popular` | `GET /anime/popular?period=all&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `popular_today` | `GET /anime/popular?period=today&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `popular_weekly` | `GET /anime/popular?period=weekly&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `popular_monthly` | `GET /anime/popular?period=monthly&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `recommendations` | `GET /anime/recommendations?page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `donghua` | `GET /anime/donghua?page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `movies` | `GET /anime/movies?page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `adult` | `GET /anime/adult?page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `schedule` | `GET /anime/schedule?day=senin` | API key | 📄 dari root, belum teruji |
-| `genres` | `GET /anime/genres` | API key | ✅ 200 dengan key, 98 genre |
-| `genres_adult` | `GET /anime/genres?adult=only` | API key | 🚫 diuji tanpa key → 401 |
-| `by_genre` | `GET /anime/genre/action?page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `random` | `GET /anime/random?limit=10` | API key | 📄 dari root, belum teruji |
-| `list` | `GET /anime/list?page=1&per_page=50` | API key | ✅ 200 dengan key, total 4.865 |
-| `season` | `GET /anime/season?season=fall&year=2026&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `upcoming` | `GET /anime/upcoming?page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `search` | `GET /anime/search?q=gintama&page=1&per_page=20` | API key | ✅ 200 dengan key |
-| `suggest` | `GET /anime/suggest?q=naruto` | API key | 📄 dari root, belum teruji |
-| `filter` | `GET /anime/filter?genre=action&status=completed&type=anime&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `detail` | `GET /anime/detail?id=gintama-movie-3-yoshiwara-daienjou-sub-indo` | API key | ✅ 200 dengan key (id dari list) |
-| `similar` | `GET /anime/similar?id=gintama-movie-3-yoshiwara-daienjou-sub-indo&limit=10` | API key | 📄 dari root, belum teruji |
-| `trailer` | `GET /anime/trailer?id=gintama-movie-3-yoshiwara-daienjou-sub-indo` | API key | 📄 dari root, belum teruji |
-| `episode_streams` | `GET /anime/episode?id=gintama-movie-3-yoshiwara-daienjou-sub-indo-ep-1` | API key | ✅ 200 dengan key, field stream ada (nilai tidak disimpan) |
+| `completed` | `GET /anime/completed?page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_completed.json` |
+| `ongoing` | `GET /anime/ongoing?page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_ongoing.json` |
+| `latest` | `GET /anime/latest?page=1&per_page=20` | API key | ✅ 200 dengan key (tanpa key 401); sampel `data/samples/anime_latest.json` |
+| `popular` | `GET /anime/popular?period=all&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_popular.json` |
+| `popular_today` | `GET /anime/popular?period=today&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_popular_today.json` |
+| `popular_weekly` | `GET /anime/popular?period=weekly&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_popular_weekly.json` |
+| `popular_monthly` | `GET /anime/popular?period=monthly&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_popular_monthly.json` |
+| `recommendations` | `GET /anime/recommendations?page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_recommendations.json` |
+| `donghua` | `GET /anime/donghua?page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_donghua.json` |
+| `movies` | `GET /anime/movies?page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_movies.json` |
+| `adult` | `GET /anime/adult?page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_adult.json` |
+| `schedule` | `GET /anime/schedule?day=senin` | API key | ✅ 200 dengan key; sampel `data/samples/anime_schedule.json` |
+| `genres` | `GET /anime/genres` | API key | ✅ 200 dengan key, 98 genre; sampel `data/samples/anime_genres.json` |
+| `genres_adult` | `GET /anime/genres?adult=only` | API key | ✅ 200 dengan key; sampel `data/samples/anime_genres_adult.json` |
+| `by_genre` | `GET /anime/genre/action?page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_by_genre.json` |
+| `random` | `GET /anime/random?limit=10` | API key | ✅ 200 dengan key; sampel `data/samples/anime_random.json` |
+| `list` | `GET /anime/list?page=1&per_page=50` | API key | ✅ 200 dengan key, total 4.865; sampel `data/samples/anime_list_page1.json` |
+| `season` | `GET /anime/season?season=fall&year=2026&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_season.json` |
+| `upcoming` | `GET /anime/upcoming?page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_upcoming.json` |
+| `search` | `GET /anime/search?q=gintama&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_search.json` |
+| `suggest` | `GET /anime/suggest?q=naruto` | API key | ✅ 200 dengan key; sampel `data/samples/anime_suggest.json` |
+| `filter` | `GET /anime/filter?genre=action&status=completed&type=anime&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/anime_filter.json` |
+| `detail` | `GET /anime/detail?id=gintama-movie-3-yoshiwara-daienjou-sub-indo` | API key | ✅ 200 dengan key (id dari list); sampel `data/samples/anime_detail.json` |
+| `similar` | `GET /anime/similar?id=gintama-movie-3-yoshiwara-daienjou-sub-indo&limit=10` | API key | ✅ 200 dengan key; sampel `data/samples/anime_similar.json` |
+| `trailer` | `GET /anime/trailer?id=gintama-movie-3-yoshiwara-daienjou-sub-indo` | API key | ✅ 200 dengan key; sampel `data/samples/anime_trailer.json` |
+| `episode_streams` | `GET /anime/episode?id=gintama-movie-3-yoshiwara-daienjou-sub-indo-ep-1` | API key | ✅ 200 dengan key, field stream ada (nilai tidak disimpan); sampel `data/samples/anime_episode_structure.json` |
 
 ## Endpoint komik
 
 | Nama di root | Contoh path persis dari root | Auth | Status |
 |---|---|---|---|
-| `comic_popular` | `GET /comic/popular?period=trending&type=manga&lang=all&page=1&per_page=20` | API key | ✅ 200 dengan key |
-| `comic_latest` | `GET /comic/latest?type=manhwa&lang=all&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `comic_recent` | `GET /comic/recent?type=manhua&lang=all&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `comic_recommendations` | `GET /comic/recommendations?slug=home` | API key | 📄 dari root, belum teruji |
-| `comic_filter` | `GET /comic/filter?types=manhwa,manhua&genre=action&status=ongoing&sort=popularity&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `comic_filters` | `GET /comic/filters` | API key | 📄 dari root, belum teruji |
-| `comic_genres` | `GET /comic/genres` | API key | ✅ 200 dengan key |
-| `comic_groups` | `GET /comic/groups?period=all&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `comic_search` | `GET /comic/search?q=solo&types=manhwa&genre=action&status=ongoing&lang=all&page=1&per_page=20` | API key | 📄 dari root, belum teruji |
-| `comic_suggest` | `GET /comic/suggest?q=solo+leveling&limit=6` | API key | 📄 dari root, belum teruji |
-| `comic_similar` | `GET /comic/similar?id=<comic_id>` | API key | 📄 dari root, belum teruji |
-| `comic_reviews` | `GET /comic/reviews?id=<comic_id>&limit=20` | API key | 📄 dari root, belum teruji |
-| `comic_detail` | `GET /comic/detail?id=l9vj2-the-demon-king-overrun-by-heroes` | API key | ✅ 200 dengan key (id dari popular) |
-| `comic_chapters` | `GET /comic/chapters?id=l9vj2-the-demon-king-overrun-by-heroes&lang=id&page=1&per_page=20&order=desc` | API key | 📄 dari root, belum teruji |
-| `comic_read` | `GET /comic/read?id=11733822` | API key | 📄 dari root, belum teruji |
+| `comic_popular` | `GET /comic/popular?period=trending&type=manga&lang=all&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/comic_popular.json` |
+| `comic_latest` | `GET /comic/latest?type=manhwa&lang=all&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/comic_latest.json` |
+| `comic_recent` | `GET /comic/recent?type=manhua&lang=all&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/comic_recent.json` |
+| `comic_recommendations` | `GET /comic/recommendations?slug=home` | API key | ✅ 200 dengan key; sampel `data/samples/comic_recommendations.json` |
+| `comic_filter` | `GET /comic/filter?types=manhwa,manhua&genre=action&status=ongoing&sort=popularity&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/comic_filter.json` |
+| `comic_filters` | `GET /comic/filters` | API key | ✅ 200 dengan key; sampel `data/samples/comic_filters.json` |
+| `comic_genres` | `GET /comic/genres` | API key | ✅ 200 dengan key; sampel `data/samples/comic_genres.json` |
+| `comic_groups` | `GET /comic/groups?period=all&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/comic_groups.json` |
+| `comic_search` | `GET /comic/search?q=solo&types=manhwa&genre=action&status=ongoing&lang=all&page=1&per_page=20` | API key | ✅ 200 dengan key; sampel `data/samples/comic_search.json` |
+| `comic_suggest` | `GET /comic/suggest?q=solo+leveling&limit=6` | API key | ✅ 200 dengan key; sampel `data/samples/comic_suggest.json` |
+| `comic_similar` | `GET /comic/similar?id=<comic_id>` | API key | ✅ 200 dengan key; sampel `data/samples/comic_similar.json` |
+| `comic_reviews` | `GET /comic/reviews?id=<comic_id>&limit=20` | API key | ✅ 200 dengan key; sampel `data/samples/comic_reviews.json` |
+| `comic_detail` | `GET /comic/detail?id=l9vj2-the-demon-king-overrun-by-heroes` | API key | ✅ 200 dengan key (id dari popular); sampel `data/samples/comic_detail.json` |
+| `comic_chapters` | `GET /comic/chapters?id=l9vj2-the-demon-king-overrun-by-heroes&lang=id&page=1&per_page=20&order=desc` | API key | ✅ 200 dengan key; sampel `data/samples/comic_chapters.json` |
+| `comic_read` | `GET /comic/read?id=11733822` | API key | ✅ 200 dengan key; sampel `data/samples/comic_read_structure.json` |
 
-Catatan parameter hanya sejauh contoh di root dan uji di atas; nilai sah lain (mis. period, day, season, sort) belum terverifikasi. Endpoint `comic_read` tercatat keberadaannya saja dan belum diuji; nilai tautan stream `episode_streams` tidak disimpan proyek ini.
+Catatan parameter hanya sejauh contoh di root dan uji di atas; nilai sah lain (mis. period, day, season, sort) belum terverifikasi. Endpoint `comic_read` terverifikasi 200 dengan key (sampel struktur saja); nilai tautan stream `episode_streams` dan gambar chapter `comic_read` tidak disimpan proyek ini.
