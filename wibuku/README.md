@@ -6,12 +6,14 @@ offline, riwayat tontonan, dan notifikasi update.
 
 ## Ruang lingkup
 
-Folder ini memetakan **permukaan publik** Wibuku dan memanen metadata
-listing Google Play-nya. Wibuku tidak punya situs katalog atau API
-publik yang ditemukan (domain `wibuku.app` hanya menayangkan halaman
-kebijakan privasi); backend katalog/stream-nya privat di dalam aplikasi
-Android dan **tidak dipetakan/dipanen** di proyek ini. Jadi tidak ada
-panen katalog episode atau tautan stream di sini.
+Folder ini memetakan permukaan Wibuku mengikuti standar proyek
+scraping dan audit API: hanya permukaan publik, tanpa akun, tanpa
+login, tanpa melewati autentikasi, tanpa data member. Audit isi APK
+1.4.9 menemukan **108 endpoint unik** di antarmuka Retrofit aplikasi
+(lihat [ENDPOINTS.md](ENDPOINTS.md)), tetapi base URL API-nya
+terenkripsi/obfuscate dan belum ada endpoint yang terverifikasi live,
+jadi belum ada panen katalog. Scraper yang berjalan saat ini memanen
+metadata listing Google Play.
 
 ## Sumber data
 
@@ -46,4 +48,8 @@ Data `.jsonl` tidak di-commit (`.gitignore` root), mengikuti konvensi repo.
 - Terverifikasi live 9 Des 2026: judul "Wibuku - Nonton Anime",
   rating ±4,33 dari ±353 ribu rating, terakhir diperbarui 10 Nov 2026.
 - Scraper lulus uji lokal dan probe live listing.
-- Katalog/stream: tidak dipanen (backend privat aplikasi, lihat di atas).
+- Audit APK 9 Des 2026: 108 endpoint unik terpetakan dari kode
+  (anime 6, clan 35, friend 16, user 16, chat 14, lainnya 21);
+  semuanya belum teruji live, sampel live kosong.
+- Katalog/stream: belum dipanen; cakupan panen menunggu keputusan user
+  setelah audit.
