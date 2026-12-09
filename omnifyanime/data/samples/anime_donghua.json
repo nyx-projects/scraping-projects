@@ -5,13 +5,13 @@
   "Content-Type": "application/json",
   "x-content-type-options": "nosniff",
   "x-ratelimit-limit": "80",
-  "x-ratelimit-remaining": "72",
-  "x-ratelimit-reset": "1796808757"
+  "x-ratelimit-remaining": "74",
+  "x-ratelimit-reset": "1796823800"
  },
  "body": {
   "name": "OmnifyAnime",
   "developer": "OmnifyLabs",
-  "version": "1.5.0",
+  "version": "1.6.1",
   "success": true,
   "pagination": {
    "page": 1,
@@ -27,7 +27,7 @@
     "id": "starting-with-a-king-account",
     "title": "Starting With a King Account",
     "alt_titles": [],
-    "poster": "[url disamarkan]",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/A7tWKlNWtocTLps9Wtzv7V_OKaK7XAXjEds47iTBWjZp73GyEcavM5fsTrhZMiPEnf7ESYU2kbEfmVL3gKXjvRDt91DZbgQt8k7nKWa8tyYKZAhGz_Uk-2oZg-jtU9wN_nmEC0ShYCmZ8JTHGyt9LiTJDWLvBQpz7cfO1pmQRHB1XB0uie9NyMpL4x3uoh-EaBicSEoFrF7ONFo.png",
     "type": "TV",
     "origin": "CN",
     "category": "anime",
@@ -49,7 +49,7 @@
      "The Strongest Body Refiner in History",
      "ปรมาจารย์ร่างกายแกร่งสุด"
     ],
-    "poster": "[url disamarkan]",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/L2EnhnFQ0UNt_2prt4EyryWlFttgLRnZk-lcvCQNx-LxkzcecvRsgJiLLA4JLmYCIpP8OjjfGjnAKU2gsu4fQc1OeFFTAQjMHOIlDwsuSPJE_LYFFIEmmNHlTSUo6AK9FrukpXmHZQs0a7ykq0ZRD1zeUOqPqg52Rii1p82LpkmU8Q3HjR4wFZai5g_C1T11UJpSS6-tnQZFpGqGblgEAOvmPFJOwtUdyQYKScPDlxGMNhgPH0c.png",
     "type": "TV",
     "origin": "CN",
     "category": "anime",
@@ -76,7 +76,7 @@
      "The Other Side of Deep Space",
      "เหนือห้วงอวกาศ"
     ],
-    "poster": "[url disamarkan]",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ZxD-3PwUpFULOfc3nlHvxmtE-_SJ7b9wZisHXr-QtylcgHwRZpevuL2JuT4bkKiau7aOkXfrPK8hqM-yZeXw-OGgedIgU4z3q9aBEqy0MXGXoXDr2TpSgqILrltNyOpifaE8rzhcz3EaKMqtaC0Y4hX7cVMgtOz6aIi2C12-bNW--SVWU_FI7_OaRnPoWkdKVHNF5M_kcOpzkjmgtdgaCujOnlF1vzjveLSRp0XexggC6Z5VBG8.png",
     "rating": "6.4",
     "type": "TV",
     "origin": "CN",
@@ -106,7 +106,7 @@
      "Spirit Master",
      "Yu Ling Shi (B.King)"
     ],
-    "poster": "[url disamarkan]",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/W7CuCwsndf2U_qcAnj8i841Mw7vXYAVvskEJbNfu9ap0yux28ygoGNJ7wgCf0lWcrq5JUyFd-o4qY9smZo1SOQrhsCGAmsUNl5npYPq6yyCPtCtjBA3dc1ZREF-tuyKJVXKNbWfrhiKLwtadMf3mBmDdMMLvyYLtY72KMWJwGWRc720_HrSK22H1-eMMFaoQJP4NI5EhVrGHDkTqWNACElh3xX0xci7tb7Enhwecq88S8mLso7M.png",
     "rating": "6.6",
     "type": "TV",
     "origin": "CN",
@@ -130,7 +130,7 @@
     "id": "cultivators-vs-superheroes",
     "title": "Cultivators vs Superheroes",
     "alt_titles": [],
-    "poster": "[url disamarkan]",
+    "poster": "https://anime.omnifylabs.sbs/proxy/image/ba6O0nZsXfr-46AOjw6rp3b4VKmf9xY6irHjv8w1l2VNlpfGZmNfoMTGqMqBoFyCH1aRsIuPq0-t2wOYcI9UdD1uXCI7vRcP7ogsgCTTrPmx4GDlDxLzNrwbTvmDeb65fdZV4JB5ZlROnCeSW-13HaHRD1ZdfeKG8SPdN4OAqBqWjxCxXN_BjKthkYtn5jIdn6nOeMSA11B1CKQ.png",
     "type": "TV",
     "origin": "CN",
     "category": "anime",

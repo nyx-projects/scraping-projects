@@ -6,7 +6,7 @@ Dipetakan 2026-12-09 dari respons root publik `GET https://anime.omnifylabs.sbs/
 - 📄 = tercatat di respons root, belum teruji dengan key
 - 🚫 = terkunci autentikasi, diuji tanpa key dan ditolak
 
-Batas: endpoint data butuh API key milik sendiri (header `X-API-Key` atau query `api_key`, registrasi lewat bot Telegram @omnifylabs1_bot menurut root). Key Akwila terverifikasi live 2026-12-09. Tidak ada autentikasi dilewati dan tidak ada data member lain diambil. Nilai tautan stream/download/gambar chapter tidak disimpan; sampel dipotong dan URL disamarkan.
+Batas: endpoint data butuh API key milik sendiri (header `X-API-Key` atau query `api_key`, registrasi lewat bot Telegram @omnifylabs1_bot menurut root). Key Akwila terverifikasi live 2026-12-09. Tidak ada autentikasi dilewati dan tidak ada data member lain diambil. Sampel disimpan apa adanya, termasuk nilai tautan stream/download/gambar chapter dan URL media lain (34 sampel yang semula disamarkan diambil ulang utuh pada 2026-12-09 mengikuti aturan sampel baru); ukuran array dipotong hanya lewat parameter request.
 
 ## Identitas ✅
 
@@ -52,7 +52,7 @@ Uji 2026-12-09, jeda 1,4 detik, header `X-API-Key`. Header rate limit pada respo
 | `GET /anime/latest?page=1&per_page=5` | 200, item metadata lengkap (poster/rating/type/status/genres/current_episode/available_qualities), paginasi tanpa total | `data/samples/anime_latest.json` |
 | `GET /anime/search?q=gintama&page=1&per_page=5` | 200, bentuk item seperti latest | `data/samples/anime_search.json` |
 | `GET /anime/detail?id=<id dari list>` | 200, metadata + `episodes`, `characters`, `relations` | `data/samples/anime_detail.json` |
-| `GET /anime/episode?id=...-ep-1` | 200, field `streams`/`stream_url`/`quality`/`server` ada; nilai tautan tidak disimpan | `data/samples/anime_episode_structure.json` (struktur saja) |
+| `GET /anime/episode?id=...-ep-1` | 200, field `streams`/`stream_url`/`quality`/`server` ada dengan nilai tautan lengkap | `data/samples/anime_episode_structure.json` |
 | `GET /comic/popular?period=trending&type=manga&lang=all&page=1&per_page=5` | 200, `pagination.total_items: 52` untuk filter itu | `data/samples/comic_popular.json` |
 | `GET /comic/genres` | 200, `data.genres` + `data.demographics` | `data/samples/comic_genres.json` (dipotong) |
 | `GET /comic/detail?id=<id dari popular>` | 200, metadata + authors/artists/genres/tags/recommendations | `data/samples/comic_detail.json` |
@@ -61,7 +61,7 @@ Total katalog anime menurut `/anime/list`: **4.865 judul**. Dengan `per_page=50`
 
 ## Sampel lengkap 41 entri ✅
 
-Pada 2026-12-09 sisa 32 entri yang belum tersampel dipanggil sekali dengan key (parameter contoh root, `per_page`/`limit` diperkecil jadi 5, jeda 1,4 detik): semuanya HTTP 200. Dengan 9 sampel data sebelumnya, kini **41 dari 41 entri** root punya sampel data tersanitasi di `data/samples/` (array dipotong ≤5 item, URL disamarkan; `comic_read` struktur saja tanpa nilai tautan gambar chapter, id chapter diambil dari respons `comic_chapters`). Tidak ada yang gagal dan tidak kena 429; `x-ratelimit-remaining` terakhir 62.
+Pada 2026-12-09 sisa 32 entri yang belum tersampel dipanggil sekali dengan key (parameter contoh root, `per_page`/`limit` diperkecil jadi 5, jeda 1,4 detik): semuanya HTTP 200. Dengan 9 sampel data sebelumnya, kini **41 dari 41 entri** root punya sampel data di `data/samples/` (array dipotong ≤5 item lewat parameter request; id chapter `comic_read` diambil dari respons `comic_chapters`). Tidak ada yang gagal dan tidak kena 429; `x-ratelimit-remaining` terakhir 62. Sampel awalnya tersimpan tersanitasi (URL diganti placeholder, episode dan `comic_read` hanya struktur); pada 2026-12-09 juga, 34 sampel itu diambil ulang dan disimpan apa adanya sesuai aturan sampel baru, termasuk URL poster/banner/gambar, tautan stream episode, dan URL gambar chapter `comic_read`.
 
 ## Endpoint anime
 
@@ -92,7 +92,7 @@ Pada 2026-12-09 sisa 32 entri yang belum tersampel dipanggil sekali dengan key (
 | `detail` | `GET /anime/detail?id=gintama-movie-3-yoshiwara-daienjou-sub-indo` | API key | ✅ 200 dengan key (id dari list); sampel `data/samples/anime_detail.json` |
 | `similar` | `GET /anime/similar?id=gintama-movie-3-yoshiwara-daienjou-sub-indo&limit=10` | API key | ✅ 200 dengan key; sampel `data/samples/anime_similar.json` |
 | `trailer` | `GET /anime/trailer?id=gintama-movie-3-yoshiwara-daienjou-sub-indo` | API key | ✅ 200 dengan key; sampel `data/samples/anime_trailer.json` |
-| `episode_streams` | `GET /anime/episode?id=gintama-movie-3-yoshiwara-daienjou-sub-indo-ep-1` | API key | ✅ 200 dengan key, field stream ada (nilai tidak disimpan); sampel `data/samples/anime_episode_structure.json` |
+| `episode_streams` | `GET /anime/episode?id=gintama-movie-3-yoshiwara-daienjou-sub-indo-ep-1` | API key | ✅ 200 dengan key, field stream ada dengan nilai tautan lengkap; sampel `data/samples/anime_episode_structure.json` |
 
 ## Endpoint komik
 
@@ -114,4 +114,4 @@ Pada 2026-12-09 sisa 32 entri yang belum tersampel dipanggil sekali dengan key (
 | `comic_chapters` | `GET /comic/chapters?id=l9vj2-the-demon-king-overrun-by-heroes&lang=id&page=1&per_page=20&order=desc` | API key | ✅ 200 dengan key; sampel `data/samples/comic_chapters.json` |
 | `comic_read` | `GET /comic/read?id=11733822` | API key | ✅ 200 dengan key; sampel `data/samples/comic_read_structure.json` |
 
-Catatan parameter hanya sejauh contoh di root dan uji di atas; nilai sah lain (mis. period, day, season, sort) belum terverifikasi. Endpoint `comic_read` terverifikasi 200 dengan key (sampel struktur saja); nilai tautan stream `episode_streams` dan gambar chapter `comic_read` tidak disimpan proyek ini.
+Catatan parameter hanya sejauh contoh di root dan uji di atas; nilai sah lain (mis. period, day, season, sort) belum terverifikasi. Endpoint `comic_read` terverifikasi 200 dengan key (sampel lengkap); nilai tautan stream `episode_streams` dan gambar chapter `comic_read` disimpan apa adanya di sampel proyek ini.

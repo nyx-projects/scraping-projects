@@ -17,11 +17,12 @@ live 2026-12-09).
   dengan key, termasuk `/anime/list` dengan total katalog 4.865 judul
   dan `/anime/genres` 98 genre. Sisa 32 entri kemudian disampel satu
   per satu pada hari yang sama, semuanya 200, sehingga 41 dari 41
-  entri root kini punya sampel data tersanitasi. Header rate limit: limit 80 request per
+  entri root kini punya sampel data. Header rate limit: limit 80 request per
   jendela (durasi jendela tidak dinyatakan).
 - Sampel root, health, 404, galat autentikasi, dan sampel data
-  tersanitasi (URL disamarkan, struktur episode saja) ada di
-  `data/samples/`.
+  ada di `data/samples/`. Sampel data disimpan apa adanya termasuk
+  URL media dan tautan stream (34 sampel yang semula disamarkan
+  diambil ulang utuh pada 2026-12-09 mengikuti aturan sampel baru).
 - Belum ada panen penuh; Akwila memilih dokumentasi dan sampel saja
   pada 2026-12-09.
   Estimasi panen metadata katalog: 98 halaman pada per_page=50, jeda
