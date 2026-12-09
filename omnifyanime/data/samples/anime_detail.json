@@ -1,0 +1,130 @@
+{
+  "request": "GET /anime/detail?id=hack-g-u-returner",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "80",
+    "x-ratelimit-remaining": "73",
+    "x-ratelimit-reset": "1796808281"
+  },
+  "body": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": true,
+    "data": {
+      "id": "hack-g-u-returner",
+      "title": ".hack//G.U. Returner",
+      "alt_titles": [],
+      "synopsis": ".hack//G.U. Returner – Karakter dari .hack // G.U sebelumnya. Game dan .hack // Roots menerima email dari Ovan. Dia meminta mereka untuk pergi ke Hidden Forbidden Festival di mana diatur festival musim panas yang misterius. Di sana mereka menemukan AIDA Chim Chim yang ingin hidup berdampingan secara damai dengan para pemain Dunia lainnya. Itu kemudian berubah menjadi kata “Returner”, sehingga mereka menganggap itu berarti bahwa Ovan akan kembali ke Dunia. (Sumber: ANN)",
+      "poster": "[url disamarkan]",
+      "rating": "6.8",
+      "status": "Completed",
+      "type": "OVA",
+      "origin": "JP",
+      "duration": "24 Menit",
+      "studio": "Bee Train",
+      "season": "2007",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Adventure",
+        "Game"
+      ],
+      "views": 4084,
+      "favorites": 10,
+      "updated_at": "2026-10-17T02:25:53.291Z",
+      "uploaded_ago": "1 bulan lalu",
+      "episodes": [
+        {
+          "episode_number": 1,
+          "title": ".hack//G.U. Returner Episode 1",
+          "episode_id": "hack-g-u-returner-ep-1",
+          "released_at": "2026-10-16T16:15:41.775Z",
+          "uploaded_ago": "1 bulan lalu"
+        }
+      ],
+      "characters": [
+        {
+          "name": "Ovan",
+          "role": "Main",
+          "image": "[url disamarkan]",
+          "voice_actor": {
+            "name": "Hiroki Touchi",
+            "image": "[url disamarkan]"
+          }
+        },
+        {
+          "name": "Haseo",
+          "role": "Main",
+          "image": "[url disamarkan]",
+          "voice_actor": {
+            "name": "Takahiro Sakurai",
+            "image": "[url disamarkan]"
+          }
+        },
+        {
+          "name": "Shino",
+          "role": "Main",
+          "image": "[url disamarkan]",
+          "voice_actor": {
+            "name": "Kaori Nazuka",
+            "image": "[url disamarkan]"
+          }
+        },
+        {
+          "name": "Atoli",
+          "role": "Main",
+          "image": "[url disamarkan]",
+          "voice_actor": {
+            "name": "Ayako Kawasumi",
+            "image": "[url disamarkan]"
+          }
+        },
+        {
+          "name": "Tabby",
+          "role": "Supporting",
+          "image": "[url disamarkan]",
+          "voice_actor": {
+            "name": "Megumi Toyoguchi",
+            "image": "[url disamarkan]"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "hack-g-u-trilogy",
+          "anime_id": "hack-g-u-trilogy",
+          "relation_type": "Prequel",
+          "title": ".hack//G.U. Trilogy",
+          "type": "Movie",
+          "status": "Completed",
+          "rating": "6.7",
+          "poster": "[url disamarkan]"
+        },
+        {
+          "id": "hack-roots",
+          "anime_id": "hack-roots",
+          "relation_type": "Parent",
+          "title": ".hack//Roots",
+          "type": "TV",
+          "status": "Completed",
+          "rating": "6.5",
+          "poster": "[url disamarkan]"
+        },
+        {
+          "id": "hack-sign",
+          "anime_id": "hack-sign",
+          "relation_type": "Alternative",
+          "title": ".hack//SIGN",
+          "type": "TV",
+          "status": "Completed",
+          "rating": "6.6",
+          "poster": "[url disamarkan]"
+        }
+      ]
+    }
+  }
+}

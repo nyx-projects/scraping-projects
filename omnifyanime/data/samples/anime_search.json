@@ -1,0 +1,171 @@
+{
+  "request": "GET /anime/search?q=gintama&page=1&per_page=5",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "80",
+    "x-ratelimit-remaining": "76",
+    "x-ratelimit-reset": "1796808281"
+  },
+  "body": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": true,
+    "pagination": {
+      "page": 1,
+      "per_page": 5,
+      "items_count": 5,
+      "has_next_page": true,
+      "has_prev_page": false,
+      "next_page": 2,
+      "prev_page": null
+    },
+    "data": [
+      {
+        "id": "gintama",
+        "title": "Gintama",
+        "alt_titles": [
+          "銀魂",
+          "Gin Tama",
+          "Silver Soul",
+          "גינטאמה",
+          "Гинтама"
+        ],
+        "poster": "[url disamarkan]",
+        "banner": "[url disamarkan]",
+        "rating": "8.5",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Completed",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Sci-Fi",
+          "Shounen"
+        ],
+        "views": 303803,
+        "favorites": 16637,
+        "current_episode": 200,
+        "available_qualities": [
+          "720p",
+          "480p",
+          "360p"
+        ]
+      },
+      {
+        "id": "gintama-shirogane-no-tamashii-hen-sub-indo-1",
+        "title": "Gintama.: Shirogane no Tamashii-hen",
+        "alt_titles": [
+          "Gintama.: Silver Soul Arc",
+          "銀魂. 銀ノ魂篇"
+        ],
+        "poster": "[url disamarkan]",
+        "banner": "[url disamarkan]",
+        "rating": "10.0",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Completed",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Sci-Fi",
+          "Historical"
+        ],
+        "views": 61717,
+        "favorites": 1207,
+        "current_episode": 12,
+        "available_qualities": [
+          "720p",
+          "480p",
+          "360p"
+        ]
+      },
+      {
+        "id": "gintama-enchousen",
+        "title": "Gintama’: Enchousen",
+        "alt_titles": [
+          "Gintama': Enchousen"
+        ],
+        "poster": "[url disamarkan]",
+        "rating": "9.0",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Completed",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Sci-Fi"
+        ],
+        "current_episode": 13,
+        "available_qualities": [
+          "720p",
+          "480p",
+          "360p"
+        ]
+      },
+      {
+        "id": "gintama-the-final",
+        "title": "Gintama: The Final",
+        "alt_titles": [],
+        "poster": "[url disamarkan]",
+        "rating": "9.0",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Completed",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Sci-Fi"
+        ],
+        "current_episode": 1,
+        "available_qualities": [
+          "1080p",
+          "720p",
+          "480p",
+          "360p"
+        ]
+      },
+      {
+        "id": "gintama-shirogane-no-tamashii-hen-kouhan-sen",
+        "title": "Gintama.: Shirogane no Tamashii-hen - Kouhan-sen",
+        "alt_titles": [
+          "Gintama.: Silver Soul Arc - Second Half War",
+          "銀魂. 銀ノ魂篇2",
+          "Gintama.: Silver Soul Arc 2",
+          "Gintama. Silver Soul Arc Season 2",
+          "Gintama.: Shirogane no Tamashii-hen Season 2"
+        ],
+        "poster": "[url disamarkan]",
+        "banner": "[url disamarkan]",
+        "rating": "8.7",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Completed",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Sci-Fi",
+          "Shounen"
+        ],
+        "views": 57388,
+        "favorites": 1197,
+        "available_qualities": [
+          "720p",
+          "480p",
+          "360p"
+        ]
+      }
+    ]
+  }
+}

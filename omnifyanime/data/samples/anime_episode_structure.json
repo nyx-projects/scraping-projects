@@ -1,0 +1,35 @@
+{
+  "request": "GET /anime/episode?id=gintama-movie-3-yoshiwara-daienjou-sub-indo-ep-1",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "80",
+    "x-ratelimit-remaining": "71",
+    "x-ratelimit-reset": "1796808281"
+  },
+  "note": "struktur saja; nilai tautan stream/download tidak disimpan",
+  "body_keys": [
+    "anime_id",
+    "data",
+    "developer",
+    "episode_id",
+    "episode_number",
+    "format",
+    "has_next_episode",
+    "has_prev_episode",
+    "name",
+    "quality",
+    "server",
+    "stream_url",
+    "streams",
+    "success",
+    "version"
+  ],
+  "stream_field_keys": [
+    "quality",
+    "server",
+    "stream_url",
+    "streams"
+  ]
+}

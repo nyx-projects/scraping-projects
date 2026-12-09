@@ -1,0 +1,153 @@
+{
+  "request": "GET /comic/detail?id=c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "80",
+    "x-ratelimit-remaining": "72",
+    "x-ratelimit-reset": "1796808281"
+  },
+  "body": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": true,
+    "data": {
+      "id": "c2-1aba726d-fb23-4e05-aafa-f6b5bb67c489",
+      "title": "Return Of The Mount Hua Sect",
+      "alt_titles": [
+        "Return of the Blossoming Blade",
+        "화산귀환",
+        "Return of Sword Master",
+        "Volcanic Return",
+        "剑尊归来"
+      ],
+      "type": "manhwa",
+      "status": "releasing",
+      "content_rating": "safe",
+      "year": 2021,
+      "original_language": "kr",
+      "poster": "[url disamarkan]",
+      "covers_count": 1,
+      "synopsis": "Chung Myung Murid ke- 13 dari Mount hua sect salah satu dari 3 swordsman terkuat Plum Blossom Sword Saint Mengalahkan Cheonn Ma yang membawa kehancuran pada dunia ini. Setelah pertarungan tersebut ia menghembuskan nafas terakhirnya di atas gunung tempat mount hua sect berada. dia terlahir kembali 100 tahun kemudian di dalam tubuh seorang anak kecil > Apa?, Sekte Mount Hua telah hancur? > Omong kosong macam apa itu > \\[!caution] > Badass MC",
+      "rank": 12,
+      "rating": 9.8,
+      "follows_total": 109033,
+      "latest_chapter": 191,
+      "authors": [
+        {
+          "id": 266,
+          "name": "Biga"
+        }
+      ],
+      "artists": [
+        {
+          "id": 267,
+          "name": "LICO"
+        }
+      ],
+      "genres": [
+        {
+          "id": 17,
+          "name": "Comedy",
+          "slug": "comedy"
+        },
+        {
+          "id": 25,
+          "name": "Action",
+          "slug": "action"
+        },
+        {
+          "id": 26,
+          "name": "Adventure",
+          "slug": "adventure"
+        },
+        {
+          "id": 27,
+          "name": "Fantasy",
+          "slug": "fantasy"
+        },
+        {
+          "id": 28,
+          "name": "Martial Arts",
+          "slug": "martial-arts"
+        }
+      ],
+      "tags": [
+        {
+          "id": 3317,
+          "name": "Reincarnation",
+          "slug": "reincarnation"
+        },
+        {
+          "id": 3330,
+          "name": "Cultivation",
+          "slug": "cultivation"
+        },
+        {
+          "id": 3353,
+          "name": "Time Travel",
+          "slug": "time-travel"
+        },
+        {
+          "id": 3324,
+          "name": "Long Strip",
+          "slug": "long-strip"
+        },
+        {
+          "id": 3325,
+          "name": "Web Comic",
+          "slug": "web-comic"
+        }
+      ],
+      "trackers": {},
+      "recommendations": [
+        {
+          "id": "c2-4751525f-359c-423a-9fdb-44d40ac8105d",
+          "title": "The Return Of the Crazy Demon",
+          "type": "manga",
+          "content_rating": "safe",
+          "rating": 9.5,
+          "poster": "[url disamarkan]"
+        },
+        {
+          "id": "c2-6b7ef493-48f9-4f53-976c-a01e4659ae03",
+          "title": "Rebuild Of Icy Mount Hua Sect",
+          "type": "manga",
+          "content_rating": "safe",
+          "poster": "[url disamarkan]"
+        },
+        {
+          "id": "c2-84d1ef45-21d3-4f1d-9eb6-feee89a72e0f",
+          "title": "Records of the Demonic Path’s Return",
+          "type": "manga",
+          "content_rating": "safe",
+          "poster": "[url disamarkan]"
+        },
+        {
+          "id": "c2-7276358b-caf5-47bb-a186-f1a008897949",
+          "title": "The Heavenly Path Is Not Stupid",
+          "type": "manga",
+          "content_rating": "safe",
+          "rating": 7.5,
+          "poster": "[url disamarkan]"
+        },
+        {
+          "id": "c2-f3d40191-a9f5-4dfc-b12e-c7a60d7a0a15",
+          "title": "Keep A Low Profile, Sect Leader",
+          "type": "manga",
+          "content_rating": "safe",
+          "rating": 8.4,
+          "poster": "[url disamarkan]"
+        }
+      ],
+      "collections": [],
+      "translating_groups": [],
+      "languages": [
+        "en",
+        "id"
+      ]
+    }
+  }
+}

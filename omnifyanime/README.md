@@ -9,13 +9,20 @@ live 2026-12-09).
 - Root publik `GET /` memuat 41 entri endpoint contoh (26 anime,
   15 komik) beserta cara autentikasi. Peta lengkapnya di `ENDPOINTS.md`.
 - `GET /health` publik dan sehat; `/docs` dan `/openapi.json` menjawab 404.
-- Endpoint data terkunci API key: 8 endpoint representatif anime+komik yang
-  diuji tanpa key semuanya menjawab HTTP 401 `UNAUTHORIZED`.
-- Sampel root, health, 404, dan galat autentikasi ada di `data/samples/`.
-- Belum ada panen dan belum ada sampel data: API key milik Akwila belum
-  diberikan. Registrasi key menurut root lewat bot Telegram
-  @omnifylabs1_bot; proyek ini tidak mendaftar dan tidak melewati
-  autentikasi.
+- Endpoint data terkunci API key: 8 endpoint representatif yang diuji
+  tanpa key semuanya menjawab HTTP 401 `UNAUTHORIZED`.
+- API key milik Akwila terverifikasi live 2026-12-09 (tersimpan sebagai
+  konektor `custom.omnifyanime`, header `X-API-Key`; nilai key tidak
+  ditulis ke repo). 9 endpoint representatif anime+komik menjawab 200
+  dengan key, termasuk `/anime/list` dengan total katalog 4.865 judul
+  dan `/anime/genres` 98 genre. Header rate limit: limit 80 request per
+  jendela (durasi jendela tidak dinyatakan).
+- Sampel root, health, 404, galat autentikasi, dan sampel data
+  tersanitasi (URL disamarkan, struktur episode saja) ada di
+  `data/samples/`.
+- Belum ada panen penuh; cakupan panen menunggu keputusan Akwila.
+  Estimasi panen metadata katalog: 98 halaman pada per_page=50, jeda
+  1,3 detik, ±2–3 menit bila limit 80/jendela tidak menghalangi.
 
 ## Skrip
 
@@ -34,5 +41,6 @@ python3 omnifyanime_scraper.py
 
 Tanpa `OMNIFYANIME_API_KEY` scraper berhenti dengan pesan jelas. Key hanya
 dibaca dari environment dan dikirim sebagai header `X-API-Key`; jangan
-tulis key ke repo. Batas laju resmi tidak dinyatakan di root, jadi jeda
-bawaan dijaga di atas 1,2 detik.
+tulis key ke repo. Header respons menyatakan limit 80 request per jendela (durasi tidak
+dinyatakan), jadi jeda bawaan dijaga 1,3 detik dan scraper berhenti
+bersih pada 429.

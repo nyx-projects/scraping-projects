@@ -1,0 +1,167 @@
+{
+  "request": "GET /anime/latest?page=1&per_page=5",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "x-content-type-options": "nosniff",
+    "x-ratelimit-limit": "80",
+    "x-ratelimit-remaining": "77",
+    "x-ratelimit-reset": "1796808281"
+  },
+  "body": {
+    "name": "OmnifyAnime",
+    "developer": "OmnifyLabs",
+    "version": "1.5.0",
+    "success": true,
+    "pagination": {
+      "page": 1,
+      "per_page": 5,
+      "items_count": 5,
+      "has_next_page": true,
+      "has_prev_page": false,
+      "next_page": 2,
+      "prev_page": null
+    },
+    "data": [
+      {
+        "id": "sora-wa-akai-kawa-no-hotori-sub-indo",
+        "title": "Sora wa Akai Kawa no Hotori",
+        "alt_titles": [
+          "Red River",
+          "天は赤い河のほとり",
+          "Anatolia Story"
+        ],
+        "poster": "[url disamarkan]",
+        "rating": "9.0",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Ongoing",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "views": 12395,
+        "favorites": 140,
+        "current_episode": 23,
+        "available_qualities": [
+          "720p",
+          "480p"
+        ]
+      },
+      {
+        "id": "ano-hi-mita-hana-no-namae-wo-bokutachi-wa-mada-shiranai-movie-sub-indo",
+        "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. Movie",
+        "alt_titles": [],
+        "poster": "[url disamarkan]",
+        "banner": "[url disamarkan]",
+        "type": "Movie",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Completed",
+        "genres": [
+          "Drama"
+        ],
+        "available_qualities": []
+      },
+      {
+        "id": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai-sub-indo",
+        "title": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+        "alt_titles": [
+          "The Cold Sato-san is Only Sweet to Me",
+          "塩対応の佐藤さんが俺にだけ甘い",
+          "しおあま",
+          "ShioAma",
+          "The Salty Koharu Has a Soft Spot for Me"
+        ],
+        "poster": "[url disamarkan]",
+        "banner": "[url disamarkan]",
+        "rating": "9.8",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Ongoing",
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "views": 25790,
+        "favorites": 317,
+        "updated_at": "2026-12-08T14:39:55.279Z",
+        "uploaded_ago": "18 jam lalu",
+        "current_episode": 10,
+        "available_qualities": [
+          "720p",
+          "480p"
+        ]
+      },
+      {
+        "id": "chitose-kun-wa-ramune-bin-no-naka-part-2-sub-indo",
+        "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
+        "alt_titles": [
+          "Chitose Is in the Ramune Bottle 2nd Cour",
+          "千歳くんはラムネ瓶のなか 2クール",
+          "Chiramune",
+          "チラムネ",
+          "Chitose Is in the Ramune Bottle Part 2"
+        ],
+        "poster": "[url disamarkan]",
+        "rating": "10.0",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Ongoing",
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "views": 18060,
+        "favorites": 260,
+        "updated_at": "2026-12-08T17:43:29.960Z",
+        "uploaded_ago": "15 jam lalu",
+        "current_episode": 9,
+        "available_qualities": [
+          "720p",
+          "480p"
+        ]
+      },
+      {
+        "id": "chii-fuyo-sub-indo",
+        "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+        "alt_titles": [
+          "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+          "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons",
+          "But Also to Everything, and I Can Unlock the Effect at Any Time of My Will",
+          "But are the Rest Okay?"
+        ],
+        "poster": "[url disamarkan]",
+        "banner": "[url disamarkan]",
+        "rating": "9.8",
+        "type": "TV",
+        "origin": "JP",
+        "category": "anime",
+        "status": "Ongoing",
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Fantasy",
+          "Slice of Life",
+          "Action"
+        ],
+        "views": 58333,
+        "favorites": 930,
+        "updated_at": "2026-12-08T16:44:55.163Z",
+        "uploaded_ago": "16 jam lalu",
+        "current_episode": 10,
+        "available_qualities": [
+          "720p",
+          "480p"
+        ]
+      }
+    ]
+  }
+}
