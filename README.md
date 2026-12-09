@@ -23,6 +23,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `javhdporn/` | javhdporn.net (HTML via browser) | Selesai 2026-12-05 — audit terhalang Cloudflare Managed Challenge dari server; struktur situs terpeta via jalur browser (kategori, taksonomi, search); total katalog & host media belum terbukti |
 | `anilist/` | graphql.anilist.co | Scraper siap 2026-12-09 — metadata anime+manga via GraphQL (resumable, dedupe per id); panen dari server Muse ditolak 403, belum ada data |
 | `musicbrainz/` | musicbrainz.org/ws/2 | Dokumentasi + sampel selesai 2026-12-09 — metadata musik via WS/2 (resumable, dedupe per MBID, jeda 1,1 dtk); terverifikasi live; tanpa panen penuh (keputusan user), 16 file sampel per entitas di `data/samples/` |
+| `bacagratis/` | bacagratis.com (api.bacagratis.com) | Audit + dump berjalan 2026-12-09 — endpoint terpetakan penuh dari bundle frontend (Supabase self-hosted); metadata tuntas (1.353 ebook, 55 blog, 27 kategori, 6.409 rating); unduhan PDF masih berjalan, komentar menyusul |
 
 ## Konvensi
 
