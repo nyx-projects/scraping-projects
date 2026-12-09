@@ -54,7 +54,7 @@ backend produksi yang sama.
 | Katalog anime | `apps.animekita.org/api/v1.1.9` (PHP) | Daftar/search/detail/episode/sumber stream — **publik tanpa auth** |
 | Aset sampul | `assets.animekita.org`, `cdn.myanimelist.net` | Gambar cover |
 | Stream video | `s3.animeverse.id` (MP4 langsung), `pixeldrain.com` (cermin) | Sumber video per episode dari `chapter.php` |
-| API sosial/baru | `api.animeverse.id` | Aset rank frame terverifikasi; jalur lain dirangkai dinamis di kode Dart |
+| API baru | `api.animeverse.id/api/v1` | Katalog/detail/episode/stream dengan sesi terenkripsi anonim — **terverifikasi live 2026-12-09** (lihat ENDPOINTS.md bagian 2); aset rank frame juga di host ini |
 | Voice & LIVE | `voice.animeverse.id` (`/engine/call.html`, `wss://`) + game Family (gaple, ludo, onu, ular tangga, werewolf) | WebRTC untuk voice room/LIVE — permukaan member, tidak diuji |
 | Deep link | `go.animeverse.id/series.php` | Tautan berbagi series (terdaftar di manifest) |
 | Pembayaran | `pay.animekita.org`, `animekita.org/qris.php?code=`, Google Play Billing 8.0.0 | Premium (QRIS, Alfamart, Play Billing terlihat dari aset & manifest) |
@@ -87,7 +87,7 @@ adapter mediasi, bukan integrasi yang terkonfirmasi.
 | `probe_api.py`, `probe_api2.py`, `probe_fragments.py` | Skrip probe live (katalog, versi API, fragmen path) |
 | `animelovers_scraper.py` | Scraper katalog resumable (dedupe per slug/episode, jeda 1,1 dtk, berhenti bila 429) |
 | `data/raw/` | Respons mentah probe, `manifest_parsed.txt` (hasil parse AndroidManifest), `firebase_config.json`, dokumen API sniffing pihak ketiga |
-| `data/samples/` | Sampel JSON ringkas per endpoint (10 berkas) |
+| `data/samples/` | Sampel JSON ringkas per endpoint (10 berkas API lama + 10 berkas `api_v1_*` API baru, tautan stream disamarkan) |
 | `data/catalog.jsonl` | **4.818 judul** katalog (satu baris per judul) — hasil fase katalog scraper |
 | `data/series_details.jsonl` | Detail series hasil run bukti scraper (3 judul) |
 
@@ -98,7 +98,7 @@ adapter mediasi, bukan integrasi yang terkonfirmasi.
 | API katalog `apps.animekita.org/api/v1.1.9` | ✅ Terbuka penuh | 9/9 endpoint hidup (HTTP 200, JSON); total katalog **4.818 judul** dari `anime-list.php`; basis versi `v1.1.8` juga hidup |
 | Detail & episode | ✅ Terbuka | `series.php` memberi metadata + daftar episode; sampel 8 series: 1–52 episode per judul |
 | Sumber stream | ✅ Terbuka | `chapter.php` memberi tautan MP4 langsung `s3.animeverse.id` + cermin Pixeldrain, plus hitungan like/dislike |
-| `api.animeverse.id` | ⚠️ Sebagian | `/assets/rank_frames/manifest.json` 200; jalur lain tidak ditemukan dari luar (dirangkai di kode Dart) |
+| `api.animeverse.id/api/v1` | ✅ Terbuka (sesi anonim) | Handshake X25519+HKDF lalu 11 endpoint katalog/detail/episode terverifikasi live 2026-12-09; katalog 4.815 judul dari `anime-list`; tanpa sesi dibalas 428 |
 | `voice.animeverse.id` | 📄 Tercatat | Engine panggilan + 5 game Family terlihat di APK; permukaan member, tidak diuji |
 | `go.animeverse.id` | ⚠️ Terbatas | Host deep link hidup; skema parameter persisnya tidak terkonfirmasi dari luar |
 | Firebase (Auth/Firestore/chat) | 🚫 Di luar cakupan | Hanya konfigurasi publik yang dicatat; tidak ada akun dibuat, tidak ada data member diakses |

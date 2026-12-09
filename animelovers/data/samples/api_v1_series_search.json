@@ -1,0 +1,146 @@
+{
+ "success": true,
+ "message": "Series retrieved successfully",
+ "data": [
+  {
+   "id": 150506,
+   "url": "naruto-alredy-fixed",
+   "judul": "Naruto Bocil",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1141/142503.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/23291c01f8f24341.png",
+   "updated": 1752129988,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Beberapa saat sebelum Naruto Uzumaki lahir, sesosok iblis raksasa yang dikenal sebagai Rubah Ekor Sembilan menyerang Konohagakure, Desa Daun Tersembunyi, dan menimbulkan kekacauan. Untuk mengakhiri amukan iblis tersebut, pemimpin desa, Hokage Keempat, mengorbankan nyawanya dan menyegel monster mengerikan itu di dalam tubuh Naruto yang baru lahir.\r\n\r\nDi masa kini, Naruto adalah seorang ninja hiperaktif dan keras kepala yang tumbuh besar di Konohagakure. Dijauhi karena iblis di dalam dirinya, Naruto berjuang untuk menemukan tempatnya di desa. Satu-satunya hasratnya yang membara adalah menjadi Hokage dan diakui oleh penduduk desa yang membencinya. Namun, meskipun tujuannya membawanya pada ikatan yang tak terpisahkan dengan teman-teman seumur hidupnya, hal itu juga menempatkannya di antara banyak musuh bebuyutan.",
+   "score": "8.01",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Oct 3, 2002",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "color": "",
+   "total_episode": 220,
+   "episodes": null
+  },
+  {
+   "id": 150512,
+   "url": "naruto-shippuuden-all-fixed",
+   "judul": "Naruto: Shippuuden",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1565/111305.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/1a76896f5be71226.png",
+   "updated": 1753148423,
+   "batch": 0,
+   "studio": "Pierrot",
+   "sinopsis": "Sudah dua setengah tahun sejak Naruto Uzumaki meninggalkan Konohagakure, Desa Daun Tersembunyi, untuk latihan intensif menyusul berbagai peristiwa yang memicu hasratnya untuk menjadi lebih kuat. Kini, Akatsuki, organisasi misterius ninja pemberontak elit, semakin dekat dengan rencana besar mereka yang mungkin mengancam keselamatan seluruh dunia shinobi.\r\n\r\nMeskipun Naruto sudah dewasa dan berbagai peristiwa mengerikan membayangi, kepribadiannya tak banyak berubah—masih riuh dan kekanak-kanakan—meskipun kini ia jauh lebih percaya diri dan memiliki tekad yang lebih besar untuk melindungi teman-teman dan rumahnya. Apa pun yang terjadi, Naruto akan terus berjuang demi apa yang penting baginya, bahkan dengan mengorbankan tubuhnya sendiri, dalam kelanjutan kisah tentang seorang anak laki-laki yang ingin menjadi Hokage.",
+   "score": "8.28",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "Feb 15, 2007",
+   "genre": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 20,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 30011,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 2472,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 4437,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 6325,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 8246,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 10075,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 10589,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 13667,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 16870,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 4134,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 12979,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 19511,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 21579,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 87232,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 97938,
+     "relationType": "SEQUEL"
+    },
+    {
+     "id": 10686,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 115105,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 87230,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 70549,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 155348,
+     "relationType": "SUMMARY"
+    }
+   ],
+   "color": "",
+   "total_episode": 489,
+   "episodes": null
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "page_size": 5,
+  "total_pages": 2,
+  "total_items": 8
+ },
+ "timestamp": 1796807469,
+ "_note": "dipotong 2 item untuk sampel"
+}

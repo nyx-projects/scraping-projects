@@ -1,0 +1,32 @@
+{
+ "success": true,
+ "message": "Updated series retrieved successfully",
+ "data": [
+  {
+   "id": 154207,
+   "url": "sora-akai-kawa-hotori-sub-indo",
+   "judul": "Sora wa Akai Kawa no Hotori",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1158/158138l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/db44adade4a7dcd4.png",
+   "last_ch": "Ep 23",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154288,
+   "url": "shiotaiou-satou-amai-sub-indo",
+   "judul": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+   "cover": "https://i0.wp.com/s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/11/ff722b49b054ca9a.jpg",
+   "last_ch": "Ep 10",
+   "last_up": "Baru di Upload"
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "page_size": 5,
+  "total_pages": 58,
+  "total_items": 286
+ },
+ "timestamp": 1796807462,
+ "_note": "dipotong 2 item untuk sampel"
+}

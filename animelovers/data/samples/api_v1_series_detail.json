@@ -1,0 +1,102 @@
+{
+ "success": true,
+ "message": "Series retrieved successfully",
+ "data": {
+  "id": 153308,
+  "url": "black-clover",
+  "judul": "Black Clover",
+  "cover": "https://i0.wp.com/myanimelist.net/images/anime/2/88336l.jpg",
+  "image_loading": "https://assets.animekita.org/loading/2026/05/547a79cd0ef90fac.png",
+  "updated": 1775374262,
+  "batch": 0,
+  "studio": "Studio Pierrot",
+  "sinopsis": "Asta dan Yuno ditinggalkan di gereja yang sama pada hari yang sama. Dibesarkan bersama sejak kecil, mereka mengenal \"Raja Penyihir\"—gelar yang diberikan kepada penyihir terkuat di kerajaan—dan berjanji untuk bersaing memperebutkan posisi Raja Penyihir berikutnya. Namun, seiring bertambahnya usia, perbedaan mencolok di antara mereka menjadi jelas. Sementara Yuno mampu menggunakan sihir dengan kekuatan dan kendali yang luar biasa, Asta sama sekali tidak dapat menggunakan sihir dan mati-matian mencoba membangkitkan kekuatannya dengan berlatih fisik.\r\n\r\nKetika mereka mencapai usia 15 tahun, Yuno dianugerahi Grimoire yang spektakuler dengan lambang daun semanggi berdaun empat, sementara Asta tidak menerima apa pun. Namun, tak lama kemudian, Yuno diserang oleh seseorang bernama Lebuty, yang tujuan utamanya adalah untuk mendapatkan Grimoire Yuno. Asta mencoba melawan Lebuty, tetapi ia kalah. Meskipun tanpa harapan dan di ambang kekalahan, ia menemukan kekuatan untuk melanjutkan ketika mendengar suara Yuno. Melepaskan emosi terdalamnya dalam amarah, Asta menerima Grimoire berdaun lima, sebuah \"Black Clover\" yang memberinya kekuatan yang cukup untuk mengalahkan Lebuty. Beberapa hari kemudian, kedua sahabat itu pergi ke dunia luar, sama-sama mengejar tujuan yang sama—untuk menjadi Raja Penyihir!",
+  "score": "8.14",
+  "type": "TV",
+  "status": "Completed",
+  "rilis": "03 Oktober 2017",
+  "genre": [
+   "Action",
+   "Fantasy"
+  ],
+  "relations": [
+   {
+    "id": 86123,
+    "relationType": "ADAPTATION"
+   },
+   {
+    "id": 110318,
+    "relationType": "SPIN_OFF"
+   },
+   {
+    "id": 106223,
+    "relationType": "OTHER"
+   },
+   {
+    "id": 87528,
+    "relationType": "ALTERNATIVE"
+   },
+   {
+    "id": 155017,
+    "relationType": "OTHER"
+   },
+   {
+    "id": 131680,
+    "relationType": "SIDE_STORY"
+   },
+   {
+    "id": 100088,
+    "relationType": "ADAPTATION"
+   },
+   {
+    "id": 195604,
+    "relationType": "SEQUEL"
+   }
+  ],
+  "color": "#d6c96b",
+  "total_episode": 170,
+  "episodes": [
+   {
+    "id": 148630,
+    "series_id": 153308,
+    "episode": "1",
+    "indexEps": 1,
+    "url": "al-153308-1",
+    "time": 1775356614,
+    "time_update": "1775546650",
+    "thumbnail": "https://assets.animekita.org/thumbnails/2026/04/07/941fc4b0-853d-4c6b-97d1-0e2517a9a956.jpg",
+    "title": null,
+    "views": 25009
+   },
+   {
+    "id": 148631,
+    "series_id": 153308,
+    "episode": "2",
+    "indexEps": 2,
+    "url": "al-153308-2",
+    "time": 1775356614,
+    "time_update": "1775546650",
+    "thumbnail": "https://assets.animekita.org/thumbnails/2026/04/07/22f3d557-0bae-47ad-b4ff-33e9279bca2b.jpg",
+    "title": null,
+    "views": 18656
+   }
+  ],
+  "related": [
+   {
+    "id": 154261,
+    "url": "blk-clver-s2-sub-indo",
+    "judul": "Black Clover Season 2",
+    "cover": "https://i0.wp.com/i.pinimg.com/1200x/ec/d8/5e/ecd85e172eb192765051a777efd7f3a1.jpg",
+    "type": "TV",
+    "status": "Ongoing",
+    "rilis": "03 Oktober 2026",
+    "score": "8.78",
+    "relation": "SEQUEL",
+    "step": 1,
+    "color": "#f1a143"
+   }
+  ]
+ },
+ "timestamp": 1796807479,
+ "_note": "episodes dipotong 2 dari 170"
+}

@@ -1,0 +1,116 @@
+{
+ "success": true,
+ "message": "OK",
+ "data": [
+  {
+   "id": 153308,
+   "url": "black-clover",
+   "judul": "Black Clover",
+   "cover": "https://i0.wp.com/myanimelist.net/images/anime/2/88336l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/05/547a79cd0ef90fac.png",
+   "updated": 1775374262,
+   "batch": 0,
+   "studio": "Studio Pierrot",
+   "sinopsis": "Asta dan Yuno ditinggalkan di gereja yang sama pada hari yang sama. Dibesarkan bersama sejak kecil, mereka mengenal \"Raja Penyihir\"—gelar yang diberikan kepada penyihir terkuat di kerajaan—dan berjanji untuk bersaing memperebutkan posisi Raja Penyihir berikutnya. Namun, seiring bertambahnya usia, perbedaan mencolok di antara mereka menjadi jelas. Sementara Yuno mampu menggunakan sihir dengan kekuatan dan kendali yang luar biasa, Asta sama sekali tidak dapat menggunakan sihir dan mati-matian mencoba membangkitkan kekuatannya dengan berlatih fisik.\r\n\r\nKetika mereka mencapai usia 15 tahun, Yuno dianugerahi Grimoire yang spektakuler dengan lambang daun semanggi berdaun empat, sementara Asta tidak menerima apa pun. Namun, tak lama kemudian, Yuno diserang oleh seseorang bernama Lebuty, yang tujuan utamanya adalah untuk mendapatkan Grimoire Yuno. Asta mencoba melawan Lebuty, tetapi ia kalah. Meskipun tanpa harapan dan di ambang kekalahan, ia menemukan kekuatan untuk melanjutkan ketika mendengar suara Yuno. Melepaskan emosi terdalamnya dalam amarah, Asta menerima Grimoire berdaun lima, sebuah \"Black Clover\" yang memberinya kekuatan yang cukup untuk mengalahkan Lebuty. Beberapa hari kemudian, kedua sahabat itu pergi ke dunia luar, sama-sama mengejar tujuan yang sama—untuk menjadi Raja Penyihir!",
+   "score": "8.14",
+   "type": "TV",
+   "status": "Completed",
+   "rilis": "03 Oktober 2017",
+   "genre": [
+    "Action",
+    "Fantasy"
+   ],
+   "relations": [
+    {
+     "id": 86123,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 110318,
+     "relationType": "SPIN_OFF"
+    },
+    {
+     "id": 106223,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 87528,
+     "relationType": "ALTERNATIVE"
+    },
+    {
+     "id": 155017,
+     "relationType": "OTHER"
+    },
+    {
+     "id": 131680,
+     "relationType": "SIDE_STORY"
+    },
+    {
+     "id": 100088,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 195604,
+     "relationType": "SEQUEL"
+    }
+   ],
+   "color": "",
+   "total_episode": 170,
+   "episodes": null,
+   "rank": 1,
+   "watchers": 61630,
+   "watchers_today": 4419,
+   "views": 73502,
+   "views_today": 5106
+  },
+  {
+   "id": 154254,
+   "url": "tokyo-revs-sanhen-sub-indo",
+   "judul": "Tokyo Revengers: Santen Sensou-hen",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1321/159720.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/10/dfcea2788f3380bc.png",
+   "updated": 1796408824,
+   "batch": 0,
+   "studio": "LIDENFILMS",
+   "sinopsis": "Sekuel Tokyo Revengers: Tenjiku-hen.",
+   "score": "7.7",
+   "type": "TV",
+   "status": "Ongoing",
+   "rilis": "03 Oktober 2026",
+   "genre": [
+    "Action",
+    "Drama"
+   ],
+   "titleSynonyms": [
+    "Tokyo Revengers Season 4",
+    "Tokyo Revengers S4",
+    "Tokrev Season 4",
+    "Tokyo Revengers Santen"
+   ],
+   "relations": [
+    {
+     "id": 163329,
+     "relationType": "PREQUEL"
+    },
+    {
+     "id": 102988,
+     "relationType": "ADAPTATION"
+    },
+    {
+     "id": 178084,
+     "relationType": "SPIN_OFF"
+    }
+   ],
+   "color": "",
+   "total_episode": 10,
+   "episodes": null,
+   "rank": 2,
+   "watchers": 43418,
+   "watchers_today": 1536,
+   "views": 54029,
+   "views_today": 1805
+  }
+ ],
+ "timestamp": 1796807461,
+ "_note": "dipotong 2 item untuk sampel"
+}

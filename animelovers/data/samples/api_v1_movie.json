@@ -1,0 +1,32 @@
+{
+ "success": true,
+ "message": "Updated series retrieved successfully",
+ "data": [
+  {
+   "id": 151443,
+   "url": "high-speed-movie-free-starting-days",
+   "judul": "High Speed! Movie: Free! Starting Days",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/8/76967l.jpg",
+   "image_loading": "N/A",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  },
+  {
+   "id": 154224,
+   "url": "kizumonogatari-i",
+   "judul": "Kizumonogatari I",
+   "cover": "https://i0.wp.com/cdn.myanimelist.net/images/anime/1783/112810l.jpg",
+   "image_loading": "https://assets.animekita.org/loading/2026/09/ac62adfb17c7eab9.png",
+   "last_ch": "Full Movie",
+   "last_up": "Baru di Upload"
+  }
+ ],
+ "meta": {
+  "page": 1,
+  "page_size": 5,
+  "total_pages": 125,
+  "total_items": 622
+ },
+ "timestamp": 1796807463,
+ "_note": "dipotong 2 item untuk sampel"
+}
