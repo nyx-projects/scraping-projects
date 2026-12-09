@@ -26,6 +26,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `bacagratis/` | bacagratis.com (api.bacagratis.com) | Audit + dump berjalan 2026-12-09 — endpoint terpetakan penuh dari bundle frontend (Supabase self-hosted); metadata tuntas (1.353 ebook, 55 blog, 27 kategori, 6.409 rating); unduhan PDF masih berjalan, komentar menyusul |
 | `animelovers/` | com.aniverseid.animelovers (apps.animekita.org) | Audit selesai, panen berjalan 2026-12-09 — APK Flutter dibedah, 11 endpoint katalog PHP publik terverifikasi; katalog 4.818 judul tuntas; detail series sedang dipanen (menyusul saat selesai) |
 | `wibuku/` | panel.wibuku.app + play.google.com (wibuku.app.wibuku) | Audit APK 2026-12-09 — 108 endpoint unik terpetakan dari kode 1.4.9, base URL terverifikasi live, katalog terkunci autentikasi device_hash; scraper metadata listing Play |
+| `otakudesu/` | otakudesu.digital | Dokumentasi + sampel selesai 2026-12-09 — katalog 3.374 judul terverifikasi dua jalur (sitemap + /all 141 halaman), tanpa API JSON publik; scraper metadata kartu katalog resumable, 12 sampel; tanpa panen penuh (keputusan user) |
 
 ## Konvensi
 
