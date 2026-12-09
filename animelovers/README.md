@@ -87,7 +87,7 @@ adapter mediasi, bukan integrasi yang terkonfirmasi.
 | `probe_api.py`, `probe_api2.py`, `probe_fragments.py` | Skrip probe live (katalog, versi API, fragmen path) |
 | `animelovers_scraper.py` | Scraper katalog resumable (dedupe per slug/episode, jeda 1,1 dtk, berhenti bila 429) |
 | `data/raw/` | Respons mentah probe, `manifest_parsed.txt` (hasil parse AndroidManifest), `firebase_config.json`, dokumen API sniffing pihak ketiga |
-| `data/samples/` | Sampel JSON ringkas per endpoint (10 berkas API lama + 10 berkas `api_v1_*` API baru, tautan stream disamarkan) |
+| `data/samples/` | Sampel JSON per endpoint (10 berkas API lama + 10 berkas `api_v1_*` API baru; berkas `api_v1_*` disimpan apa adanya tanpa potongan dan tanpa penyamaran, diambil ulang utuh 2026-12-09) |
 | `data/catalog.jsonl` | **4.818 judul** katalog (satu baris per judul) — hasil fase katalog scraper |
 | `data/series_details.jsonl` | Detail series hasil run bukti scraper (3 judul) |
 

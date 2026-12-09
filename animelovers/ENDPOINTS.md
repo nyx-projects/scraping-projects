@@ -85,7 +85,7 @@ live dari proyek ini pada 2026-12-09** ✅ dengan limit kecil
 | `GET /series` | `search, genre, type, status, studio, sort, page, limit` | 200 untuk semua filter yang diuji (`search=naruto`, `genre=Action`, `type=Movie`, `status=Ongoing`, `studio=MAPPA`, `sort=asc`); array series + `meta` | `data/samples/api_v1_series_search.json` |
 | `GET /anime-list` | — | 200, seluruh katalog dalam satu respons: **4.815 judul** (`id, url, judul, cover`) saat probe — selisih 3 dari 4.818 di API lama, katalog berubah antarwaktu | `data/samples/api_v1_anime_list.json` |
 | `GET /series/{id atau slug}` | — | 200, detail series (`… genre[], total_episode, episodes[], related[]`); sampel uji 170 episode | `data/samples/api_v1_series_detail.json` |
-| `GET /episodes` | `series_id` | 200, array episode (`id, series_id, episode, url, reso, reso_label, stream[], thumbnail, title, time`); `stream[]` per resolusi berisi `video_data[]` (`provide, reso, data, size`) — nilai tautan disamarkan di sampel | `data/samples/api_v1_episodes.json` |
+| `GET /episodes` | `series_id` | 200, array episode (`id, series_id, episode, url, reso, reso_label, stream[], thumbnail, title, time`); `stream[]` per resolusi berisi `video_data[]` (`provide, reso, data, size`) — nilai tautan tersimpan apa adanya di sampel | `data/samples/api_v1_episodes.json` |
 | `GET /episodes/lookup` | `url=<kode episode>` | 200, metadata satu episode tanpa `stream` (`episode, id, series, series_id, thumbnail, title, url`) | `data/samples/api_v1_episodes_lookup.json` |
 
 ### Batasan terverifikasi
@@ -104,8 +104,11 @@ live dari proyek ini pada 2026-12-09** ✅ dengan limit kecil
   mengekspos daftar genre); perbedaan ini dicatat apa adanya —
   kemungkinan daftar genre aplikasi lebih baru daripada taksonomi
   API lama.
-- Sampel `api_v1_*.json` dipotong (2 item per daftar) dan nilai
-  tautan stream disamarkan; tidak ada video diunduh.
+- Sampel `api_v1_*.json` disimpan apa adanya sesuai aturan sampel
+  baru: diambil ulang utuh pada 2026-12-09 (daftar satu halaman
+  penuh `limit=100`; katalog, detail series, dan episode lengkap;
+  nilai tautan stream apa adanya tanpa penyamaran); tidak ada
+  video diunduh.
 
 ## 3. Terverifikasi live — host pendukung
 
