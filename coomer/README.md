@@ -42,11 +42,12 @@ metadata ringkas dengan tautan disamarkan).
   `file`/`attachments`/`previews`/`videos` lengkap. Riwayat:
   versi sebelumnya pada hari yang sama dibatasi hingga 25 item
   per daftar dengan nilai konten disamarkan.
-- Pengecualian ukuran: `data/samples/creators.json` hasil ambil
-  ulang berisi seluruh katalog 220.004 kreator (39,6 MB) sehingga
-  tidak bisa di-push lewat konektor GitHub; salinan utuhnya
-  tersimpan lokal di workspace proyek dan berkas di repo ini
-  masih versi ringkasnya sampai ada jalur rilis untuknya.
+- Pengecualian ukuran: hasil ambil ulang `creators` berisi
+  seluruh katalog 220.004 kreator (39,6 MB) sehingga tidak bisa
+  satu berkas di git. Di repo ini `data/samples/creators.json`
+  menjadi berkas indeks dan isinya dipecah ke 56 berkas
+  `creators_partNN.json` di folder yang sama; berkas tunggal
+  utuhnya (39,6 MB) ada sebagai aset Release `coomer-data`.
 - Belum ada panen. Cakupan panen metadata diputuskan Akwila setelah audit.
 
 ## Skrip
