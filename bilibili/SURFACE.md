@@ -128,7 +128,9 @@ Ditanya user setelah audit utama; dibuktikan `probe_playurl.py`:
 
 - `GET /x/player/playurl?bvid=&cid=&fnval=80&qn=80` **tanpa tanda tangan**
   → code=0. DASH: 4 trek video + 3 trek audio (sample:
-  `data/samples/playurl_dash.json`, parameter bertanda tangan CDN dibuang).
+  `data/samples/playurl_dash.json`; sampel diambil ulang utuh 2026-12-09
+  sesuai aturan sampel baru, URL media lengkap dengan parameter bertanda
+  tangan CDN apa adanya).
 - Byte media **benar-benar mengalir** dari CDN bilivideo: Range request ke
   baseUrl video & audio → HTTP 206, `video/mp4`, header `ftypiso5` valid.
 - Varian `fnval=0` (durl, MP4 satu berkas) juga code=0 dan byte-nya
