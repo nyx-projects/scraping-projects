@@ -1,0 +1,11 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/ynna.sertion/tags",
+  "status": 200,
+  "seconds": 1.67,
+  "note": "metadata/struktur saja",
+  "sample": {
+    "count": 0,
+    "items": []
+  }
+}

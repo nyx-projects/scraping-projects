@@ -1,0 +1,10 @@
+{
+  "method": "GET",
+  "path": "/api/v1/account",
+  "status": 401,
+  "seconds": 1.39,
+  "note": "tanpa login, penetapan batas",
+  "sample": {
+    "body_head": "{\"error\":\"Not Authorized\"}"
+  }
+}

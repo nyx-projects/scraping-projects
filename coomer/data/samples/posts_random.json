@@ -1,0 +1,14 @@
+{
+  "method": "GET",
+  "path": "/api/v1/posts/random",
+  "status": 200,
+  "seconds": 1.1,
+  "note": "struktur saja",
+  "sample": {
+    "fields": [
+      "artist_id",
+      "post_id",
+      "service"
+    ]
+  }
+}

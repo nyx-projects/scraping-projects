@@ -1,0 +1,28 @@
+{
+  "method": "GET",
+  "path": "/api/v1/posts/tags",
+  "status": 200,
+  "seconds": 0.42,
+  "note": "3 tag pertama",
+  "sample": {
+    "count": 2000,
+    "fields": [
+      "post_count",
+      "tag"
+    ],
+    "items": [
+      {
+        "tag": "advertising</p>",
+        "post_count": 8495187
+      },
+      {
+        "tag": "advertising",
+        "post_count": 7507469
+      },
+      {
+        "tag": "#",
+        "post_count": 3712474
+      }
+    ]
+  }
+}

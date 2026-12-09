@@ -1,0 +1,15 @@
+{
+  "method": "GET",
+  "path": "/api/v1/shares",
+  "status": 200,
+  "seconds": 0.9,
+  "note": "struktur saja",
+  "sample": {
+    "fields": [
+      "shares",
+      "total"
+    ],
+    "shares_count": 0,
+    "total": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "method": "GET",
+  "path": "/api/v1/creators.txt",
+  "status": 404,
+  "seconds": 1.03,
+  "note": "jalur hitung katalog kedua",
+  "sample": {
+    "total": null
+  }
+}

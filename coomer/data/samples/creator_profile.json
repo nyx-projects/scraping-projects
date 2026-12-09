@@ -1,0 +1,27 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/ynna.sertion/profile",
+  "status": 200,
+  "seconds": 0.96,
+  "note": "metadata/struktur saja",
+  "sample": {
+    "fields": [
+      "chat_count",
+      "dm_count",
+      "id",
+      "indexed",
+      "name",
+      "post_count",
+      "public_id",
+      "relation_id",
+      "service",
+      "share_count",
+      "updated"
+    ],
+    "relation_id": null,
+    "post_count": 1,
+    "dm_count": 0,
+    "share_count": 0,
+    "chat_count": 0
+  }
+}

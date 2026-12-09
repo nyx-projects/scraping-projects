@@ -1,0 +1,11 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/ynna.sertion/announcements",
+  "status": 200,
+  "seconds": 1.3,
+  "note": "metadata/struktur saja",
+  "sample": {
+    "count": 0,
+    "items": []
+  }
+}

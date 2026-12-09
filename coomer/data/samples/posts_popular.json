@@ -1,0 +1,83 @@
+{
+  "method": "GET",
+  "path": "/api/v1/posts/popular?period=day",
+  "status": 200,
+  "seconds": 0.41,
+  "note": "struktur post saja, tanpa judul/konten/tautan media",
+  "sample": {
+    "count": null,
+    "true_count": null,
+    "posts_in_page": 50,
+    "items": [
+      {
+        "fields": [
+          "attachments",
+          "fav_count",
+          "file",
+          "id",
+          "published",
+          "service",
+          "substring",
+          "title",
+          "user"
+        ],
+        "id": "789637608324997120",
+        "service": "fansly",
+        "user": "372646709618028544",
+        "published": "2025-06-12T20:03:56",
+        "added": null,
+        "edited": null,
+        "attachments_count": 12,
+        "has_file": false,
+        "title_present": false,
+        "content_present": false
+      },
+      {
+        "fields": [
+          "attachments",
+          "fav_count",
+          "file",
+          "id",
+          "published",
+          "service",
+          "substring",
+          "title",
+          "user"
+        ],
+        "id": "549760324002131969",
+        "service": "fansly",
+        "user": "286340450791464960",
+        "published": "2023-08-20T21:37:14",
+        "added": null,
+        "edited": null,
+        "attachments_count": 2,
+        "has_file": false,
+        "title_present": false,
+        "content_present": false
+      },
+      {
+        "fields": [
+          "attachments",
+          "fav_count",
+          "file",
+          "id",
+          "published",
+          "service",
+          "substring",
+          "title",
+          "user"
+        ],
+        "id": "509111970",
+        "service": "onlyfans",
+        "user": "panickedpixie",
+        "published": "2023-02-03T21:30:10",
+        "added": null,
+        "edited": null,
+        "attachments_count": 1,
+        "has_file": true,
+        "title_present": true,
+        "content_present": false
+      }
+    ]
+  }
+}

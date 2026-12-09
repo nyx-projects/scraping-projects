@@ -1,0 +1,13 @@
+{
+  "method": "GET",
+  "path": "/api/v1/artists/random",
+  "status": 200,
+  "seconds": 1.42,
+  "note": "",
+  "sample": {
+    "fields": [
+      "artist_id",
+      "service"
+    ]
+  }
+}

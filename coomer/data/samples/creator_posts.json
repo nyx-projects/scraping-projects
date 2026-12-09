@@ -1,0 +1,34 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/ynna.sertion/posts",
+  "status": 200,
+  "seconds": 1.7,
+  "note": "metadata/struktur saja",
+  "sample": {
+    "count": 1,
+    "items": [
+      {
+        "fields": [
+          "attachments",
+          "file",
+          "id",
+          "published",
+          "service",
+          "substring",
+          "title",
+          "user"
+        ],
+        "id": "935983325",
+        "service": "onlyfans",
+        "user": "ynna.sertion",
+        "published": "2024-02-15T04:44:32",
+        "added": null,
+        "edited": null,
+        "attachments_count": 0,
+        "has_file": true,
+        "title_present": false,
+        "content_present": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "method": "GET",
+  "path": "/api/v1/posts",
+  "status": 200,
+  "seconds": 1.15,
+  "note": "struktur post saja, tanpa judul/konten/tautan media",
+  "sample": {
+    "count": 50000,
+    "true_count": 106720558,
+    "posts_in_page": 50,
+    "items": [
+      {
+        "fields": [
+          "attachments",
+          "file",
+          "id",
+          "published",
+          "service",
+          "substring",
+          "title",
+          "user"
+        ],
+        "id": "811018011556196352",
+        "service": "fansly",
+        "user": "800702847065796609",
+        "published": "2025-08-10T20:02:01",
+        "added": null,
+        "edited": null,
+        "attachments_count": 1,
+        "has_file": false,
+        "title_present": false,
+        "content_present": false
+      },
+      {
+        "fields": [
+          "attachments",
+          "file",
+          "id",
+          "published",
+          "service",
+          "substring",
+          "title",
+          "user"
+        ],
+        "id": "2037748208",
+        "service": "onlyfans",
+        "user": "hotcurvyjasmine",
+        "published": "2025-10-20T01:10:29",
+        "added": null,
+        "edited": null,
+        "attachments_count": 0,
+        "has_file": true,
+        "title_present": true,
+        "content_present": false
+      },
+      {
+        "fields": [
+          "attachments",
+          "file",
+          "id",
+          "published",
+          "service",
+          "substring",
+          "title",
+          "user"
+        ],
+        "id": "1768521836",
+        "service": "onlyfans",
+        "user": "tabycatxoxo",
+        "published": "2025-06-09T18:16:55",
+        "added": null,
+        "edited": null,
+        "attachments_count": 1,
+        "has_file": true,
+        "title_present": true,
+        "content_present": false
+      }
+    ]
+  }
+}
