@@ -1,0 +1,49 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/ynna.sertion/post/935983325",
+  "status": 200,
+  "seconds": 1.72,
+  "note": "struktur/hitungan saja; tanpa media, tautan file, teks konten/komentar, username",
+  "sample": {
+    "fields": [
+      "attachments",
+      "post",
+      "previews",
+      "props",
+      "videos"
+    ],
+    "post_fields": [
+      "added",
+      "attachments",
+      "captions",
+      "content",
+      "edited",
+      "embed",
+      "file",
+      "id",
+      "incomplete_rewards",
+      "next",
+      "poll",
+      "prev",
+      "published",
+      "service",
+      "shared_file",
+      "tags",
+      "title",
+      "user"
+    ],
+    "attachments_count": 0,
+    "previews_count": 1,
+    "previews_item_fields": [
+      "name",
+      "path",
+      "server",
+      "type"
+    ],
+    "videos_count": 0,
+    "props_fields": [
+      "flagged",
+      "revisions"
+    ]
+  }
+}

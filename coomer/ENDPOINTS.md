@@ -47,6 +47,12 @@ pada 9 Desember 2026; 🔍 = ditemukan di kode/spesifikasi, belum diuji;
 | GET | `/api/v1/{service}/user/{creator_id}/links` | — | array akun tertaut | `creator_links.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/tags` | — | array | `creator_tags.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/recommended` | — | array (hanya di frontend, tidak di spesifikasi) | `creator_recommended.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}` | — | `{post, attachments, previews, videos, props}` (struktur/hitungan saja di sampel) | `post_detail.json` |
+| GET | `/api/v1/{service}/post/{post_id}` | — | `{service, artist_id, post_id}` (lookup kreator pemilik post) | `post_detail_no_creator.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/comments` | — | array komentar (sampel: jumlah saja, 0) | `post_comments.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/shares` | — | `{shares, total}` (sampel total 0) | `creator_shares.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/fancards` | — | array (sampel kosong untuk kreator onlyfans) | `creator_fancards.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/revisions` | — | **404** pada post uji (tidak ada revisi/endpoint tidak menjawab daftar) | `post_revisions.json` |
 | GET | `/api/v1/account` | — | **401** tanpa login (penetapan batas) | `account_unauthorized.json` |
 | GET | `/api/v1/creators.txt` | — | **404** (jalur spesifikasi sudah mati) | `creators_txt.json` |
 
@@ -54,22 +60,16 @@ pada 9 Desember 2026; 🔍 = ditemukan di kode/spesifikasi, belum diuji;
 
 | Metode | Path | Catatan |
 |---|---|---|
-| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}` | detail post; tidak diuji, di luar cakupan metadata katalog |
-| GET | `/api/v1/{service}/post/{post_id}` | varian tanpa creator |
-| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/revisions` | daftar revisi post |
-| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/revision/{revision_id}` | satu revisi |
-| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/comments` | komentar post |
-| GET | `/api/v1/{service}/user/{creator_id}/dms` | DM kreator; konten, tidak diuji |
-| GET | `/api/v1/{service}/user/{creator_id}/shares` | share milik kreator |
-| GET | `/api/v1/{service}/user/{creator_id}/fancards` | khusus fanbox menurut spesifikasi |
-| GET | `/api/v1/share/{share_id}` | satu share |
-| GET | `/api/v1/dms` | daftar DM (`o`, `q`) |
-| GET | `/api/v1/discord/server/{server_id}` | hanya di frontend |
-| GET | `/api/v1/discord/channel/{channel_id}` | `o` offset |
-| GET | `/api/v1/discord/channel/lookup/{discord_server}` | lookup channel |
-| GET | `/api/v1/search_hash/{file_hash}` | lookup file dari hash; tautan file, tidak diuji |
-| GET | `/api/v2/file/{file_hash}` | info file; tidak diuji |
-| GET | `/api/v1/importer/logs/{import_id}` | status impor |
+| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/revision/{revision_id}` | satu revisi; belum teruji — daftar revisi post uji menjawab 404, tidak ada revision_id nyata |
+| GET | `/api/v1/{service}/user/{creator_id}/dms` | DM kreator; konten, sengaja tidak diuji (batas metadata) |
+| GET | `/api/v1/share/{share_id}` | satu share; belum teruji — shares global dan per kreator total 0, tidak ada share_id nyata |
+| GET | `/api/v1/dms` | daftar DM (`o`, `q`); konten, sengaja tidak diuji |
+| GET | `/api/v1/discord/server/{server_id}` | hanya di frontend; belum teruji — tidak ada server_id nyata dari data publik |
+| GET | `/api/v1/discord/channel/{channel_id}` | `o` offset; belum teruji — tidak ada channel_id nyata |
+| GET | `/api/v1/discord/channel/lookup/{discord_server}` | lookup channel; belum teruji — tidak ada nama server nyata |
+| GET | `/api/v1/search_hash/{file_hash}` | lookup file dari hash; tautan file, sengaja tidak diuji |
+| GET | `/api/v2/file/{file_hash}` | info file; sengaja tidak diuji |
+| GET | `/api/v1/importer/logs/{import_id}` | status impor; belum teruji — tidak ada import_id nyata, tidak menebak |
 
 ## Permukaan akun/importer (🔒 dicatat saja, tidak diuji)
 

@@ -1,0 +1,15 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/ynna.sertion/shares",
+  "status": 200,
+  "seconds": 1.12,
+  "note": "struktur/hitungan saja; tanpa media, tautan file, teks konten/komentar, username",
+  "sample": {
+    "fields": [
+      "shares",
+      "total"
+    ],
+    "shares_count": 0,
+    "total": 0
+  }
+}

@@ -21,15 +21,20 @@ ada tautan file/media yang disimpan.
 - Frontend resmi mengirim `Accept: text/css`; tanpa header itu API
   menjawab 403. Scraper memakai header yang sama seperti frontend resmi.
 - Peta endpoint lengkap di [ENDPOINTS.md](ENDPOINTS.md): 60 operasi
-  terpetakan, 14 endpoint publik terverifikasi live 200, `account` 401
-  tanpa login, `creators.txt` 404.
+  terpetakan, 19 endpoint publik terverifikasi live 200 (termasuk
+  detail post, komentar, shares, dan fancards per kreator — struktur/
+  hitungan saja), `account` 401 tanpa login, `creators.txt` dan
+  daftar revisi post uji 404. Yang tetap belum teruji: satu revisi,
+  satu share, Discord, dan log importer (tidak ada id nyata), serta
+  DM/search_hash/info file (sengaja tidak diuji, batas metadata).
 
 ## Batas
 
 - Permukaan akun, favorit, moderator/admin, dan importer hanya dicatat,
   tidak diuji dan tidak dipakai. Importer tidak dijalankan.
 - Sampel di `data/samples/` tersanitasi: struktur field dan metadata
-  katalog saja; judul/konten post dan tautan media tidak disimpan.
+  katalog saja; judul/konten post, isi komentar, dan tautan media
+  tidak disimpan.
 - Belum ada panen. Cakupan panen metadata diputuskan Akwila setelah audit.
 
 ## Skrip

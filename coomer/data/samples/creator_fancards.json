@@ -1,0 +1,10 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/ynna.sertion/fancards",
+  "status": 200,
+  "seconds": 0.85,
+  "note": "struktur/hitungan saja; tanpa media, tautan file, teks konten/komentar, username",
+  "sample": {
+    "count": 0
+  }
+}

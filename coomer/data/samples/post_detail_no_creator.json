@@ -1,0 +1,17 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/post/935983325",
+  "status": 200,
+  "seconds": 0.84,
+  "note": "struktur/hitungan saja; tanpa media, tautan file, teks konten/komentar, username",
+  "sample": {
+    "fields": [
+      "artist_id",
+      "post_id",
+      "service"
+    ],
+    "service": "onlyfans",
+    "artist_id_present": true,
+    "post_id": "935983325"
+  }
+}

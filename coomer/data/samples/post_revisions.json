@@ -1,0 +1,10 @@
+{
+  "method": "GET",
+  "path": "/api/v1/onlyfans/user/ynna.sertion/post/935983325/revisions",
+  "status": 404,
+  "seconds": 1.02,
+  "note": "struktur/hitungan saja; tanpa media, tautan file, teks konten/komentar, username",
+  "sample": {
+    "count": 0
+  }
+}

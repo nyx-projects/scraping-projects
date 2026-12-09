@@ -28,7 +28,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `wibuku/` | panel.wibuku.app + play.google.com (wibuku.app.wibuku) | Audit APK 2026-12-09 — 108 endpoint unik terpetakan dari kode 1.4.9, base URL terverifikasi live, katalog terkunci autentikasi device_hash; scraper metadata listing Play |
 | `otakudesu/` | otakudesu.digital | Dokumentasi + sampel selesai 2026-12-09 — katalog 3.374 judul terverifikasi dua jalur (sitemap + /all 141 halaman), tanpa API JSON publik; scraper metadata kartu katalog resumable, 12 sampel; tanpa panen penuh (keputusan user) |
 | `omnifyanime/` | anime.omnifylabs.sbs | Audit 2026-12-09 — root v1.5.0 memuat 41 entri endpoint anime+komik; API key Akwila terverifikasi live (41/41 entri endpoint tersampel 200, katalog 4.865 judul, limit 80/jendela), sampel data tersanitasi; dokumentasi+sampel saja, tanpa panen penuh |
-| `coomer/` | coomer.st | Audit 2026-12-09 — 60 operasi terpetakan dari bundle frontend + OpenAPI tertanam, 14 endpoint publik terverifikasi live, katalog 220.004 kreator (onlyfans/fansly/candfans); metadata saja tanpa media, dokumentasi+sampel, tanpa panen |
+| `coomer/` | coomer.st | Audit 2026-12-09 — 60 operasi terpetakan dari bundle frontend + OpenAPI tertanam, 19 endpoint publik terverifikasi live, katalog 220.004 kreator (onlyfans/fansly/candfans); metadata saja tanpa media, dokumentasi+sampel, tanpa panen |
 
 ## Konvensi
 
