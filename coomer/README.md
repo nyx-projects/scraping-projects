@@ -2,9 +2,11 @@
 
 Audit permukaan publik coomer.st, 9 Desember 2026, mengikuti standar
 proyek scraping Akwila: hanya permukaan publik tanpa akun/login, tanpa
-melewati autentikasi, tanpa data member, dan **metadata saja** — tidak ada
-media/konten kreator yang diunduh, disimpan, atau ditampilkan, dan tidak
-ada tautan file/media yang disimpan.
+melewati autentikasi, dan tanpa data member. Tidak ada berkas media
+yang diunduh; sampel respons API disimpan apa adanya, termasuk tautan
+file/media di dalamnya (diambil ulang utuh pada 9 Desember 2026
+mengikuti aturan sampel baru — versi sebelumnya hanya menyimpan
+metadata ringkas dengan tautan disamarkan).
 
 ## Identitas target
 
@@ -23,7 +25,7 @@ ada tautan file/media yang disimpan.
 - Peta endpoint lengkap di [ENDPOINTS.md](ENDPOINTS.md): 60 operasi
   terpetakan, 19 endpoint publik terverifikasi live 200 (termasuk
   detail post, komentar, shares, dan fancards per kreator — sampel
-  metadata diperluas hingga 25 item per daftar), `account` 401 tanpa login, `creators.txt` dan
+  respons utuh apa adanya), `account` 401 tanpa login, `creators.txt` dan
   daftar revisi post uji 404. Yang tetap belum teruji: satu revisi,
   satu share, Discord, dan log importer (tidak ada id nyata), serta
   DM/search_hash/info file (sengaja tidak diuji, batas metadata).
@@ -32,12 +34,19 @@ ada tautan file/media yang disimpan.
 
 - Permukaan akun, favorit, moderator/admin, dan importer hanya dicatat,
   tidak diuji dan tidak dipakai. Importer tidak dijalankan.
-- Sampel di `data/samples/` diperluas 9 Desember 2026: hingga 25
-  item per daftar beserta total aslinya, semua field metadata
-  non-konten apa adanya. URL media/path/nama file, judul/teks
-  konten post, isi komentar/pengumuman, dan URL akun tertaut
-  tetap disamarkan; `file`/`attachments`/`previews`/`videos`
-  hanya jumlah + ekstensi/tipe + ukuran bila tersedia.
+- Sampel di `data/samples/` diambil ulang pada 9 Desember 2026
+  mengikuti aturan sampel baru 2026-12-09: respons disimpan utuh
+  apa adanya, tanpa potongan jumlah item dan tanpa penyamaran —
+  URL media/path/nama file, judul/teks konten post, isi
+  komentar/pengumuman, dan URL akun tertaut semuanya tampil, dan
+  `file`/`attachments`/`previews`/`videos` lengkap. Riwayat:
+  versi sebelumnya pada hari yang sama dibatasi hingga 25 item
+  per daftar dengan nilai konten disamarkan.
+- Pengecualian ukuran: `data/samples/creators.json` hasil ambil
+  ulang berisi seluruh katalog 220.004 kreator (39,6 MB) sehingga
+  tidak bisa di-push lewat konektor GitHub; salinan utuhnya
+  tersimpan lokal di workspace proyek dan berkas di repo ini
+  masih versi ringkasnya sampai ada jalur rilis untuknya.
 - Belum ada panen. Cakupan panen metadata diputuskan Akwila setelah audit.
 
 ## Skrip

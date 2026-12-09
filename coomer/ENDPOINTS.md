@@ -19,14 +19,16 @@ pada 9 Desember 2026; 🔍 = ditemukan di kode/spesifikasi, belum diuji;
   (dari bundle frontend dan katalog live).
 - `robots.txt`: `User-agent: *`, `Allow: /`. Tidak ada sitemap
   (`/sitemap.xml` menjawab halaman SPA yang sama dengan `/`).
-- Batas proyek ini: metadata saja. Sampel diperluas 9 Desember 2026:
-  hingga 25 item per daftar dengan total aslinya, semua field
-  non-konten ditampilkan apa adanya (id, service, nama kreator,
-  tanggal, hitungan). Yang tetap disamarkan/tidak disimpan: URL
-  media, path/nama file, judul/teks konten post, embed, isi
-  DM/komentar/pengumuman, username komentator, dan URL akun
-  tertaut. Field `file`/`attachments`/`previews`/`videos` hanya
-  diringkas sebagai jumlah + ekstensi/tipe + ukuran bila tersedia.
+- Sampel disimpan apa adanya sesuai aturan sampel baru
+  2026-12-09: seluruh 22 sampel diambil ulang pada 9 Desember 2026
+  dan kini memuat respons utuh tanpa disamarkan dan tanpa potongan
+  jumlah item — termasuk URL media, path/nama file, judul/teks
+  konten post, embed, isi komentar/pengumuman, username komentator,
+  URL akun tertaut, dan field `file`/`attachments`/`previews`/
+  `videos` lengkap. Riwayat: versi sampel sebelumnya pada hari
+  yang sama dibatasi hingga 25 item per daftar dan nilai-nilai
+  konten di atas disamarkan. Tidak ada berkas media yang diunduh;
+  yang disimpan hanya respons API-nya.
 - Katalog kreator terverifikasi live lewat `GET /api/v1/creators`:
   **220.004 kreator** (onlyfans 210.758, fansly 9.190, candfans 56),
   respons ±26,8 MB. Jalur kedua dari spesifikasi, `GET /api/v1/creators.txt`,
@@ -47,14 +49,14 @@ pada 9 Desember 2026; 🔍 = ditemukan di kode/spesifikasi, belum diuji;
 | GET | `/api/v1/app_version` | — | hash commit (teks) | `app_version.json` |
 | GET | `/api/v1/shares` | `o` | `{shares, total}` | `shares.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/profile` | — | `id, name, service, public_id, relation_id, indexed, updated, post_count, dm_count, share_count, chat_count` | `creator_profile.json` |
-| GET | `/api/v1/{service}/user/{creator_id}/posts` | `o`, `q`, `tag` | array post (sampel metadata 25 item) | `creator_posts.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/posts` | `o`, `q`, `tag` | array post (sampel respons utuh satu halaman) | `creator_posts.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/announcements` | — | array | `creator_announcements.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/links` | — | array akun tertaut | `creator_links.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/tags` | — | array | `creator_tags.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/recommended` | — | array (hanya di frontend, tidak di spesifikasi) | `creator_recommended.json` |
-| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}` | — | `{post, attachments, previews, videos, props}` (sampel metadata; file hanya jumlah+ekstensi/tipe+ukuran) | `post_detail.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}` | — | `{post, attachments, previews, videos, props}` (sampel respons utuh apa adanya) | `post_detail.json` |
 | GET | `/api/v1/{service}/post/{post_id}` | — | `{service, artist_id, post_id}` (lookup kreator pemilik post) | `post_detail_no_creator.json` |
-| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/comments` | — | array komentar (sampel: jumlah saja, 0) | `post_comments.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/comments` | — | array komentar (sampel respons utuh; saat pengambilan ulang tetap 0 komentar) | `post_comments.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/shares` | — | `{shares, total}` (sampel total 0) | `creator_shares.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/fancards` | — | array (sampel kosong untuk kreator onlyfans) | `creator_fancards.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/revisions` | — | **404** pada post uji (tidak ada revisi/endpoint tidak menjawab daftar) | `post_revisions.json` |

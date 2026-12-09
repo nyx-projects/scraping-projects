@@ -2,11 +2,11 @@
   "method": "GET",
   "path": "/api/v1/posts/random",
   "status": 200,
-  "seconds": 0.78,
-  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
+  "seconds": 1.04,
+  "note": "diambil ulang 9 Desember 2026: respons disimpan apa adanya (utuh, tanpa disamarkan, tanpa potongan) sesuai aturan sampel baru 2026-12-09",
   "sample": {
     "service": "onlyfans",
-    "artist_id": "yournurseabbie",
-    "post_id": "748869616"
+    "artist_id": "babybeebub",
+    "post_id": "240504258"
   }
 }
