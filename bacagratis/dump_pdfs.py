@@ -49,13 +49,32 @@ def main():
         if prev and prev.get("status") == 200 and os.path.exists(dest) and os.path.getsize(dest) == prev.get("size"):
             skip += 1; continue
         req = urllib.request.Request(f"{API}?id={eid}", headers=HEADERS)
-        try:
-            with urllib.request.urlopen(req, timeout=300) as r:
-                raw = r.read(); st = r.status; ct = r.headers.get("Content-Type")
-        except urllib.error.HTTPError as e:
-            if e.code == 429:
-                print("RATE LIMITED (429) — BERHENTI.", flush=True); man.close(); sys.exit(2)
-            raw = e.read(); st = e.code; ct = e.headers.get("Content-Type") if e.headers else None
+        raw = st = ct = None
+        for attempt in range(1, 6):
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r:
+                    raw = r.read(); st = r.status; ct = r.headers.get("Content-Type")
+                break
+            except urllib.error.HTTPError as e:
+                if e.code == 429:
+                    print("RATE LIMITED (429) — BERHENTI.", flush=True); man.close(); sys.exit(2)
+                raw = e.read(); st = e.code; ct = e.headers.get("Content-Type") if e.headers else None
+                break
+            except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+                # Endpoint proxy-pdf sering menutup koneksi tiba-tiba
+                # (RemoteDisconnected); ini BUKAN rate-limit — coba lagi
+                # dengan jeda naik, jangan matikan proses.
+                wait = 5 * attempt
+                print(f"[{i}/{len(ebooks)}] {slug}: koneksi putus ({e}), coba lagi {attempt}/5 setelah {wait} dtk", flush=True)
+                time.sleep(wait)
+        if raw is None:
+            rec = {"id": eid, "slug": slug, "status": 0, "content_type": None,
+                   "size": 0, "error": "koneksi putus 5x"}
+            man.write(json.dumps(rec, ensure_ascii=False) + "\n"); man.flush()
+            fail += 1
+            print(f"[{i}/{len(ebooks)}] {slug}: gagal setelah 5x coba, lanjut ke ebook berikutnya", flush=True)
+            time.sleep(DELAY); continue
+        if st != 200:
             rec = {"id": eid, "slug": slug, "status": st, "content_type": ct,
                    "size": 0, "error": raw[:200].decode("utf-8", "replace")}
             man.write(json.dumps(rec, ensure_ascii=False) + "\n"); man.flush()
