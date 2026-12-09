@@ -27,7 +27,7 @@ baru terpetakan.
 
 - Tanggal audit: 2026-12-03
 - Akun terhubung: ya (`status: connected`); library akun memang kosong (dikonfirmasi user)
-- Sample: `data/samples/` — 28 file JSON, ±116 KB, setiap respons dipotong ke 3 item pertama
+- Sample: `data/samples/` — 28 file JSON; 12 berkas yang dulu dipotong ke 3 item pertama diambil ulang utuh pada 2026-12-09 mengikuti aturan sampel baru
 - Peta endpoint resmi lengkap (98 route): `ENDPOINTS.md`
 - Batas konektor: 300 request/menit, burst 50
 
@@ -170,6 +170,7 @@ Sebagian di antaranya juga didepresiasi Spotify untuk aplikasi baru sejak Nov 20
 ## 10. Struktur data sample
 
 Semua sample di `data/samples/` adalah JSON respons konektor apa adanya
-(attribution "Content provided by Spotify", `ok`, `status`), dipotong 3 item
-pertama per section agar ringkas. Sample mentah paginasi penuh playlist
+(attribution "Content provided by Spotify", `ok`, `status`); sejak
+2026-12-09 daftarnya disimpan utuh tanpa potongan per section (12 berkas
+diambil ulang, paginasi diikuti sampai habis). Sample mentah paginasi penuh playlist
 ada di `data/probe/todays_top_hits.json` (50 track, 57 nama artis di kredit).

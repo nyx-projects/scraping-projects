@@ -40,9 +40,60 @@
     "version": 1
    },
    "relationships": []
+  },
+  {
+   "id": "8a44e5ca-d2b1-11eb-a84d-0242ac110002",
+   "type": "report_reason",
+   "attributes": {
+    "reason": {
+     "en": "Information to correct"
+    },
+    "detailsRequired": true,
+    "category": "manga",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "8a44e624-d2b1-11eb-a84d-0242ac110002",
+   "type": "report_reason",
+   "attributes": {
+    "reason": {
+     "en": "Other"
+    },
+    "detailsRequired": true,
+    "category": "manga",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "97d0a78d-1d08-4a30-b382-3de2effe43c3",
+   "type": "report_reason",
+   "attributes": {
+    "reason": {
+     "en": "Missing cover art"
+    },
+    "detailsRequired": true,
+    "category": "manga",
+    "version": 1
+   },
+   "relationships": []
+  },
+  {
+   "id": "fc472c20-fe84-4bc4-92d9-6660133c2412",
+   "type": "report_reason",
+   "attributes": {
+    "reason": {
+     "en": "Vandalism"
+    },
+    "detailsRequired": true,
+    "category": "manga",
+    "version": 1
+   },
+   "relationships": []
   }
  ],
- "_trimmed_note": "data list cut: 7 -> 3 items",
  "limit": 7,
  "offset": 0,
  "total": 7

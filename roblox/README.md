@@ -18,7 +18,7 @@ dengan versi, model, dan kebijakan auth sendiri.
 | `ENDPOINTS.md` | Peta **608 route** dari dokumentasi rujukan resmi per-domain, dikelompokkan per service, dengan status auth per route + bagian service tanpa dokumentasi resmi |
 | `data/domain_docs/` | Salinan 31 berkas rujukan resmi (`create.roblox.com/docs/cloud/reference/domains/<service>.md`) yang menjadi sumber peta |
 | `data/raw/` | Respons mentah utuh: 73 berkas sample/probe |
-| `data/samples/` | Versi ringkas (daftar dipotong maks. 3 item) dari berkas yang sama |
+| `data/samples/` | Sama dengan berkas raw (daftar utuh; 15 berkas yang dulu dipotong maks. 3 item diambil ulang utuh pada 2026-12-09) |
 | `data/sample_index.json` | Indeks nama sample → method, URL, status HTTP |
 | `probe_services.py` | Probe keberadaan service (root + `/docs` untuk 36 kandidat subdomain) |
 | `fetch_domain_docs.py` | Pengunduh berkas rujukan domain resmi (49 kandidat slug) |

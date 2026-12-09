@@ -13,7 +13,7 @@ ini memang terbuka untuk baca.
 | `ENDPOINTS.md` | Peta 113 operasi dari spec OpenAPI resmi, dikelompokkan per tag, dengan parameter kunci dan status auth per route |
 | `data/openapi.yaml` | Salinan spec resmi (OpenAPI 3.0.3, API v5.13.1) dari `https://api.mangadex.org/docs/static/api.yaml` |
 | `data/raw/` | Respons mentah utuh: 25 berkas JSON sample + `ping.txt` |
-| `data/samples/` | Versi ringkas (daftar dipotong maks. 3 item) dari berkas raw yang sama |
+| `data/samples/` | Sama dengan berkas raw (daftar utuh; 13 berkas yang dulu dipotong maks. 3 item diambil ulang utuh pada 2026-12-09) |
 | `data/sample_index.json` | Indeks nama sample → berkas |
 | `sample.py` | Skrip pengambilan sample utama (berantai dari daftar manga) |
 | `sample_lists.py` | Skrip susulan: perburuan custom list publik + indeks |

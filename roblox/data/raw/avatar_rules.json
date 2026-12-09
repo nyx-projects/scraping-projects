@@ -235,6 +235,11 @@
    "maxNumber": 6,
    "id": 90,
    "name": "Eye Makeup"
+  },
+  {
+   "maxNumber": 1,
+   "id": 97,
+   "name": "Avatar Spawn Effect"
   }
  ],
  "accessoryRefinementTypes": [

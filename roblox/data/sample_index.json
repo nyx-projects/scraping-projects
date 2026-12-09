@@ -117,7 +117,7 @@
  "groups_members": {
   "status": 200,
   "method": "GET",
-  "url": "https://groups.roblox.com/v1/groups/1/users?limit=10&sortOrder=Asc"
+  "url": "https://groups.roblox.com/v1/groups/1/users?limit=100&sortOrder=Asc"
  },
  "groups_user_roles": {
   "status": 200,
@@ -127,7 +127,7 @@
  "groups_search": {
   "status": 200,
   "method": "GET",
-  "url": "https://groups.roblox.com/v1/groups/search?keyword=roblox&limit=10&sortOrder=Asc"
+  "url": "https://groups.roblox.com/v1/groups/search?keyword=roblox&limit=100&sortOrder=Asc"
  },
  "groups_metadata": {
   "status": 200,
@@ -137,7 +137,7 @@
  "games_user_games": {
   "status": 200,
   "method": "GET",
-  "url": "https://games.roblox.com/v2/users/1/games?limit=10&sortOrder=Desc"
+  "url": "https://games.roblox.com/v2/users/1/games?limit=50&sortOrder=Desc"
  },
  "games_by_universe": {
   "status": 200,
@@ -227,7 +227,7 @@
  "catalog_search_v2": {
   "status": 200,
   "method": "GET",
-  "url": "https://catalog.roblox.com/v2/search/items/details?keyword=dominus&limit=10"
+  "url": "https://catalog.roblox.com/v2/search/items/details?keyword=dominus&limit=60"
  },
  "catalog_item_details": {
   "status": 403,
@@ -262,7 +262,7 @@
  "inventory_collectibles": {
   "status": 200,
   "method": "GET",
-  "url": "https://inventory.roblox.com/v1/users/1/assets/collectibles?limit=10"
+  "url": "https://inventory.roblox.com/v1/users/1/assets/collectibles?limit=100"
  },
  "inventory_v2_hats": {
   "status": 403,

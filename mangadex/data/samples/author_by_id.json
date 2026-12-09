@@ -225,6 +225,15 @@
       },
       {
        "ru": "Моя сестра - главная героиня"
+      },
+      {
+       "id": "Pemeran Utamanya adalah Kakakku!"
+      },
+      {
+       "ja": "主人公はお姉様だったのに！"
+      },
+      {
+       "vi": "Chị gái tôi là nhân vật chính"
       }
      ],
      "description": {
@@ -961,6 +970,12 @@
       },
       {
        "zh": "在监狱捡到忠犬男主 (2023)"
+      },
+      {
+       "zh": "在监狱里驯服了忠犬系男主人公 (2023)"
+      },
+      {
+       "zh-hk": "獄見忠犬男主角"
       }
      ],
      "description": {
@@ -1114,7 +1129,7 @@
       "en",
       "pl"
      ],
-     "latestUploadedChapter": "dd5b2eda-d7aa-4f43-ad4b-12ec02a39389"
+     "latestUploadedChapter": "62f90ede-eef7-46e3-b5cb-6a13e518901a"
     }
    },
    {
@@ -1297,6 +1312,32 @@
         },
         "description": {},
         "group": "theme",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f4122d1c-3b44-44d0-9936-ff7502c39ad3",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Adaptation"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
         "version": 1
        },
        "relationships": []
@@ -1500,6 +1541,19 @@
         "version": 1
        },
        "relationships": []
+      },
+      {
+       "id": "f5ba408b-0e7a-484d-8d49-4e9125ac96de",
+       "type": "tag",
+       "attributes": {
+        "name": {
+         "en": "Full Color"
+        },
+        "description": {},
+        "group": "format",
+        "version": 1
+       },
+       "relationships": []
       }
      ],
      "state": "published",
@@ -1551,6 +1605,12 @@
       },
       {
        "zh-hk": "喂，小公爵你只需要相信姐姐"
+      },
+      {
+       "en": "Hey, Little Duke Have Faith in Your Sister!"
+      },
+      {
+       "ko-ro": "Ibwayo, Agi Gongjangnim Nunaman Mideo!"
       }
      ],
      "description": {
