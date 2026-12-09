@@ -57,6 +57,31 @@ Opsi lain: `--limit` (maks 100), `--delay`, `--start-offset`,
 Data `.jsonl` besar tidak di-commit (`.gitignore` root); arsip lengkap
 sebagai GitHub Release mengikuti konvensi repo.
 
+## Sampel data (`data/samples/`)
+
+Contoh respons nyata WS/2 (diambil live 9 Des 2026, format JSON persis
+seperti dari API) agar bentuk data di ENDPOINTS.md mudah dipahami tanpa
+panen penuh:
+
+| File | Contoh |
+|---|---|
+| `search_artist.json` | Search artist `query=*`, 5 entri pertama |
+| `search_artist_dewa19.json` | Search terarah `artist:"Dewa 19"` |
+| `search_release-group.json` | Search release-group `query=*` |
+| `search_release.json` | Search release `query=*` |
+| `search_recording.json` | Search recording `query=*` |
+| `search_label.json` | Search label `query=*` |
+| `search_work.json` | Search work terarah `work:"Bohemian Rhapsody"` |
+| `search_area.json` | Search area `query=*` |
+| `search_place.json` | Search place `query=*` |
+| `search_event.json` | Search event `query=*` |
+| `search_instrument.json` | Search instrument `query=*` |
+| `search_series.json` | Search series `query=*` |
+| `genre_all.json` | `/genre/all`, 25 genre pertama (total 2.230) |
+| `lookup_artist_inc.json` | Lookup artis Dewa 19 dengan `inc=aliases+release-groups+tags+genres+ratings` |
+| `browse_releases_by_artist.json` | Browse release dari MBID artis Dewa 19 |
+| `coverart_release-group.json` | Cover Art Archive untuk satu release-group (Abbey Road) |
+
 ## Skala & status
 
 - Terverifikasi live 9 Des 2026: genre total 2.230, artist total
@@ -66,4 +91,6 @@ sebagai GitHub Release mengikuti konvensi repo.
 - Salinan penuh yang otoritatif adalah dump JSON/PostgreSQL MetaBrainz
   yang terbit dua kali seminggu (lihat ENDPOINTS.md).
 - Status: scraper siap 2026-12-09, lulus uji lokal dan probe live
-  1 halaman; belum ada panen penuh.
+  1 halaman. Keputusan user 9 Des 2026: **tanpa panen penuh** — proyek
+  ini berhenti di dokumentasi + sampel data (`data/samples/`); panen
+  subset terarah tetap bisa dijalankan kapan saja dengan script ini.
