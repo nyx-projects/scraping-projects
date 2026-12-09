@@ -13,11 +13,17 @@ disimpulkan dari pola anotasi Retrofit yang ter-obfuscate).
 - Hanya permukaan publik: tanpa membuat akun, tanpa login, tanpa
   melewati autentikasi, tanpa data member. Endpoint akun/chat/clan/
   friend di bawah hanya dicatat, tidak diuji.
-- **Belum ada endpoint yang terverifikasi live.** Base URL API tidak
-  tertulis polos di APK (string konfigurasi terenkripsi/obfuscate);
-  host deep-link `app.wibuku.id` yang dicoba menutup koneksi tanpa
-  respons. Jadi seluruh tabel di bawah berstatus *ditemukan di kode,
-  belum teruji*, dan tidak ada sampel live yang dikarang.
+- **Base URL terverifikasi live 9 Des 2026: `https://panel.wibuku.app/`**
+  (ditemukan lewat log sertifikat publik subdomain `wibuku.app`, lalu
+  dibuktikan dengan respons nyata). `GET app/public-config` menjawab
+  200 `{"status":"success","data":{"enable_flag_splash":true}}`.
+- Endpoint katalog yang diuji tanpa kredensial (`anime/home`,
+  `anime/popular`, `anime/browse`, `gacha/catalog`, `home/top-givers`,
+  `clan-catalog/banners`, `clan-catalog/colors`, `clans/leaderboard`)
+  semuanya menjawab 200 `{"status":"failed","error":"Invalid Auth
+  credential."}` — jadi katalog terkunci autentikasi `device_hash`
+  dan, sesuai batas, hanya dicatat tanpa diuji lebih jauh. Sampel
+  respons live ada di `data/samples/`.
 - Hampir semua endpoint mensyaratkan header `device_hash`. Satu-satunya
   pengecualian `GET app/public-config` yang membawa header statis
   `X-Skip-Panel-Auth: 1`.

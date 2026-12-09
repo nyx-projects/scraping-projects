@@ -10,9 +10,9 @@ Folder ini memetakan permukaan Wibuku mengikuti standar proyek
 scraping dan audit API: hanya permukaan publik, tanpa akun, tanpa
 login, tanpa melewati autentikasi, tanpa data member. Audit isi APK
 1.4.9 menemukan **108 endpoint unik** di antarmuka Retrofit aplikasi
-(lihat [ENDPOINTS.md](ENDPOINTS.md)), tetapi base URL API-nya
-terenkripsi/obfuscate dan belum ada endpoint yang terverifikasi live,
-jadi belum ada panen katalog. Scraper yang berjalan saat ini memanen
+(lihat [ENDPOINTS.md](ENDPOINTS.md)) dengan base URL
+`https://panel.wibuku.app/` terverifikasi live; endpoint katalognya
+terkunci autentikasi `device_hash`, jadi belum ada panen katalog. Scraper yang berjalan saat ini memanen
 metadata listing Google Play.
 
 ## Sumber data
@@ -50,6 +50,7 @@ Data `.jsonl` tidak di-commit (`.gitignore` root), mengikuti konvensi repo.
 - Scraper lulus uji lokal dan probe live listing.
 - Audit APK 9 Des 2026: 108 endpoint unik terpetakan dari kode
   (anime 6, clan 35, friend 16, user 16, chat 14, lainnya 21);
-  semuanya belum teruji live, sampel live kosong.
+  base URL panel.wibuku.app terverifikasi live, katalog terkunci
+  autentikasi, sampel respons di data/samples/.
 - Katalog/stream: belum dipanen; cakupan panen menunggu keputusan user
   setelah audit.
