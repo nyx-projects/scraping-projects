@@ -19,9 +19,14 @@ pada 9 Desember 2026; 🔍 = ditemukan di kode/spesifikasi, belum diuji;
   (dari bundle frontend dan katalog live).
 - `robots.txt`: `User-agent: *`, `Allow: /`. Tidak ada sitemap
   (`/sitemap.xml` menjawab halaman SPA yang sama dengan `/`).
-- Batas proyek ini: metadata saja. Field media/konten post
-  (`file`, `attachments`, `title`, `content`, `embed`) tidak disimpan;
-  sampel hanya struktur field dan metadata katalog.
+- Batas proyek ini: metadata saja. Sampel diperluas 9 Desember 2026:
+  hingga 25 item per daftar dengan total aslinya, semua field
+  non-konten ditampilkan apa adanya (id, service, nama kreator,
+  tanggal, hitungan). Yang tetap disamarkan/tidak disimpan: URL
+  media, path/nama file, judul/teks konten post, embed, isi
+  DM/komentar/pengumuman, username komentator, dan URL akun
+  tertaut. Field `file`/`attachments`/`previews`/`videos` hanya
+  diringkas sebagai jumlah + ekstensi/tipe + ukuran bila tersedia.
 - Katalog kreator terverifikasi live lewat `GET /api/v1/creators`:
   **220.004 kreator** (onlyfans 210.758, fansly 9.190, candfans 56),
   respons ±26,8 MB. Jalur kedua dari spesifikasi, `GET /api/v1/creators.txt`,
@@ -42,12 +47,12 @@ pada 9 Desember 2026; 🔍 = ditemukan di kode/spesifikasi, belum diuji;
 | GET | `/api/v1/app_version` | — | hash commit (teks) | `app_version.json` |
 | GET | `/api/v1/shares` | `o` | `{shares, total}` | `shares.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/profile` | — | `id, name, service, public_id, relation_id, indexed, updated, post_count, dm_count, share_count, chat_count` | `creator_profile.json` |
-| GET | `/api/v1/{service}/user/{creator_id}/posts` | `o`, `q`, `tag` | array post (struktur saja di sampel) | `creator_posts.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/posts` | `o`, `q`, `tag` | array post (sampel metadata 25 item) | `creator_posts.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/announcements` | — | array | `creator_announcements.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/links` | — | array akun tertaut | `creator_links.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/tags` | — | array | `creator_tags.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/recommended` | — | array (hanya di frontend, tidak di spesifikasi) | `creator_recommended.json` |
-| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}` | — | `{post, attachments, previews, videos, props}` (struktur/hitungan saja di sampel) | `post_detail.json` |
+| GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}` | — | `{post, attachments, previews, videos, props}` (sampel metadata; file hanya jumlah+ekstensi/tipe+ukuran) | `post_detail.json` |
 | GET | `/api/v1/{service}/post/{post_id}` | — | `{service, artist_id, post_id}` (lookup kreator pemilik post) | `post_detail_no_creator.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/post/{post_id}/comments` | — | array komentar (sampel: jumlah saja, 0) | `post_comments.json` |
 | GET | `/api/v1/{service}/user/{creator_id}/shares` | — | `{shares, total}` (sampel total 0) | `creator_shares.json` |

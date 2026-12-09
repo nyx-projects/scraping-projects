@@ -1,17 +1,12 @@
 {
   "method": "GET",
-  "path": "/api/v1/onlyfans/post/935983325",
+  "path": "/api/v1/onlyfans/post/2039394736",
   "status": 200,
-  "seconds": 0.84,
-  "note": "struktur/hitungan saja; tanpa media, tautan file, teks konten/komentar, username",
+  "seconds": 0.93,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
-    "fields": [
-      "artist_id",
-      "post_id",
-      "service"
-    ],
     "service": "onlyfans",
-    "artist_id_present": true,
-    "post_id": "935983325"
+    "artist_id": "hotcurvyjasmine",
+    "post_id": "2039394736"
   }
 }

@@ -2,14 +2,12 @@
   "method": "GET",
   "path": "/api/v1/shares",
   "status": 200,
-  "seconds": 0.9,
-  "note": "struktur saja",
+  "seconds": 1.24,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
-    "fields": [
-      "shares",
-      "total"
-    ],
-    "shares_count": 0,
-    "total": 0
+    "total": 0,
+    "items_shown": 0,
+    "fields": [],
+    "items": []
   }
 }

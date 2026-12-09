@@ -2,12 +2,10 @@
   "method": "GET",
   "path": "/api/v1/artists/random",
   "status": 200,
-  "seconds": 1.42,
-  "note": "",
+  "seconds": 0.81,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
-    "fields": [
-      "artist_id",
-      "service"
-    ]
+    "service": "onlyfans",
+    "artist_id": "krisss_sss"
   }
 }

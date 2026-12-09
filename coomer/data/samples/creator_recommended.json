@@ -1,11 +1,273 @@
 {
   "method": "GET",
-  "path": "/api/v1/onlyfans/user/ynna.sertion/recommended",
+  "path": "/api/v1/onlyfans/user/hotcurvyjasmine/recommended",
   "status": 200,
-  "seconds": 1.07,
-  "note": "metadata/struktur saja",
+  "seconds": 0.81,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
-    "count": 0,
-    "items": []
+    "total": 90,
+    "items_shown": 25,
+    "fields": [
+      "id",
+      "indexed",
+      "name",
+      "public_id",
+      "relation_id",
+      "score",
+      "service",
+      "updated"
+    ],
+    "items": [
+      {
+        "id": "bellaa_leone",
+        "name": "bellaa_leone",
+        "service": "onlyfans",
+        "indexed": "2025-09-28T11:39:32.362389",
+        "updated": "2025-09-28T11:54:16.196215",
+        "public_id": "480617462",
+        "relation_id": null,
+        "score": 1.7564650049460275
+      },
+      {
+        "id": "brunetterubi70",
+        "name": "brunetterubi70",
+        "service": "onlyfans",
+        "indexed": "2025-03-28T12:37:24.765205",
+        "updated": "2025-10-20T02:13:04.833646",
+        "public_id": "221723900",
+        "relation_id": null,
+        "score": 1.7564650049460275
+      },
+      {
+        "id": "isabellamoraine",
+        "name": "isabellamoraine",
+        "service": "onlyfans",
+        "indexed": "2025-05-07T01:57:46.734880",
+        "updated": "2025-05-07T01:58:43.870021",
+        "public_id": "462987999",
+        "relation_id": null,
+        "score": 1.6937040435902124
+      },
+      {
+        "id": "issytemptressxx",
+        "name": "issytemptressxx",
+        "service": "onlyfans",
+        "indexed": "2025-05-29T23:25:54.598706",
+        "updated": "2025-10-19T08:03:43.284771",
+        "public_id": "462063464",
+        "relation_id": null,
+        "score": 1.6781872177580168
+      },
+      {
+        "id": "coconutblue",
+        "name": "coconutblue",
+        "service": "onlyfans",
+        "indexed": "2024-03-07T19:00:41.487855",
+        "updated": "2025-07-26T02:53:17.036542",
+        "public_id": "288787560",
+        "relation_id": null,
+        "score": 1.624504792712471
+      },
+      {
+        "id": "tout.seinplement.moi",
+        "name": "tout.seinplement.moi",
+        "service": "onlyfans",
+        "indexed": "2023-06-27T18:48:35.483144",
+        "updated": "2023-06-27T18:50:17.457681",
+        "public_id": null,
+        "relation_id": null,
+        "score": 1.624504792712471
+      },
+      {
+        "id": "mscrashout",
+        "name": "mscrashout",
+        "service": "onlyfans",
+        "indexed": "2025-07-15T22:42:52.517907",
+        "updated": "2025-07-15T22:42:59.295433",
+        "public_id": "485133701",
+        "relation_id": null,
+        "score": 1.624504792712471
+      },
+      {
+        "id": "stefylatin",
+        "name": "stefylatin",
+        "service": "onlyfans",
+        "indexed": "2025-07-12T07:25:05.639659",
+        "updated": "2025-07-25T20:10:44.810511",
+        "public_id": "325268233",
+        "relation_id": null,
+        "score": 1.56016916960398
+      },
+      {
+        "id": "sparkletitties94",
+        "name": "sparkletitties94",
+        "service": "onlyfans",
+        "indexed": "2024-12-31T12:38:20.222197",
+        "updated": "2024-12-31T12:38:32.799290",
+        "public_id": null,
+        "relation_id": null,
+        "score": 1.56016916960398
+      },
+      {
+        "id": "callmebarbiedoll",
+        "name": "callmebarbiedoll",
+        "service": "onlyfans",
+        "indexed": "2025-09-20T10:13:49.135155",
+        "updated": "2025-10-16T19:52:58.585420",
+        "public_id": "482179299",
+        "relation_id": null,
+        "score": 1.5260083345715547
+      },
+      {
+        "id": "zara_moon",
+        "name": "zara_moon",
+        "service": "onlyfans",
+        "indexed": "2024-03-21T18:04:44.936990",
+        "updated": "2025-09-30T01:40:56.733381",
+        "public_id": "394546307",
+        "relation_id": null,
+        "score": 1.5101733707915663
+      },
+      {
+        "id": "sashasavagesss",
+        "name": "sashasavagesss",
+        "service": "onlyfans",
+        "indexed": "2025-06-20T23:40:21.468673",
+        "updated": "2025-06-20T23:52:53.953013",
+        "public_id": "434352963",
+        "relation_id": null,
+        "score": 1.4729662454956662
+      },
+      {
+        "id": "gofollowotheraccount",
+        "name": "gofollowotheraccount",
+        "service": "onlyfans",
+        "indexed": "2024-12-09T15:06:30.975430",
+        "updated": "2024-12-09T15:21:09.495375",
+        "public_id": null,
+        "relation_id": null,
+        "score": 1.4689007046000735
+      },
+      {
+        "id": "larilove22",
+        "name": "larilove22",
+        "service": "onlyfans",
+        "indexed": "2025-07-15T05:48:42.969262",
+        "updated": "2025-09-21T03:00:44.532005",
+        "public_id": "196277077",
+        "relation_id": null,
+        "score": 1.4689007046000735
+      },
+      {
+        "id": "nora_roberts",
+        "name": "nora_roberts",
+        "service": "onlyfans",
+        "indexed": "2025-09-30T20:50:08.707503",
+        "updated": "2025-10-14T13:57:22.241879",
+        "public_id": "411927833",
+        "relation_id": null,
+        "score": 1.4689007046000735
+      },
+      {
+        "id": "kelly_rise",
+        "name": "kelly_rise",
+        "service": "onlyfans",
+        "indexed": "2025-09-13T04:47:36.596586",
+        "updated": "2025-09-13T05:03:15.829706",
+        "public_id": "516535635",
+        "relation_id": null,
+        "score": 1.4689007046000735
+      },
+      {
+        "id": "arinagrace3",
+        "name": "arinagrace3",
+        "service": "onlyfans",
+        "indexed": "2025-09-14T14:48:23.262379",
+        "updated": "2025-09-14T15:03:20.114725",
+        "public_id": "473739069",
+        "relation_id": null,
+        "score": 1.4689007046000735
+      },
+      {
+        "id": "bubblebuttjennyy",
+        "name": "bubblebuttjennyy",
+        "service": "onlyfans",
+        "indexed": "2025-02-07T13:53:02.413832",
+        "updated": "2025-04-17T19:43:20.218095",
+        "public_id": "235628437",
+        "relation_id": null,
+        "score": 1.4391523255276748
+      },
+      {
+        "id": "daddyss_princess",
+        "name": "daddyss_princess",
+        "service": "onlyfans",
+        "indexed": "2023-09-22T11:05:29.154738",
+        "updated": "2023-09-26T07:55:40.193684",
+        "public_id": null,
+        "relation_id": null,
+        "score": 1.411420036325177
+      },
+      {
+        "id": "milka_girl",
+        "name": "milka_girl",
+        "service": "onlyfans",
+        "indexed": "2024-05-18T16:29:55.453855",
+        "updated": "2024-05-18T16:32:31.651709",
+        "public_id": null,
+        "relation_id": null,
+        "score": 1.411420036325177
+      },
+      {
+        "id": "daddyslilpinup",
+        "name": "daddyslilpinup",
+        "service": "onlyfans",
+        "indexed": "2024-03-14T21:43:29.176622",
+        "updated": "2024-03-14T21:44:54.217570",
+        "public_id": null,
+        "relation_id": null,
+        "score": 1.411420036325177
+      },
+      {
+        "id": "purrr_babyyy",
+        "name": "purrr_babyyy",
+        "service": "onlyfans",
+        "indexed": "2025-09-13T08:07:48.642518",
+        "updated": "2025-09-24T09:43:45.817614",
+        "public_id": "515377800",
+        "relation_id": null,
+        "score": 1.405172003956822
+      },
+      {
+        "id": "ember.sasha",
+        "name": "ember.sasha",
+        "service": "onlyfans",
+        "indexed": "2025-09-17T22:00:27.508840",
+        "updated": "2025-09-17T22:18:49.760178",
+        "public_id": "494457715",
+        "relation_id": null,
+        "score": 1.405172003956822
+      },
+      {
+        "id": "maylinwoodfree",
+        "name": "maylinwoodfree",
+        "service": "onlyfans",
+        "indexed": "2022-08-09T18:38:32.798819",
+        "updated": "2022-08-09T18:38:32.798819",
+        "public_id": null,
+        "relation_id": null,
+        "score": 1.405172003956822
+      },
+      {
+        "id": "janelov",
+        "name": "janelov",
+        "service": "onlyfans",
+        "indexed": "2025-01-25T14:08:22.641240",
+        "updated": "2025-04-30T01:04:14.148282",
+        "public_id": "474017216",
+        "relation_id": null,
+        "score": 1.405172003956822
+      }
+    ]
   }
 }

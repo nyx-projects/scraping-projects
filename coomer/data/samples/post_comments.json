@@ -1,10 +1,13 @@
 {
   "method": "GET",
-  "path": "/api/v1/onlyfans/user/ynna.sertion/post/935983325/comments",
+  "path": "/api/v1/onlyfans/user/hotcurvyjasmine/post/2039394736/comments",
   "status": 200,
-  "seconds": 1.16,
-  "note": "struktur/hitungan saja; tanpa media, tautan file, teks konten/komentar, username",
+  "seconds": 1.21,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
-    "count": 0
+    "total": 0,
+    "items_shown": 0,
+    "fields": [],
+    "items": []
   }
 }

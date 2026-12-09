@@ -1,9 +1,9 @@
 {
   "method": "GET",
-  "path": "/api/v1/onlyfans/user/ynna.sertion/post/935983325",
+  "path": "/api/v1/onlyfans/user/hotcurvyjasmine/post/2039394736",
   "status": 200,
-  "seconds": 1.72,
-  "note": "struktur/hitungan saja; tanpa media, tautan file, teks konten/komentar, username",
+  "seconds": 0.76,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
     "fields": [
       "attachments",
@@ -21,7 +21,6 @@
       "embed",
       "file",
       "id",
-      "incomplete_rewards",
       "next",
       "poll",
       "prev",
@@ -32,18 +31,78 @@
       "title",
       "user"
     ],
-    "attachments_count": 0,
-    "previews_count": 1,
-    "previews_item_fields": [
-      "name",
-      "path",
-      "server",
-      "type"
-    ],
-    "videos_count": 0,
-    "props_fields": [
-      "flagged",
-      "revisions"
-    ]
+    "post": {
+      "id": "2039394736",
+      "user": "hotcurvyjasmine",
+      "service": "onlyfans",
+      "shared_file": {
+        "count": 0
+      },
+      "added": "2025-10-20T16:48:43.775167",
+      "published": "2025-10-20T16:44:24",
+      "edited": null,
+      "file": {
+        "count": 1,
+        "extensions": {
+          "jpg": 1
+        }
+      },
+      "attachments": {
+        "count": 0
+      },
+      "tags": [
+        "[disamarkan]"
+      ],
+      "next": "2038881239",
+      "prev": null
+    },
+    "attachments": {
+      "count": 0
+    },
+    "previews": {
+      "count": 1,
+      "extensions": {
+        "jpg": 1
+      },
+      "types": {
+        "thumbnail": 1
+      }
+    },
+    "videos": {
+      "count": 0
+    },
+    "props": {
+      "flagged": "missing-files",
+      "revisions": [
+        [
+          0,
+          {
+            "id": "2039394736",
+            "user": "hotcurvyjasmine",
+            "service": "onlyfans",
+            "shared_file": {
+              "count": 0
+            },
+            "added": "2025-10-20T16:48:43.775167",
+            "published": "2025-10-20T16:44:24",
+            "edited": null,
+            "file": {
+              "count": 1,
+              "extensions": {
+                "jpg": 1
+              }
+            },
+            "attachments": {
+              "count": 0
+            },
+            "tags": [
+              "[disamarkan]"
+            ],
+            "next": "2038881239",
+            "prev": null
+          }
+        ]
+      ]
+    }
   }
 }

@@ -2,15 +2,11 @@
   "method": "GET",
   "path": "/api/v1/creators",
   "status": 200,
-  "seconds": 3.37,
-  "note": "3 item pertama, metadata katalog saja",
+  "seconds": 4.01,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
     "total": 220004,
-    "by_service": {
-      "onlyfans": 210758,
-      "fansly": 9190,
-      "candfans": 56
-    },
+    "items_shown": 25,
     "fields": [
       "favorited",
       "id",
@@ -24,26 +20,207 @@
         "id": "ynna.sertion",
         "name": "ynna.sertion",
         "service": "onlyfans",
-        "favorited": 1,
+        "indexed": 1758323464,
         "updated": 1758323469,
-        "indexed": 1758323464
+        "favorited": 1
       },
       {
         "id": "hunnybeez05",
         "name": "hunnybeez05",
         "service": "onlyfans",
-        "favorited": 2,
+        "indexed": 1757716035,
         "updated": 1757716076,
-        "indexed": 1757716035
+        "favorited": 2
       },
       {
         "id": "violetlovings",
         "name": "violetlovings",
         "service": "onlyfans",
-        "favorited": 2,
+        "indexed": 1703801123,
         "updated": 1757754252,
-        "indexed": 1703801123
+        "favorited": 2
+      },
+      {
+        "id": "beandinifree",
+        "name": "beandinifree",
+        "service": "onlyfans",
+        "indexed": 1758659828,
+        "updated": 1760643206,
+        "favorited": 4
+      },
+      {
+        "id": "lele_rocio",
+        "name": "lele_rocio",
+        "service": "onlyfans",
+        "indexed": 1760863916,
+        "updated": 1760864170,
+        "favorited": 9
+      },
+      {
+        "id": "mia_littary",
+        "name": "mia_littary",
+        "service": "onlyfans",
+        "indexed": 1735726494,
+        "updated": 1757439172,
+        "favorited": 2
+      },
+      {
+        "id": "jessybafree",
+        "name": "jessybafree",
+        "service": "onlyfans",
+        "indexed": 1731576268,
+        "updated": 1739017223,
+        "favorited": 3
+      },
+      {
+        "id": "slouiseof",
+        "name": "slouiseof",
+        "service": "onlyfans",
+        "indexed": 1758851382,
+        "updated": 1758851480,
+        "favorited": 4
+      },
+      {
+        "id": "itsmarie0226",
+        "name": "itsmarie0226",
+        "service": "onlyfans",
+        "indexed": 1728522832,
+        "updated": 1735878163,
+        "favorited": 2
+      },
+      {
+        "id": "285251137211215872",
+        "name": "waifukiwa",
+        "service": "fansly",
+        "indexed": 1709205285,
+        "updated": 1709622951,
+        "favorited": 48
+      },
+      {
+        "id": "lizzy-wine",
+        "name": "lizzy-wine",
+        "service": "onlyfans",
+        "indexed": 1759940863,
+        "updated": 1759941118,
+        "favorited": 3
+      },
+      {
+        "id": "latinavalkyrie",
+        "name": "latinavalkyrie",
+        "service": "onlyfans",
+        "indexed": 1731293225,
+        "updated": 1739005519,
+        "favorited": 3
+      },
+      {
+        "id": "terezafree",
+        "name": "terezafree",
+        "service": "onlyfans",
+        "indexed": 1679016847,
+        "updated": 1679016887,
+        "favorited": 1
+      },
+      {
+        "id": "cutebabyvc",
+        "name": "cutebabyvc",
+        "service": "onlyfans",
+        "indexed": 1760866180,
+        "updated": 1760866591,
+        "favorited": 9
+      },
+      {
+        "id": "adelina.rose",
+        "name": "adelina.rose",
+        "service": "onlyfans",
+        "indexed": 1682509471,
+        "updated": 1682509471,
+        "favorited": 4
+      },
+      {
+        "id": "blackqueenlady",
+        "name": "blackqueenlady",
+        "service": "onlyfans",
+        "indexed": 1759699096,
+        "updated": 1759699101,
+        "favorited": 6
+      },
+      {
+        "id": "mysteriousm8515",
+        "name": "mysteriousm8515",
+        "service": "onlyfans",
+        "indexed": 1693362292,
+        "updated": 1759578674,
+        "favorited": 391
+      },
+      {
+        "id": "celine_mix",
+        "name": "celine_mix",
+        "service": "onlyfans",
+        "indexed": 1740737887,
+        "updated": 1740742607,
+        "favorited": 5
+      },
+      {
+        "id": "linn04",
+        "name": "linn04",
+        "service": "onlyfans",
+        "indexed": 1738880906,
+        "updated": 1748458689,
+        "favorited": 2
+      },
+      {
+        "id": "bellissimadonna",
+        "name": "bellissimadonna",
+        "service": "onlyfans",
+        "indexed": 1757436335,
+        "updated": 1757436465,
+        "favorited": 2
+      },
+      {
+        "id": "cereza_21",
+        "name": "cereza_21",
+        "service": "onlyfans",
+        "indexed": 1758281444,
+        "updated": 1760914420,
+        "favorited": 8
+      },
+      {
+        "id": "sprinklerxoxo",
+        "name": "sprinklerxoxo",
+        "service": "onlyfans",
+        "indexed": 1758192818,
+        "updated": 1760643991,
+        "favorited": 3
+      },
+      {
+        "id": "me_rosy",
+        "name": "me_rosy",
+        "service": "onlyfans",
+        "indexed": 1750586088,
+        "updated": 1750602677,
+        "favorited": 8
+      },
+      {
+        "id": "kkiitty",
+        "name": "kkiitty",
+        "service": "onlyfans",
+        "indexed": 1758681981,
+        "updated": 1758682724,
+        "favorited": 8
+      },
+      {
+        "id": "u306340613",
+        "name": "u306340613",
+        "service": "onlyfans",
+        "indexed": 1758679390,
+        "updated": 1758679420,
+        "favorited": 4
       }
-    ]
+    ],
+    "by_service": {
+      "onlyfans": 210758,
+      "fansly": 9190,
+      "candfans": 56
+    }
   }
 }

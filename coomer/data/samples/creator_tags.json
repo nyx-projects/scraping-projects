@@ -1,11 +1,117 @@
 {
   "method": "GET",
-  "path": "/api/v1/onlyfans/user/ynna.sertion/tags",
+  "path": "/api/v1/onlyfans/user/hotcurvyjasmine/tags",
   "status": 200,
-  "seconds": 1.67,
-  "note": "metadata/struktur saja",
+  "seconds": 1.1,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
-    "count": 0,
-    "items": []
+    "total": 91,
+    "items_shown": 25,
+    "fields": [
+      "post_count",
+      "tag"
+    ],
+    "items": [
+      {
+        "tag": "[disamarkan]",
+        "post_count": 1368
+      },
+      {
+        "tag": "#",
+        "post_count": 1358
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 601
+      },
+      {
+        "tag": "ad",
+        "post_count": 250
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 204
+      },
+      {
+        "tag": "advertising",
+        "post_count": 121
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 97
+      },
+      {
+        "tag": "ads",
+        "post_count": 79
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 74
+      },
+      {
+        "tag": "announcement",
+        "post_count": 32
+      },
+      {
+        "tag": "ai",
+        "post_count": 25
+      },
+      {
+        "tag": "###",
+        "post_count": 24
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 23
+      },
+      {
+        "tag": "##",
+        "post_count": 19
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 11
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 11
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 9
+      },
+      {
+        "tag": "PeekOfParadise",
+        "post_count": 7
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 7
+      },
+      {
+        "tag": "#🔥",
+        "post_count": 6
+      },
+      {
+        "tag": "#⚡️FREE",
+        "post_count": 5
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 5
+      },
+      {
+        "tag": "ad24",
+        "post_count": 4
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 4
+      },
+      {
+        "tag": "[disamarkan]",
+        "post_count": 4
+      }
+    ]
   }
 }

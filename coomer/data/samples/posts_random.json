@@ -2,13 +2,11 @@
   "method": "GET",
   "path": "/api/v1/posts/random",
   "status": 200,
-  "seconds": 1.1,
-  "note": "struktur saja",
+  "seconds": 0.78,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
-    "fields": [
-      "artist_id",
-      "post_id",
-      "service"
-    ]
+    "service": "onlyfans",
+    "artist_id": "yournurseabbie",
+    "post_id": "748869616"
   }
 }

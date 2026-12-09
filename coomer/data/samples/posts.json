@@ -2,78 +2,407 @@
   "method": "GET",
   "path": "/api/v1/posts",
   "status": 200,
-  "seconds": 1.15,
-  "note": "struktur post saja, tanpa judul/konten/tautan media",
+  "seconds": 0.65,
+  "note": "sampel metadata diperluas (maks 25 item); semua field non-konten apa adanya; URL/path/nama file, judul/teks konten, isi komentar/pengumuman disamarkan; file/attachments/previews/videos hanya jumlah+ekstensi/tipe+ukuran",
   "sample": {
     "count": 50000,
     "true_count": 106720558,
     "posts_in_page": 50,
+    "items_shown": 25,
+    "fields": [
+      "attachments",
+      "file",
+      "id",
+      "published",
+      "service",
+      "substring",
+      "title",
+      "user"
+    ],
     "items": [
       {
-        "fields": [
-          "attachments",
-          "file",
-          "id",
-          "published",
-          "service",
-          "substring",
-          "title",
-          "user"
-        ],
         "id": "811018011556196352",
-        "service": "fansly",
         "user": "800702847065796609",
+        "service": "fansly",
         "published": "2025-08-10T20:02:01",
-        "added": null,
-        "edited": null,
-        "attachments_count": 1,
-        "has_file": false,
-        "title_present": false,
-        "content_present": false
+        "file": {
+          "count": 0
+        },
+        "attachments": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        }
       },
       {
-        "fields": [
-          "attachments",
-          "file",
-          "id",
-          "published",
-          "service",
-          "substring",
-          "title",
-          "user"
-        ],
         "id": "2037748208",
-        "service": "onlyfans",
         "user": "hotcurvyjasmine",
+        "service": "onlyfans",
         "published": "2025-10-20T01:10:29",
-        "added": null,
-        "edited": null,
-        "attachments_count": 0,
-        "has_file": true,
-        "title_present": true,
-        "content_present": false
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
       },
       {
-        "fields": [
-          "attachments",
-          "file",
-          "id",
-          "published",
-          "service",
-          "substring",
-          "title",
-          "user"
-        ],
         "id": "1768521836",
-        "service": "onlyfans",
         "user": "tabycatxoxo",
+        "service": "onlyfans",
         "published": "2025-06-09T18:16:55",
-        "added": null,
-        "edited": null,
-        "attachments_count": 1,
-        "has_file": true,
-        "title_present": true,
-        "content_present": false
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        }
+      },
+      {
+        "id": "2037754478",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:12:24",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2037812090",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:20:27",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "62627211",
+        "user": "harvest",
+        "service": "onlyfans",
+        "published": "2020-10-25T00:53:13",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2037824535",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:35:26",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "811078409659621376",
+        "user": "800702847065796609",
+        "service": "fansly",
+        "published": "2025-08-11T00:02:01",
+        "file": {
+          "count": 0
+        },
+        "attachments": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        }
+      },
+      {
+        "id": "1655661060",
+        "user": "el_rey_de_la_rosa",
+        "service": "onlyfans",
+        "published": "2025-04-14T10:29:30",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "63059881",
+        "user": "harvest",
+        "service": "onlyfans",
+        "published": "2020-10-26T09:37:55",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2030750472",
+        "user": "dkmerman",
+        "service": "onlyfans",
+        "published": "2025-10-16T10:30:24",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        },
+        "attachments": {
+          "count": 2,
+          "extensions": {
+            "mp4": 2
+          }
+        }
+      },
+      {
+        "id": "2037830507",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:37:20",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2036106093",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:40:05",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "63991180",
+        "user": "harvest",
+        "service": "onlyfans",
+        "published": "2020-10-28T21:24:15",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "1769253794",
+        "user": "tabycatxoxo",
+        "service": "onlyfans",
+        "published": "2025-06-10T08:00:00",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2037970137",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:40:33",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2037973821",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:42:21",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "811138807695949824",
+        "user": "800702847065796609",
+        "service": "fansly",
+        "published": "2025-08-11T04:02:01",
+        "file": {
+          "count": 0
+        },
+        "attachments": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        }
+      },
+      {
+        "id": "1768608897",
+        "user": "tabycatxoxo",
+        "service": "onlyfans",
+        "published": "2025-06-11T03:22:03",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2037978342",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:44:26",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "64478309",
+        "user": "harvest",
+        "service": "onlyfans",
+        "published": "2020-10-30T03:54:48",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 2,
+          "extensions": {
+            "jpg": 2
+          }
+        }
+      },
+      {
+        "id": "1771808223",
+        "user": "tabycatxoxo",
+        "service": "onlyfans",
+        "published": "2025-06-11T11:47:24",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2037982434",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T01:46:27",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "1775515129",
+        "user": "tabycatxoxo",
+        "service": "onlyfans",
+        "published": "2025-06-13T08:15:20",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "mp4": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
+      },
+      {
+        "id": "2037589497",
+        "user": "hotcurvyjasmine",
+        "service": "onlyfans",
+        "published": "2025-10-20T02:02:04",
+        "file": {
+          "count": 1,
+          "extensions": {
+            "jpg": 1
+          }
+        },
+        "attachments": {
+          "count": 0
+        }
       }
     ]
   }
