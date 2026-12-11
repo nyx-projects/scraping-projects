@@ -39,3 +39,15 @@ film (`HD hh:mm`), season (`S.<n>`), genre, judul — inilah yang dipanen scrape
   `Sitemap: https://tv1.nontondrama.vip/sitemap.xml`.
 - Scraper mengecek robots.txt dengan user-agent-nya sendiri dan berhenti
   bila path dilarang; user-agent scraper bukan crawler AI yang terdaftar.
+
+## Jalur verifikasi yang sudah dicoba (2026-12-11)
+- Subdomain alternatif `tv.nontondrama.vip`: `/year/2025` dan `/sitemap.xml`
+  sama-sama dialihkan ke `tv1.nontondrama.vip` lalu terblokir Cloudflare
+  ("Your request was blocked." / "Attention Required! | Cloudflare").
+- Wayback Machine CDX (`url=tv1.nontondrama.vip/*`): 0 URL terarsip,
+  tidak ada pola yang bisa dikelompokkan dari arsip.
+- Indeks pencarian: hanya beranda, `/year/<yyyy>`, dan detail
+  `/<slug>-<yyyy>` yang terindeks; pola lain tidak ditemukan.
+- Kesimpulan sementara: verifikasi pagination/menu/pencarian/API menunggu
+  jaringan yang tidak terblokir (mis. jaringan pemilik repo) atau
+  whitelist pemilik situs. Script sudah adaptif untuk pagination.
