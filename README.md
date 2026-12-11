@@ -29,6 +29,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `otakudesu/` | otakudesu.digital | Dokumentasi + sampel selesai 2026-12-09 — katalog 3.374 judul terverifikasi dua jalur (sitemap + /all 141 halaman), tanpa API JSON publik; scraper metadata kartu katalog resumable, 12 sampel; tanpa panen penuh (keputusan user) |
 | `omnifyanime/` | anime.omnifylabs.sbs | Audit 2026-12-09 — root v1.5.0 memuat 41 entri endpoint anime+komik; API key Akwila terverifikasi live (41/41 entri endpoint tersampel 200, katalog 4.865 judul, limit 80/jendela), sampel data tersanitasi; dokumentasi+sampel saja, tanpa panen penuh |
 | `coomer/` | coomer.st | Audit 2026-12-09 — 60 operasi terpetakan dari bundle frontend + OpenAPI tertanam, 19 endpoint publik terverifikasi live, katalog 220.004 kreator (onlyfans/fansly/candfans); metadata saja tanpa media, dokumentasi+sampel, tanpa panen |
+| `cosplaytele/` | cosplaytele.com + t.me/s/cosplaytele2 | Selesai 2026-12-11 — audit WP REST (250 rute) + panen penuh metadata: 5.742 post, 656 kategori, 342 tag, 3.096 post Telegram, 384.759 media (dari klaim 398.747; selisih 13.988 = halaman sparse/kosong pasca-query, tercatat di failed_items.jsonl); data besar di Release `cosplaytele-data` |
 
 ## Konvensi
 

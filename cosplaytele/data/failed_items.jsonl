@@ -1,0 +1,25 @@
+{"phase": "media", "unit": "page 395", "reason": "https://cosplaytele.com/wp-json/wp/v2/media?per_page=100&page=395&_fields=id,date,slug,source_url,mime_type,alt_text,post,media_details failed after 3 tries: URLError(TimeoutError('timed out'))", "time": "2026-12-09T22:58:40+00:00"}
+{"phase": "media", "unit": "page 986", "reason": "https://cosplaytele.com/wp-json/wp/v2/media?per_page=100&page=986&_fields=id,date,slug,source_url,mime_type,alt_text,post,media_details failed after 3 tries: URLError(TimeoutError('timed out'))", "time": "2026-12-10T11:55:14+00:00"}
+{"phase": "media", "unit": "page 1263", "reason": "empty page mid-range", "time": "2026-12-10T12:59:12+00:00"}
+{"phase": "media", "unit": "page 1263", "reason": "empty page mid-range", "time": "2026-12-10T13:00:14+00:00"}
+{"phase": "media", "unit": "page 1263", "reason": "empty page mid-range", "time": "2026-12-10T13:12:24+00:00"}
+{"phase": "media", "unit": "page 1263", "reason": "empty page mid-range", "time": "2026-12-10T13:12:47+00:00"}
+{"phase": "media", "unit": "page 1263", "reason": "empty page mid-range", "time": "2026-12-10T13:15:13+00:00"}
+{"phase": "media", "unit": "page 1297", "reason": "empty page mid-range", "time": "2026-12-10T13:16:43+00:00"}
+{"phase": "media", "unit": "page 1537", "reason": "empty page mid-range", "time": "2026-12-10T13:26:42+00:00"}
+{"phase": "media", "unit": "page 1809", "reason": "empty page mid-range", "time": "2026-12-10T14:26:08+00:00"}
+{"phase": "media", "unit": "page 1857", "reason": "empty page mid-range", "time": "2026-12-10T14:28:09+00:00"}
+{"phase": "media", "unit": "page 1893", "reason": "empty page mid-range", "time": "2026-12-10T14:42:50+00:00"}
+{"phase": "media", "unit": "page 1894", "reason": "empty page mid-range", "time": "2026-12-10T14:42:52+00:00"}
+{"phase": "media", "unit": "page 1975", "reason": "empty page mid-range", "time": "2026-12-10T15:12:46+00:00"}
+{"phase": "media", "unit": "page 2072", "reason": "empty page mid-range", "time": "2026-12-10T15:24:00+00:00"}
+{"phase": "media", "unit": "page 2133", "reason": "empty page mid-range", "time": "2026-12-10T15:26:30+00:00"}
+{"phase": "media", "unit": "page 2156", "reason": "empty page mid-range", "time": "2026-12-10T15:27:26+00:00"}
+{"phase": "media", "unit": "page 2192", "reason": "empty page mid-range", "time": "2026-12-10T15:28:55+00:00"}
+{"phase": "media", "unit": "page 2222", "reason": "empty page mid-range", "time": "2026-12-10T15:43:19+00:00"}
+{"phase": "media", "unit": "page 2233", "reason": "empty page mid-range", "time": "2026-12-10T15:43:46+00:00"}
+{"phase": "media", "unit": "page 2400", "reason": "empty page mid-range", "time": "2026-12-10T16:23:20+00:00"}
+{"phase": "media", "unit": "page 2506", "reason": "empty page mid-range", "time": "2026-12-10T16:27:48+00:00"}
+{"phase": "media", "unit": "page 2535", "reason": "empty page mid-range", "time": "2026-12-10T16:29:00+00:00"}
+{"phase": "media", "unit": "page 2699", "reason": "empty page mid-range", "time": "2026-12-10T17:22:41+00:00"}
+{"phase": "media", "unit": "page 2740", "reason": "empty page mid-range", "time": "2026-12-10T17:24:21+00:00"}
