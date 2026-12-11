@@ -37,6 +37,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `getcontact/` | getcontact.com | Klien terbukti live 2026-12-05 — lookup nomor sendiri (display name + tag); kredensial sesi tidak masuk repo |
 | `cosplaytele/` | cosplaytele.com + t.me/s/cosplaytele2 | Selesai 2026-12-11 — audit WP REST (250 rute) + panen penuh metadata: 5.742 post, 656 kategori, 342 tag, 3.096 post Telegram, 384.759 media (dari klaim 398.747; selisih 13.988 = halaman sparse/kosong pasca-query, tercatat di failed_items.jsonl); data besar di Release `cosplaytele-data` |
 | `nontondrama/` | tv1.nontondrama.vip | Dokumentasi + scraper metadata selesai 2026-12-11 — katalog per tahun (2025: 34 halaman), detail judul + episode terbaru; akses live dari server audit terblokir Cloudflare, verifikasi via indeks pencarian + robots.txt live; tanpa stream/download, tanpa panen penuh |
+| `hot51/` | com.sagadsg.user.mady501857 (api.apidsh.com) | Dokumentasi audit saja 2026-12-11 — audit statis APK mod HOT51 PRO 1.1.599: 199 kandidat path API, 21 berpenanda /public/, 0 endpoint katalog publik terverifikasi (gateway menolak request anonim, bukti sampel HTTP 488/errorCode 406); tanpa scraper/panen, ditutup karena jalan lanjut melanggar batas autentikasi |
 
 ## Konvensi
 
