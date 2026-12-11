@@ -23,12 +23,18 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `javhdporn/` | javhdporn.net (HTML via browser) | Selesai 2026-12-05 — audit terhalang Cloudflare Managed Challenge dari server; struktur situs terpeta via jalur browser (kategori, taksonomi, search); total katalog & host media belum terbukti |
 | `anilist/` | graphql.anilist.co | Scraper siap 2026-12-09 — metadata anime+manga via GraphQL (resumable, dedupe per id); panen dari server Muse ditolak 403, belum ada data |
 | `musicbrainz/` | musicbrainz.org/ws/2 | Dokumentasi + sampel selesai 2026-12-09 — metadata musik via WS/2 (resumable, dedupe per MBID, jeda 1,1 dtk); terverifikasi live; tanpa panen penuh (keputusan user), 16 file sampel per entitas di `data/samples/` |
-| `bacagratis/` | bacagratis.com (api.bacagratis.com) | Audit + dump berjalan 2026-12-09 — endpoint terpetakan penuh dari bundle frontend (Supabase self-hosted); metadata tuntas (1.353 ebook, 55 blog, 27 kategori, 6.409 rating); unduhan PDF masih berjalan, komentar menyusul |
-| `animelovers/` | com.aniverseid.animelovers (apps.animekita.org + api.animeverse.id) | Audit selesai, panen berjalan 2026-12-09 — APK Flutter dibedah, 11 endpoint katalog PHP publik terverifikasi; katalog 4.818 judul tuntas; API baru `api.animeverse.id/api/v1` (sesi terenkripsi anonim, 11 endpoint) terverifikasi live 2026-12-09; detail series sedang dipanen (menyusul saat selesai) |
+| `bacagratis/` | bacagratis.com (api.bacagratis.com) | Audit selesai, dump berjalan — endpoint terpetakan penuh dari bundle frontend (Supabase self-hosted); metadata tuntas (1.353 ebook, 55 blog, 27 kategori, 6.409 rating); unduhan PDF hampir tuntas, komentar menyusul |
+| `animelovers/` | com.aniverseid.animelovers (apps.animekita.org) | Selesai 2026-12-10 — APK Flutter dibedah, 11 endpoint katalog PHP publik terverifikasi; katalog + detail 4.818/4.818 tuntas; data besar di Release `animelovers-data` |
 | `wibuku/` | panel.wibuku.app + play.google.com (wibuku.app.wibuku) | Audit APK 2026-12-09 — 108 endpoint unik terpetakan dari kode 1.4.9, base URL terverifikasi live, katalog terkunci autentikasi device_hash; scraper metadata listing Play |
 | `otakudesu/` | otakudesu.digital | Dokumentasi + sampel selesai 2026-12-09 — katalog 3.374 judul terverifikasi dua jalur (sitemap + /all 141 halaman), tanpa API JSON publik; scraper metadata kartu katalog resumable, 12 sampel; tanpa panen penuh (keputusan user) |
 | `omnifyanime/` | anime.omnifylabs.sbs | Audit 2026-12-09 — root v1.5.0 memuat 41 entri endpoint anime+komik; API key Akwila terverifikasi live (41/41 entri endpoint tersampel 200, katalog 4.865 judul, limit 80/jendela), sampel data tersanitasi; dokumentasi+sampel saja, tanpa panen penuh |
 | `coomer/` | coomer.st | Audit 2026-12-09 — 60 operasi terpetakan dari bundle frontend + OpenAPI tertanam, 19 endpoint publik terverifikasi live, katalog 220.004 kreator (onlyfans/fansly/candfans); metadata saja tanpa media, dokumentasi+sampel, tanpa panen |
+| `mangadex/` | api.mangadex.org | Dokumentasi + sampel selesai 2026-12-05 — 113 operasi API resmi terpetakan, sampel live apa adanya |
+| `roblox/` | apis.roblox.com | Dokumentasi selesai 2026-12-05 — 608 rute, 31 layanan terpetakan; sampel publik apa adanya |
+| `clashofclans/` | api.clashofclans.com | Dokumentasi selesai 2026-12-05 — 35 rute API resmi; sampel live terblokir whitelist IP Supercell |
+| `spotify/` | api.spotify.com + permukaan web | Ditutup 2026-12-03 — audit API + sampel; chart terblokir |
+| `ytmusic/` | music.youtube.com | Ditutup 2026-12-03 — audit permukaan; audio terblokir poToken/BotGuard |
+| `getcontact/` | getcontact.com | Klien terbukti live 2026-12-05 — lookup nomor sendiri (display name + tag); kredensial sesi tidak masuk repo |
 | `cosplaytele/` | cosplaytele.com + t.me/s/cosplaytele2 | Selesai 2026-12-11 — audit WP REST (250 rute) + panen penuh metadata: 5.742 post, 656 kategori, 342 tag, 3.096 post Telegram, 384.759 media (dari klaim 398.747; selisih 13.988 = halaman sparse/kosong pasca-query, tercatat di failed_items.jsonl); data besar di Release `cosplaytele-data` |
 
 ## Konvensi
@@ -41,4 +47,5 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 ## Rilis data
 
 Arsip data lengkap per proyek ada di tab Releases:
-`komiku-data`, `shinigami-data`, `westmanga-data` (menyusul setelah scraping selesai).
+`komiku-data`, `shinigami-data`, `westmanga-data`, `doujindesu-data`,
+`coomer-data`, `animelovers-data`, `cosplaytele-data`.
