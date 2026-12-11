@@ -36,6 +36,7 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `ytmusic/` | music.youtube.com | Ditutup 2026-12-03 — audit permukaan; audio terblokir poToken/BotGuard |
 | `getcontact/` | getcontact.com | Klien terbukti live 2026-12-05 — lookup nomor sendiri (display name + tag); kredensial sesi tidak masuk repo |
 | `cosplaytele/` | cosplaytele.com + t.me/s/cosplaytele2 | Selesai 2026-12-11 — audit WP REST (250 rute) + panen penuh metadata: 5.742 post, 656 kategori, 342 tag, 3.096 post Telegram, 384.759 media (dari klaim 398.747; selisih 13.988 = halaman sparse/kosong pasca-query, tercatat di failed_items.jsonl); data besar di Release `cosplaytele-data` |
+| `nontondrama/` | tv1.nontondrama.vip | Dokumentasi + scraper metadata selesai 2026-12-11 — katalog per tahun (2025: 34 halaman), detail judul + episode terbaru; akses live dari server audit terblokir Cloudflare, verifikasi via indeks pencarian + robots.txt live; tanpa stream/download, tanpa panen penuh |
 
 ## Konvensi
 
