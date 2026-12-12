@@ -39,6 +39,8 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 | `nontondrama/` | tv1.nontondrama.vip | Dokumentasi + scraper metadata selesai 2026-12-11 — katalog per tahun (2025: 34 halaman), detail judul + episode terbaru; akses live dari server audit terblokir Cloudflare, verifikasi via indeks pencarian + robots.txt live; tanpa stream/download, tanpa panen penuh |
 | `hot51/` | com.sagadsg.user.mady501857 (api.apidsh.com) | Dokumentasi audit saja 2026-12-11 — audit statis APK mod HOT51 PRO 1.1.599: 199 kandidat path API, 21 berpenanda /public/, 0 endpoint katalog publik terverifikasi (gateway menolak request anonim, bukti sampel HTTP 488/errorCode 406); tanpa scraper/panen, ditutup karena jalan lanjut melanggar batas autentikasi |
 
+| `pornhub/` | pornhub.com (API Webmasters + sitemap) | Selesai 2026-12-12 — panen metadata publik penuh: 243 kategori, 7.633.352 tag, 23.341 star (+28.143 detailed), 36.119 video unik fokus cewek-only (70 kategori), sitemap 333 berkas/4.868.679 URL; tanpa login, tanpa unduh video; data besar di Release `pornhub-data` |
+
 ## Konvensi
 
 - Setiap scraper bersifat resumable: progres dicatat di file `.done`, aman dihentikan dan dilanjutkan.
@@ -50,4 +52,4 @@ data tersebut diterbitkan sebagai arsip di GitHub Releases per proyek.
 
 Arsip data lengkap per proyek ada di tab Releases:
 `komiku-data`, `shinigami-data`, `westmanga-data`, `doujindesu-data`,
-`coomer-data`, `animelovers-data`, `cosplaytele-data`.
+`coomer-data`, `animelovers-data`, `cosplaytele-data`, `pornhub-data`.
